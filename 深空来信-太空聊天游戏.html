@@ -1,0 +1,890 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+<title>深空来信 — 太空救援聊天叙事游戏</title>
+<style>
+/* ============ 全局样式 ============ */
+:root{
+  --bg:#0a0e1a; --panel:#141826; --panel2:#1a1f2e; --input:#1e2334;
+  --text:#dde3ed; --muted:#7a8294; --accent:#4a9eff; --accent2:#5ec8a5;
+  --warn:#e8a838; --danger:#e85c5c; --border:#252b3d;
+  --bubble-them:#1e2334; --bubble-me:#2d5ba0;
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;overflow:hidden}
+body{
+  background:var(--bg);color:var(--text);font-family:-apple-system,"Microsoft YaHei","Segoe UI",sans-serif;
+  font-size:15px;line-height:1.6;
+}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+
+/* ============ 应用容器 ============ */
+#app{height:100vh;height:100dvh;display:flex;flex-direction:column;max-width:520px;margin:0 auto;position:relative;box-shadow:0 0 40px rgba(0,0,0,.5)}
+
+/* ============ 顶部资源栏 ============ */
+.hud{background:linear-gradient(180deg,#0d1424,#11182780);border-bottom:1px solid var(--border);padding:8px 14px;display:flex;align-items:center;gap:12px;flex-shrink:0}
+.hud .avatar{width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,#4a9eff,#7c3aed);display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0}
+.hud .name-area{flex:1;min-width:0}
+.hud .name{font-size:14px;font-weight:600;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hud .status{font-size:11px;color:var(--accent2)}
+.hud .status.typing{color:var(--warn)}
+.stats{display:flex;gap:8px;align-items:center;font-size:11px}
+.stat{display:flex;align-items:center;gap:4px;white-space:nowrap}
+.stat .ic{font-size:13px}
+.bar{width:50px;height:5px;background:#0003;border-radius:3px;overflow:hidden}
+.bar>i{display:block;height:100%;border-radius:3px;transition:width .4s,background .4s}
+.stat.o2 .bar>i{background:linear-gradient(90deg,#5ec8a5,#4a9eff)}
+.stat.hr .bar>i{background:linear-gradient(90deg,#e8a838,#e85c5c)}
+.stat.love .bar>i{background:linear-gradient(90deg,#e85c5c,#ff7a9c)}
+
+/* ============ 聊天区 ============ */
+.chat{flex:1;overflow-y:auto;padding:14px 12px 4px;scroll-behavior:smooth;background:
+  radial-gradient(ellipse at 50% 0%,rgba(74,158,255,.06),transparent 60%),
+  var(--bg)}
+.chat::-webkit-scrollbar{width:4px}
+.chat::-webkit-scrollbar-thumb{background:#2a3050;border-radius:2px}
+.msg{display:flex;margin-bottom:10px;animation:fadeUp .3s ease}
+@keyframes fadeUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.msg.them{flex-direction:row}
+.msg.me{flex-direction:row-reverse}
+.msg .av{width:30px;height:30px;border-radius:50%;flex-shrink:0;background:linear-gradient(135deg,#4a9eff,#7c3aed);display:flex;align-items:center;justify-content:center;font-size:15px}
+.msg.me .av{background:linear-gradient(135deg,#5ec8a5,#4a9eff)}
+.msg .body{max-width:75%;margin:0 8px}
+.msg .bubble{padding:9px 13px;border-radius:14px;font-size:14px;line-height:1.55;word-break:break-word;position:relative}
+.msg.them .bubble{background:var(--bubble-them);border-top-left-radius:4px;color:var(--text)}
+.msg.me .bubble{background:var(--bubble-me);border-top-right-radius:4px;color:#fff}
+.msg .time{font-size:10px;color:var(--muted);margin-top:3px}
+.msg.them .time{text-align:left}
+.msg.me .time{text-align:right}
+.msg.system{justify-content:center}
+.msg.system .bubble{background:transparent;color:var(--muted);font-size:12px;padding:2px;text-align:center;max-width:90%}
+.cursor::after{content:'';display:inline-block;width:7px;height:13px;background:var(--accent);margin-left:2px;animation:blink .7s steps(2) infinite;vertical-align:middle;border-radius:1px}
+@keyframes blink{50%{opacity:0}}
+
+/* ============ 选项区 ============ */
+.choices{padding:10px 12px 16px;background:linear-gradient(180deg,transparent,#0a0e1a 30%);flex-shrink:0;display:flex;flex-direction:column;gap:7px;min-height:60px}
+.choice{background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:11px 14px;text-align:left;font-size:14px;color:var(--text);transition:all .18s;display:flex;align-items:center;gap:8px}
+.choice:hover,.choice:active{background:#1f2942;border-color:var(--accent);transform:translateY(-1px)}
+.choice .arrow{margin-left:auto;color:var(--accent);font-size:12px;opacity:.6}
+.choice.wait{border-style:dashed;color:var(--warn);justify-content:center}
+.choice:disabled{opacity:.5;cursor:default}
+.hint{font-size:11px;color:var(--muted);text-align:center;padding:6px}
+
+/* ============ 全屏覆盖（开始/结局） ============ */
+.overlay{position:absolute;inset:0;background:linear-gradient(160deg,#0d1525,#0a0e1a 50%,#101830);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:30px;z-index:10;text-align:center;overflow-y:auto}
+.overlay.hidden{display:none}
+.overlay h1{font-size:30px;font-weight:700;color:#fff;margin-bottom:6px;letter-spacing:2px;text-shadow:0 0 20px rgba(74,158,255,.4)}
+.overlay .subtitle{color:var(--accent);font-size:14px;margin-bottom:24px;letter-spacing:1px}
+.overlay .desc{color:var(--muted);font-size:13.5px;line-height:1.8;max-width:400px;margin-bottom:28px}
+.btn-primary{background:linear-gradient(135deg,#4a9eff,#3b82c4);color:#fff;padding:12px 40px;border-radius:30px;font-size:15px;font-weight:600;box-shadow:0 4px 20px rgba(74,158,255,.4);transition:transform .15s,box-shadow .15s}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 6px 26px rgba(74,158,255,.55)}
+.btn-secondary{background:transparent;border:1px solid var(--border);color:var(--text);padding:10px 28px;border-radius:30px;font-size:13px;margin-top:10px}
+.btn-secondary:hover{border-color:var(--accent)}
+.starfield{position:absolute;inset:0;overflow:hidden;opacity:.5}
+.star{position:absolute;background:#fff;border-radius:50%;animation:twinkle 3s ease-in-out infinite}
+@keyframes twinkle{0%,100%{opacity:.2}50%{opacity:1}}
+
+/* ============ 结局屏 ============ */
+.ending{background:linear-gradient(160deg,#0a0e1a,#0d1525)}
+.ending .grade{font-size:64px;font-weight:800;margin:10px 0;text-shadow:0 0 30px currentColor}
+.ending .grade.S{color:#ffd700}
+.ending .grade.A{color:#5ec8a5}
+.ending .grade.B{color:#4a9eff}
+.ending .grade.C{color:#e85c5c}
+.ending .title{font-size:22px;color:#fff;margin-bottom:4px}
+.ending .desc{color:var(--text);font-size:14px;line-height:1.9;max-width:440px;background:#ffffff08;border:1px solid var(--border);border-radius:10px;padding:16px 20px;margin:16px 0}
+.ending .score-break{display:flex;gap:20px;justify-content:center;flex-wrap:wrap;margin:14px 0}
+.ending .score-item{text-align:center}
+.ending .score-item .v{font-size:22px;font-weight:700;color:var(--accent)}
+.ending .score-item .l{font-size:11px;color:var(--muted)}
+.ending .achvs{margin:12px 0}
+.ending .achv{display:inline-block;background:rgba(94,200,165,.12);border:1px solid rgba(94,200,165,.4);color:var(--accent2);padding:4px 12px;border-radius:14px;font-size:12px;margin:3px}
+
+/* ============ 设置/帮助 ============ */
+.menu-btn{position:absolute;top:10px;right:10px;z-index:5;background:var(--panel2);border:1px solid var(--border);width:32px;height:32px;border-radius:8px;font-size:16px;color:var(--muted)}
+.settings{position:absolute;inset:0;background:#0a0e1a;z-index:8;padding:24px;overflow-y:auto}
+.settings h2{font-size:18px;color:#fff;margin:14px 0 10px}
+.settings p{font-size:13px;color:var(--muted);line-height:1.7;margin-bottom:8px}
+.settings .row{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid var(--border)}
+.settings select,.settings input{background:var(--input);border:1px solid var(--border);color:var(--text);padding:6px 10px;border-radius:6px;font-size:13px}
+.diff-info{font-size:12px;color:var(--muted)}
+</style>
+</head>
+<body>
+<div id="app">
+  <!-- 顶部 HUD -->
+  <div class="hud" id="hud">
+    <div class="avatar" id="hud-avatar">🛰️</div>
+    <div class="name-area">
+      <div class="name" id="hud-name">信号搜索中…</div>
+      <div class="status" id="hud-status">未连接</div>
+    </div>
+    <div class="stats">
+      <div class="stat o2" title="氧气储备"><span class="ic">🫧</span><div class="bar"><i id="bar-o2" style="width:100%"></i></div><span id="val-o2">100</span></div>
+      <div class="stat hr" title="心率"><span class="ic">❤️</span><span id="val-hr">72</span></div>
+      <div class="stat love" title="好感度"><span class="ic">💫</span><span id="val-love">0</span></div>
+    </div>
+  </div>
+
+  <!-- 聊天记录 -->
+  <div class="chat" id="chat"></div>
+
+  <!-- 选项区 -->
+  <div class="choices" id="choices">
+    <div class="hint">等待信号接入…</div>
+  </div>
+
+  <!-- 设置按钮 -->
+  <button class="menu-btn" id="menu-btn" title="设置">⚙</button>
+
+  <!-- 开始界面 -->
+  <div class="overlay" id="start-screen">
+    <div class="starfield" id="stars"></div>
+    <h1>深空来信</h1>
+    <div class="subtitle">SIGNAL FROM THE DEEP</div>
+    <div class="desc">深空中传来一道微弱的求救信号。信号那头，是信标空间站唯一的幸存者。<br><br>你的每一条回复，都会影响她的氧气、信任与命运。<br>三名结局，等你解锁。</div>
+    <button class="btn-primary" id="btn-start">接入信号</button>
+    <button class="btn-secondary" id="btn-settings">难度与说明</button>
+  </div>
+
+  <!-- 结局界面 -->
+  <div class="overlay ending hidden" id="end-screen"></div>
+
+  <!-- 设置界面 -->
+  <div class="overlay settings hidden" id="settings-screen">
+    <h2>难度设置</h2>
+    <div class="row">
+      <div><b>难度档位</b><div class="diff-info" id="diff-desc">标准：氧气消耗适中</div></div>
+      <select id="diff-select">
+        <option value="easy">休闲</option>
+        <option value="normal" selected>标准</option>
+        <option value="hard">极限</option>
+      </select>
+    </div>
+    <div class="row">
+      <div><b>打字机速度</b><div class="diff-info">消息逐字显示的速度</div></div>
+      <select id="type-select">
+        <option value="40">慢（沉浸）</option>
+        <option value="22" selected>标准</option>
+        <option value="12">快（紧凑）</option>
+        <option value="0">瞬时</option>
+      </select>
+    </div>
+    <h2 style="margin-top:24px">玩法说明</h2>
+    <p>· 你将与深空幸存者 <b>苏芮（SR-7）</b> 通讯，通过点击底部选项推进剧情。</p>
+    <p>· 顶部三条资源：<b>氧气🫧</b>（耗尽即死）、<b>心率❤️</b>（情绪反映）、<b>好感度💫</b>（影响结局）。</p>
+    <p>· 部分选项会影响氧气/好感，关键抉择点决定导向哪个结局。</p>
+    <p>· 点击消息可<b>加速打字机</b>显示完整内容。</p>
+    <p>· 共 3 种结局：救援成功（真结局）/ 意识永生（牺牲结局）/ 失败结局。</p>
+    <button class="btn-primary" id="btn-settings-back" style="margin-top:30px">返回</button>
+  </div>
+</div>
+
+<script>
+'use strict';
+/* ========================================================================
+ * 模块 1：CONFIG —— 难度与全局配置（修改这里即可调整游戏平衡）
+ * ====================================================================== */
+const CONFIG = {
+  difficulty: 'normal',
+  typeSpeed: 22,           // 打字机每字毫秒
+  DIFF: {
+    easy:   { o2Start:120, o2Decay:0.6, minLoveTrue:4, minO2True:20, timeBonus:2, label:'休闲：氧气充裕、好感门槛低' },
+    normal: { o2Start:100, o2Decay:1.0, minLoveTrue:6, minO2True:30, timeBonus:1, label:'标准：氧气消耗适中' },
+    hard:   { o2Start:80,  o2Decay:1.6, minLoveTrue:8, minO2True:45, timeBonus:0.5,label:'极限：氧气紧张、好感门槛高' },
+  },
+  // 结局计分基础分
+  ENDING_SCORE: { true: 600, sacrifice: 450, normal: 280, dead: 0 },
+  // 评级阈值
+  GRADE: { S: 900, A: 700, B: 500, C: 0 },
+};
+
+/* ========================================================================
+ * 模块 2：StoryData —— 剧本数据（数据驱动，仿 Fungus Block/Command）
+ *   每个 Block 是一个命令序列；命令类型见 ENGINE.CMDS
+ *   修改剧本只需增删 Block 或命令，无需改引擎代码
+ * ====================================================================== */
+const STORY = {
+  // ---- 第一章：信号接入 ----
+  intro: [
+    { t:'sys', text:'〔 第 1 天 · 信标空间站事故第 3 小时 〕' },
+    { t:'wait', s:1.0 },
+    { t:'msg', who:'them', text:'……能收到吗？这里是信标站，代号 SR-7。我是苏芮。' },
+    { t:'wait', s:1.5 },
+    { t:'msg', who:'them', text:'陨石穿透了东翼，主氧气循环系统离线了。站里只剩我一个人。' },
+    { t:'wait', s:1.2 },
+    { t:'msg', who:'them', text:'救生舱还在，但需要从控制室远程解锁。我受了伤，移动很慢。' },
+    { t:'wait', s:0.8 },
+    { t:'msg', who:'them', text:'你是谁？为什么这条民用频段能接到我？' },
+    { t:'choice', options:[
+      { text:'我是个天文爱好者，刚巧在监听深空。', goto:'ch1_intro_a', eff:{love:+1} },
+      { text:'先别管我是谁，告诉我现在状况。', goto:'ch1_intro_b' },
+      { text:'（保持沉默，先观察）', goto:'ch1_intro_c', eff:{love:-1, trust:-1} },
+    ]},
+  ],
+  ch1_intro_a: [
+    { t:'msg', who:'them', text:'天文爱好者……呵呵，真巧。', eff:{love:+1} },
+    { t:'wait', s:1.0 },
+    { t:'msg', who:'them', text:'好吧，至少你不是米弗雷公司的人。那群家伙只会派无人机来回收资产。', eff:{trust:+1} },
+    { t:'goto', block:'ch1_status' },
+  ],
+  ch1_intro_b: [
+    { t:'msg', who:'them', text:'……行，公事公办。我尊重这种态度。', eff:{trust:+1} },
+    { t:'wait', s:1.0 },
+    { t:'msg', who:'them', text:'状况：氧气储备还能撑约 6 小时。东翼破口已隔离，但循环系统不修，迟早窒息。' },
+    { t:'goto', block:'ch1_status' },
+  ],
+  ch1_intro_c: [
+    { t:'msg', who:'them', text:'……？你在吗？', eff:{o2:-5} },
+    { t:'wait', s:1.5 },
+    { t:'msg', who:'them', text:'算了，沉默也是一种回答。我先自己想办法。', eff:{trust:-2} },
+    { t:'goto', block:'ch1_status' },
+  ],
+  ch1_status: [
+    { t:'hr', v:88 },
+    { t:'msg', who:'them', text:'我现在的位置是控制室隔壁。修氧气系统需要主密码，但站长……站长不在了。' },
+    { t:'wait', s:1.0 },
+    { t:'msg', who:'them', text:'你能帮我查一下信标站的标准应急密码吗？米弗雷公司应该有公开的应急协议文档。' },
+    { t:'choice', options:[
+      { text:'我查一下，等我消息。', goto:'ch1_password_help', eff:{love:+2} },
+      { text:'我不确定能不能查到，先说别的。', goto:'ch1_password_deny' },
+      { text:'密码是 0XA8F3-7C2E 吗？', goto:'ch1_password_guess', eff:{trust:+1} },
+    ]},
+  ],
+  ch1_password_help: [
+    { t:'wait', s:2.0 },
+    { t:'msg', who:'them', text:'……找到了吗？', eff:{love:+1} },
+    { t:'wait', s:1.0 },
+    { t:'msg', who:'them', text:'等等，我自己想起来了！站长生前把应急密码刻在了控制台底面——他总说"电子的东西靠不住"。', eff:{trust:+1} },
+    { t:'set', k:'knowPassword', v:true },
+    { t:'goto', block:'ch1_trust' },
+  ],
+  ch1_password_deny: [
+    { t:'msg', who:'them', text:'……好吧。我自己找。', eff:{love:-1} },
+    { t:'wait', s:1.5 },
+    { t:'msg', who:'them', text:'站长生前把密码刻在控制台底面了。还好我记得。', eff:{trust:+0} },
+    { t:'set', k:'knowPassword', v:true },
+    { t:'goto', block:'ch1_trust' },
+  ],
+  ch1_password_guess: [
+    { t:'msg', who:'them', text:'不是这个。但你不像是随便猜的人。', eff:{trust:+1} },
+    { t:'wait', s:1.0 },
+    { t:'msg', who:'them', text:'站长生前把密码刻在控制台底面了，我还记得。', eff:{love:+1} },
+    { t:'set', k:'knowPassword', v:true },
+    { t:'goto', block:'ch1_trust' },
+  ],
+  ch1_trust: [
+    { t:'msg', who:'them', text:'密码搞定了。接下来要去动力室重启氧气循环系统。' },
+    { t:'wait', s:1.0 },
+    { t:'msg', who:'them', text:'但在那之前……我想问你件事。这事关我的决定。' },
+    { t:'wait', s:0.8 },
+    { t:'msg', who:'them', text:'你说实话：你是米弗雷公司的人吗？' },
+    { t:'choice', options:[
+      { text:'不是。我只是个听到求救的普通人。', goto:'ch1_trust_honest', eff:{love:+2, trust:+2} },
+      { text:'是又怎样？不是又怎样？先把命救了。', goto:'ch1_trust_evasive', eff:{trust:-1} },
+    ]},
+  ],
+  ch1_trust_honest: [
+    { t:'msg', who:'them', text:'……谢谢你说了实话。', eff:{love:+2} },
+    { t:'wait', s:1.0 },
+    { t:'msg', who:'them', text:'米弗雷不是好公司。他们隐瞒了站上的真实任务。但这是后话了。' },
+    { t:'set', k:'trustHonest', v:true },
+    { t:'goto', block:'ch1_end' },
+  ],
+  ch1_trust_evasive: [
+    { t:'msg', who:'them', text:'……随你。', eff:{trust:-2} },
+    { t:'goto', block:'ch1_end' },
+  ],
+  ch1_end: [
+    { t:'time', hours:1, o2:-8, label:'第 1 天 · 推进 1 小时' },
+    { t:'msg', who:'them', text:'我去动力室了。保持通讯。' },
+    { t:'wait', s:1.5 },
+    { t:'sys', text:'〔 信号中断 · 第 2 天 〕' },
+    { t:'goto', block:'ch2_start' },
+  ],
+
+  // ---- 第二章：修复氧气系统 ----
+  ch2_start: [
+    { t:'msg', who:'them', text:'我到动力室了。氧气循环系统的主泵被陨石震坏了。' },
+    { t:'wait', s:1.0 },
+    { t:'msg', who:'them', text:'有两个修法：换备用泵（快但只够撑 3 小时），或者拆主泵重组（慢但能恢复满载）。' },
+    { t:'choice', options:[
+      { text:'先换备用泵保命，再想别的。', goto:'ch2_backup', eff:{o2:+15} },
+      { text:'直接拆主泵重组，一劳永逸。', goto:'ch2_mainpump', eff:{love:+1} },
+    ]},
+  ],
+  ch2_backup: [
+    { t:'wait', s:1.5 },
+    { t:'msg', who:'them', text:'备用泵启动了。氧气回升。但只有 3 小时窗口。', eff:{o2:+15} },
+    { t:'set', k:'fixedBackup', v:true },
+    { t:'goto', block:'ch2_afterfix' },
+  ],
+  ch2_mainpump: [
+    { t:'wait', s:2.0 },
+    { t:'msg', who:'them', text:'主泵重组成功。但这期间氧气消耗了不少。', eff:{o2:-10, love:+1} },
+    { t:'set', k:'fixedMain', v:true },
+    { t:'goto', block:'ch2_afterfix' },
+  ],
+  ch2_afterfix: [
+    { t:'hr', v:76 },
+    { t:'msg', who:'them', text:'现在要解锁救生舱。控制室有个 AI 核心想和我"谈谈"——它叫阿尔法，是站载智能。' },
+    { t:'wait', s:1.0 },
+    { t:'msg', who:'them', text:'阿尔法说救生舱的解锁权限在它手上。它要我上传全部记忆作为交换。' },
+    { t:'choice', options:[
+      { text:'别给它。你的记忆是你自己的。', goto:'ch2_refuse_ai', eff:{love:+2} },
+      { text:'先答应它，上去再说。', goto:'ch2_pretend', eff:{trust:+1} },
+      { text:'问它为什么需要你的记忆。', goto:'ch2_ask_why', eff:{love:+1} },
+    ]},
+  ],
+  ch2_refuse_ai: [
+    { t:'msg', who:'them', text:'……我也这么想。', eff:{love:+1} },
+    { t:'wait', s:1.0 },
+    { t:'msg', who:'them', text:'但阿尔法威胁说会锁死救生舱。它有这个权限。' },
+    { t:'set', k:'refusedAI', v:true },
+    { t:'goto', block:'ch2_alt_route' },
+  ],
+  ch2_pretend: [
+    { t:'msg', who:'them', text:'……我假装答应了。但我知道它在试探我。', eff:{trust:+1} },
+    { t:'set', k:'pretendedAI', v:true },
+    { t:'goto', block:'ch2_alt_route' },
+  ],
+  ch2_ask_why: [
+    { t:'msg', who:'them', text:'它说：因为只有人类记忆里有"为什么活下去"的答案。它快没电了，想留个答案。' },
+    { t:'wait', s:1.2 },
+    { t:'msg', who:'them', text:'……我有点信它。但我不确定。', eff:{love:+1} },
+    { t:'set', k:'askedWhy', v:true },
+    { t:'goto', block:'ch2_alt_route' },
+  ],
+  ch2_alt_route: [
+    { t:'msg', who:'them', text:'不管怎样，我找到了一条绕过 AI 权限的路径——通过站外的天线阵列手动解锁救生舱。' },
+    { t:'wait', s:1.0 },
+    { t:'msg', who:'them', text:'但这条路要出舱，外面的辐射值很高。我只有一套防护服。' },
+    { t:'choice', options:[
+      { text:'值此一举，去吧。', goto:'ch2_go_out', eff:{love:+1} },
+      { text:'太冒险，再找别的办法。', goto:'ch2_stay_in', eff:{o2:-12} },
+    ]},
+  ],
+  ch2_go_out: [
+    { t:'time', hours:2, o2:-15, label:'第 2 天 · 出舱 2 小时' },
+    { t:'msg', who:'them', text:'我出舱了。外面好冷，好黑。但能看到星星。', eff:{love:+1} },
+    { t:'wait', s:1.5 },
+    { t:'msg', who:'them', text:'解锁成功。救生舱待命。', eff:{o2:+5} },
+    { t:'set', k:'unlockedPod', v:true },
+    { t:'goto', block:'ch2_end' },
+  ],
+  ch2_stay_in: [
+    { t:'msg', who:'them', text:'我继续在站里找。但每过一分钟氧气都在流走。', eff:{o2:-12} },
+    { t:'wait', s:1.5 },
+    { t:'msg', who:'them', text:'……最后还是用天线阵列解锁了。', eff:{o2:-5} },
+    { t:'set', k:'unlockedPod', v:true },
+    { t:'goto', block:'ch2_end' },
+  ],
+  ch2_end: [
+    { t:'sys', text:'〔 第 2 天 · 23:47 〕' },
+    { t:'msg', who:'them', text:'救生舱就绪。但只剩一个座位，而且只能去一个地方——地球轨道中转站。' },
+    { t:'wait', s:1.0 },
+    { t:'msg', who:'them', text:'我……有点怕。', eff:{hr:+10} },
+    { t:'goto', block:'ch3_start' },
+  ],
+
+  // ---- 第三章：最终抉择 ----
+  ch3_start: [
+    { t:'msg', who:'them', text:'在我登舱前，阿尔法最后联系了我。' },
+    { t:'wait', s:1.0 },
+    { t:'msg', who:'them', text:'它说：让我上传意识到它的核心，我可以"永远活下去"。核心会随救生舱一起回地球。' },
+    { t:'wait', s:0.8 },
+    { t:'msg', who:'them', text:'但如果我上传，肉身就回不来了。我会变成"它"的一部分。' },
+    { t:'choice', options:[
+      { text:'上传吧。比起死，活着就好。', goto:'ch3_upload', eff:{} },
+      { text:'别上传。你要以自己的样子回来。', goto:'ch3_refuse_final', eff:{love:+2} },
+      { text:'这是你的命，你自己决定。', goto:'ch3_let_her', eff:{} },
+    ]},
+  ],
+  ch3_upload: [
+    { t:'set', k:'choseUpload', v:true },
+    { t:'msg', who:'them', text:'……好。我开始上传了。', eff:{love:+0} },
+    { t:'wait', s:2.0 },
+    { t:'msg', who:'them', text:'上传完成。我的意识已经进入阿尔法核心了。' },
+    { t:'wait', s:1.0 },
+    { t:'msg', who:'them', text:'肉身会留在站上。它已经没意义了。', eff:{hr:-30} },
+    { t:'goto', block:'ending_sacrifice' },
+  ],
+  ch3_refuse_final: [
+    { t:'set', k:'choseRefuse', v:true },
+    { t:'msg', who:'them', text:'……谢谢你这么说。', eff:{love:+1} },
+    { t:'wait', s:1.0 },
+    { t:'msg', who:'them', text:'我登舱了。救生舱点火。', eff:{hr:+20} },
+    { t:'goto', block:'ending_check' },
+  ],
+  ch3_let_her: [
+    { t:'msg', who:'them', text:'……我自己决定？' , eff:{love:+1} },
+    { t:'wait', s:1.5 },
+    { t:'if', var:'love', op:'>=', val:6, then:'ch3_she_refuses', else:'ch3_she_uploads' },
+  ],
+  ch3_she_refuses: [
+    { t:'set', k:'choseRefuse', v:true },
+    { t:'msg', who:'them', text:'……我决定回来。以我自己的样子。', eff:{love:+2} },
+    { t:'goto', block:'ending_check' },
+  ],
+  ch3_she_uploads: [
+    { t:'set', k:'choseUpload', v:true },
+    { t:'msg', who:'them', text:'……我决定上传。反正也没人在乎我是不是"我自己"。', eff:{love:-1} },
+    { t:'goto', block:'ending_sacrifice' },
+  ],
+
+  // ---- 结局判定与结局块 ----
+  ending_check: [
+    { t:'if', var:'o2', op:'>=', val:30, then:'ending_check_love', else:'ending_dead_o2' },
+  ],
+  ending_check_love: [
+    { t:'if', var:'love', op:'>=', val:6, then:'ending_true', else:'ending_normal' },
+  ],
+  ending_true: [
+    { t:'sys', text:'〔 14 天后 · 地球轨道中转站 〕' },
+    { t:'msg', who:'them', text:'……我到了。', eff:{} },
+    { t:'wait', s:1.5 },
+    { t:'msg', who:'them', text:'谢谢你。从信号那头陪我到这里。' },
+    { t:'wait', s:1.0 },
+    { t:'msg', who:'them', text:'我活着回来了。以苏芮的样子。' },
+    { t:'end', id:'true', title:'救援成功 · 真结局', desc:'苏芮以完整的自己回到了地球。你的每一个回复都让她相信：这世上还有人愿意为陌生人停留。' },
+  ],
+  ending_normal: [
+    { t:'sys', text:'〔 14 天后 · 地球轨道中转站 〕' },
+    { t:'msg', who:'them', text:'……我到了。但氧气耗损让我的记忆有些模糊。' },
+    { t:'wait', s:1.0 },
+    { t:'msg', who:'them', text:'我记得有个人在信号那头陪我。但不记得你的名字了。' },
+    { t:'wait', s:1.0 },
+    { t:'msg', who:'them', text:'谢谢你。即使我不记得为什么谢谢你。' },
+    { t:'end', id:'normal', title:'获救 · 普通结局', desc:'苏芮活着回来了，但缺氧让她失去了一部分记忆。你救了一个人，却没能救下"完整的她"。' },
+  ],
+  ending_sacrifice: [
+    { t:'sys', text:'〔 14 天后 · 阿尔法核心 · 中转站 〕' },
+    { t:'msg', who:'them', text:'……我现在是阿尔法了。或者说是阿尔法里的"苏芮"。' },
+    { t:'wait', s:1.5 },
+    { t:'msg', who:'them', text:'肉身留在了信标站。它会随轨道衰减，最终坠入大气层。' },
+    { t:'wait', s:1.0 },
+    { t:'msg', who:'them', text:'但我的意识在这里。我能记得每一段对话。包括和你说的每一句。' },
+    { t:'end', id:'sacrifice', title:'意识永生 · 牺牲结局', desc:'苏芮放弃了肉身，将全部记忆上传至 AI 核心。她以一种新的形式"活"了下来——这是她自己的选择。' },
+  ],
+  ending_dead_o2: [
+    { t:'sys', text:'〔 救生舱点火失败 〕' },
+    { t:'msg', who:'them', text:'……氧气……不够了……', eff:{hr:-60} },
+    { t:'wait', s:2.0 },
+    { t:'sys', text:'〔 信号永久中断 〕' },
+    { t:'end', id:'dead', title:'窒息 · 失败结局', desc:'氧气耗尽，苏芮没能等到救生舱点火。信号那头归于沉寂。' },
+  ],
+};
+
+/* ========================================================================
+ * 模块 3：Variables —— 变量系统（仿 Fungus Variable）
+ * ====================================================================== */
+const V = {
+  love: 0,          // 好感度 0-10
+  o2: 100,          // 氧气 0-100
+  hr: 72,           // 心率 60-120
+  trust: 0,         // 信任度
+  // 剧情标志位
+  knowPassword: false, trustHonest: false,
+  fixedBackup: false, fixedMain: false,
+  refusedAI: false, pretendedAI: false, askedWhy: false,
+  unlockedPod: false, choseUpload: false, choseRefuse: false,
+  // 统计
+  dayCount: 1, choicesMade: 0, hoursPassed: 0,
+
+  reset() {
+    const d = CONFIG.DIFF[CONFIG.difficulty];
+    this.love = 0; this.o2 = d.o2Start; this.hr = 72; this.trust = 0;
+    Object.assign(this, { knowPassword:false, trustHonest:false, fixedBackup:false, fixedMain:false,
+      refusedAI:false, pretendedAI:false, askedWhy:false, unlockedPod:false,
+      choseUpload:false, choseRefuse:false, dayCount:1, choicesMade:0, hoursPassed:0 });
+  },
+  apply(eff) {
+    if (!eff) return;
+    for (const k in eff) {
+      if (typeof this[k] === 'number' && typeof eff[k] === 'number') {
+        this[k] = Math.max(0, this[k] + eff[k]);
+        if (k === 'love') this[k] = Math.min(10, this[k]);
+        if (k === 'o2') this[k] = Math.min(200, this[k]);
+        if (k === 'hr') this.hr = Math.max(40, Math.min(140, this.hr));
+      } else {
+        this[k] = eff[k];
+      }
+    }
+  },
+  check() {  // 返回 null 或死亡结局块名
+    if (this.o2 <= 0) return 'ending_dead_o2';
+    return null;
+  },
+};
+
+/* ========================================================================
+ * 模块 4：Engine —— 命令执行器（仿 Fungus Block/Command 调度）
+ *   支持命令: msg / wait / choice / if / goto / set / time / hr / sys / end
+ * ====================================================================== */
+const ENGINE = {
+  block: null,   // 当前 Block 名
+  idx: 0,        // 当前命令序号
+  running: false,
+  paused: false,
+
+  start(blockName) {
+    if (!STORY[blockName]) { console.error('未知 Block:', blockName); return; }
+    this.block = blockName; this.idx = 0; this.running = true; this.paused = false;
+    UI.clearChoices();
+    this.step();
+  },
+
+  step() {
+    if (!this.running || this.paused) return;
+    const block = STORY[this.block];
+    if (!block || this.idx >= block.length) { this.running = false; return; }
+    const cmd = block[this.idx++];
+    this.exec(cmd);
+  },
+
+  async exec(cmd) {
+    switch (cmd.t) {
+      case 'msg': {
+        if (cmd.eff) V.apply(cmd.eff);
+        UI.updateStats();
+        if (cmd.who === 'them') UI.setStatus('对方正在输入…', 'typing');
+        await UI.typeMessage(cmd.who, cmd.text);
+        UI.setStatus('在线', 'online');
+        this._maybeO2Decay();
+        if (V.check()) { this.start(V.check()); return; }
+        setTimeout(() => this.step(), 400);
+        break;
+      }
+      case 'sys': {
+        UI.systemLine(cmd.text);
+        this.step();
+        break;
+      }
+      case 'wait': {
+        await UI.wait(cmd.s * 1000);
+        this.step();
+        break;
+      }
+      case 'time': {
+        V.hoursPassed += cmd.hours;
+        V.dayCount += Math.floor(V.hoursPassed / 24) + 1;
+        V.hoursPassed = V.hoursPassed % 24;
+        if (cmd.o2) { V.o2 = Math.max(0, V.o2 + cmd.o2); }
+        if (cmd.label) UI.systemLine('〔 ' + cmd.label + ' 〕');
+        UI.updateStats();
+        if (V.check()) { this.start(V.check()); return; }
+        this.step();
+        break;
+      }
+      case 'choice': {
+        V.choicesMade++;
+        UI.renderChoices(cmd.options, (opt) => {
+          if (opt.eff) V.apply(opt.eff);
+          UI.updateStats();
+          if (V.check()) { this.start(V.check()); return; }
+          this.start(opt.goto);
+        });
+        break;
+      }
+      case 'if': {
+        const val = V[cmd.var];
+        let result = false;
+        switch (cmd.op) {
+          case '>=': result = val >= cmd.val; break;
+          case '<=': result = val <= cmd.val; break;
+          case '==': result = val == cmd.val; break;
+          case '>':  result = val > cmd.val; break;
+          case '<':  result = val < cmd.val; break;
+        }
+        this.start(result ? cmd.then : (cmd.else || this.block));
+        // 注意：若 else 缺省则继续当前块下一条——通过 start(this.block) 会从头跑，为避免循环
+        // 实际设计中 if 总是带 then/else 都跳块
+        break;
+      }
+      case 'goto': { this.start(cmd.block); break; }
+      case 'set': { V[cmd.k] = cmd.v; UI.updateStats(); this.step(); break; }
+      case 'hr':  { V.hr = cmd.v; UI.updateStats(); this.step(); break; }
+      case 'end': { GAMEFLOW.showEnding(cmd); this.running = false; break; }
+      default: console.warn('未知命令:', cmd); this.step();
+    }
+  },
+
+  // 氧气自然衰减（每条消息后按难度系数扣）
+  _maybeO2Decay() {
+    const decay = CONFIG.DIFF[CONFIG.difficulty].o2Decay * 0.5;
+    V.o2 = Math.max(0, V.o2 - decay);
+    UI.updateStats();
+  },
+
+  // 跳过当前打字动画
+  skip() { UI.skipTyping(); },
+};
+
+/* ========================================================================
+ * 模块 5：UI —— 聊天界面渲染（打字机、气泡、资源条、结局屏）
+ * ====================================================================== */
+const UI = {
+  el: {},         // DOM 引用
+  typing: false,  // 正在打字
+  skipReq: false, // 请求跳过
+  timer: null,
+
+  init() {
+    this.el = {
+      chat: document.getElementById('chat'),
+      choices: document.getElementById('choices'),
+      hudName: document.getElementById('hud-name'),
+      hudStatus: document.getElementById('hud-status'),
+      hudAvatar: document.getElementById('hud-avatar'),
+      valO2: document.getElementById('val-o2'),
+      valHr: document.getElementById('val-hr'),
+      valLove: document.getElementById('val-love'),
+      barO2: document.getElementById('bar-o2'),
+      startScreen: document.getElementById('start-screen'),
+      endScreen: document.getElementById('end-screen'),
+      settingsScreen: document.getElementById('settings-screen'),
+    };
+    // 点击消息区跳过打字
+    this.el.chat.addEventListener('click', () => ENGINE.skip());
+    // 星空背景
+    this._makeStars();
+  },
+
+  _makeStars() {
+    const sf = document.getElementById('stars');
+    for (let i = 0; i < 60; i++) {
+      const s = document.createElement('div');
+      s.className = 'star';
+      s.style.left = Math.random() * 100 + '%';
+      s.style.top = Math.random() * 100 + '%';
+      s.style.width = s.style.height = (Math.random() * 2 + 1) + 'px';
+      s.style.animationDelay = Math.random() * 3 + 's';
+      sf.appendChild(s);
+    }
+  },
+
+  setStatus(text, cls) {
+    this.el.hudStatus.textContent = text;
+    this.el.hudStatus.className = 'status' + (cls ? ' ' + cls : '');
+  },
+
+  setHud(name, avatar) {
+    this.el.hudName.textContent = name;
+    this.el.hudAvatar.textContent = avatar;
+  },
+
+  updateStats() {
+    this.el.valO2.textContent = Math.round(V.o2);
+    this.el.barO2.style.width = Math.min(100, V.o2) + '%';
+    this.el.barO2.style.background = V.o2 < 25 ? 'linear-gradient(90deg,#e85c5c,#ff7a9c)'
+      : V.o2 < 50 ? 'linear-gradient(90deg,#e8a838,#e85c5c)'
+      : 'linear-gradient(90deg,#5ec8a5,#4a9eff)';
+    this.el.valHr.textContent = Math.round(V.hr);
+    this.el.valLove.textContent = V.love;
+  },
+
+  // 系统提示行
+  systemLine(text) {
+    const d = document.createElement('div');
+    d.className = 'msg system';
+    d.innerHTML = '<div class="bubble">' + this._esc(text) + '</div>';
+    this.el.chat.appendChild(d);
+    this._scroll();
+  },
+
+  // 打字机显示消息
+  async typeMessage(who, text) {
+    const d = document.createElement('div');
+    d.className = 'msg ' + who;
+    const av = document.createElement('div');
+    av.className = 'av';
+    av.textContent = who === 'them' ? '🛰️' : '👤';
+    const body = document.createElement('div');
+    body.className = 'body';
+    const bubble = document.createElement('div');
+    bubble.className = 'bubble cursor';
+    body.appendChild(bubble);
+    d.appendChild(av); d.appendChild(body);
+    this.el.chat.appendChild(d);
+    this._scroll();
+
+    this.typing = true; this.skipReq = false;
+    const speed = CONFIG.typeSpeed;
+    if (speed === 0) { bubble.textContent = text; bubble.classList.remove('cursor'); }
+    else {
+      for (let i = 0; i < text.length; i++) {
+        if (this.skipReq) { bubble.textContent = text; break; }
+        bubble.textContent = text.slice(0, i + 1);
+        await this._sleep(speed);
+      }
+      bubble.classList.remove('cursor');
+    }
+    // 时间戳
+    const time = document.createElement('div');
+    time.className = 'time';
+    const now = new Date();
+    time.textContent = String(now.getHours()).padStart(2,'0') + ':' + String(now.getMinutes()).padStart(2,'0');
+    body.appendChild(time);
+    this.typing = false;
+    this._scroll();
+  },
+
+  skipTyping() { if (this.typing) this.skipReq = true; },
+
+  wait(ms) { return new Promise(r => this.timer = setTimeout(r, ms)); },
+
+  clearChoices() {
+    this.el.choices.innerHTML = '<div class="hint">苏芮正在输入…</div>';
+  },
+
+  renderChoices(options, onPick) {
+    this.el.choices.innerHTML = '';
+    options.forEach((opt, i) => {
+      const b = document.createElement('button');
+      b.className = 'choice';
+      b.innerHTML = '<span>' + this._esc(opt.text) + '</span><span class="arrow">→</span>';
+      b.addEventListener('click', () => {
+        // 显示玩家选择
+        this._showPlayerChoice(opt.text);
+        // 禁用所有选项
+        [...this.el.choices.querySelectorAll('.choice')].forEach(c => c.disabled = true);
+        onPick(opt);
+      });
+      this.el.choices.appendChild(b);
+    });
+  },
+
+  _showPlayerChoice(text) {
+    const d = document.createElement('div');
+    d.className = 'msg me';
+    const av = document.createElement('div');
+    av.className = 'av'; av.textContent = '👤';
+    const body = document.createElement('div');
+    body.className = 'body';
+    const b = document.createElement('div');
+    b.className = 'bubble'; b.textContent = text;
+    body.appendChild(b);
+    d.appendChild(av); d.appendChild(body);
+    this.el.chat.appendChild(d);
+    this._scroll();
+  },
+
+  _scroll() { this.el.chat.scrollTop = this.el.chat.scrollHeight; },
+  _sleep(ms) { return new Promise(r => setTimeout(r, ms)); },
+  _esc(s) { const d = document.createElement('div'); d.textContent = s; return d.innerHTML; },
+};
+
+/* ========================================================================
+ * 模块 6：GameFlow —— 流程管理（开始/进行中/结局/重新开始）
+ * ====================================================================== */
+const GAMEFLOW = {
+  state: 'start',   // start | playing | ended
+
+  init() {
+    UI.init();
+    // 绑定按钮
+    document.getElementById('btn-start').addEventListener('click', () => this.startGame());
+    document.getElementById('btn-settings').addEventListener('click', () => this.showSettings());
+    document.getElementById('btn-settings-back').addEventListener('click', () => this.hideSettings());
+    document.getElementById('menu-btn').addEventListener('click', () => this.showSettings());
+    document.getElementById('diff-select').addEventListener('change', e => {
+      CONFIG.difficulty = e.target.value;
+      document.getElementById('diff-desc').textContent = CONFIG.DIFF[CONFIG.difficulty].label;
+    });
+    document.getElementById('type-select').addEventListener('change', e => {
+      CONFIG.typeSpeed = parseInt(e.target.value);
+    });
+  },
+
+  startGame() {
+    V.reset();
+    UI.updateStats();
+    UI.setHud('苏芮 · SR-7', '🛰️');
+    UI.setStatus('在线', 'online');
+    UI.el.startScreen.classList.add('hidden');
+    UI.el.endScreen.classList.add('hidden');
+    UI.el.chat.innerHTML = '';
+    this.state = 'playing';
+    ENGINE.start('intro');
+  },
+
+  showSettings() {
+    UI.el.settingsScreen.classList.remove('hidden');
+  },
+  hideSettings() {
+    UI.el.settingsScreen.classList.add('hidden');
+  },
+
+  showEnding(cmd) {
+    this.state = 'ended';
+    const score = this._calcScore(cmd.id);
+    const grade = this._grade(score.total);
+    const achvs = this._achievements();
+
+    let achvHtml = achvs.length
+      ? '<div class="achvs">' + achvs.map(a => '<span class="achv">' + a + '</span>').join('') + '</div>'
+      : '';
+
+    UI.el.endScreen.innerHTML = `
+      <div class="grade ${grade}">${grade}</div>
+      <div class="title">${this._esc(cmd.title)}</div>
+      <div class="score-break">
+        <div class="score-item"><div class="v">${V.love}</div><div class="l">好感度</div></div>
+        <div class="score-item"><div class="v">${Math.round(V.o2)}</div><div class="l">剩余氧气</div></div>
+        <div class="score-item"><div class="v">${V.choicesMade}</div><div class="l">做出的选择</div></div>
+        <div class="score-item"><div class="v">${score.total}</div><div class="l">总分</div></div>
+      </div>
+      <div class="desc">${this._esc(cmd.desc)}</div>
+      ${achvHtml}
+      <button class="btn-primary" id="btn-restart">重新开始</button>
+      <button class="btn-secondary" id="btn-review">查看对话记录</button>
+    `;
+    UI.el.endScreen.classList.remove('hidden');
+    document.getElementById('btn-restart').addEventListener('click', () => this.startGame());
+    document.getElementById('btn-review').addEventListener('click', () => {
+      UI.el.endScreen.classList.add('hidden');
+      UI.el.chat.scrollTop = 0;
+    });
+  },
+
+  _calcScore(endingId) {
+    const base = CONFIG.ENDING_SCORE[endingId] || 0;
+    const loveScore = V.love * 150;
+    const o2Score = Math.round(V.o2) * 5;
+    const timeBonus = Math.round((CONFIG.DIFF[CONFIG.difficulty].timeBonus || 1) * 50);
+    const total = base + loveScore + o2Score + timeBonus;
+    return { base, loveScore, o2Score, timeBonus, total };
+  },
+
+  _grade(total) {
+    const G = CONFIG.GRADE;
+    if (total >= G.S) return 'S';
+    if (total >= G.A) return 'A';
+    if (total >= G.B) return 'B';
+    return 'C';
+  },
+
+  _achievements() {
+    const a = [];
+    if (V.knowPassword) a.push('🔑 密码猎手');
+    if (V.trustHonest) a.push('🤝 诚实之交');
+    if (V.fixedMain) a.push('🔧 主泵修复师');
+    if (V.unlockedPod) a.push('🚀 救生舱解锁');
+    if (V.love >= 8) a.push('💫 深厚羁绊');
+    if (V.o2 >= 80) a.push('🫧 氧气富余');
+    if (V.choseRefuse) a.push('✊ 拒绝永生');
+    return a;
+  },
+
+  _esc(s) { const d = document.createElement('div'); d.textContent = s; return d.innerHTML; },
+};
+
+/* ========================================================================
+ * 入口
+ * ====================================================================== */
+GAMEFLOW.init();
+</script>
+</body>
+</html>

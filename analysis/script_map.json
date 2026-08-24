@@ -1,0 +1,8492 @@
+{
+ "3": [
+  "DOTween.dll",
+  "DG.Tweening.Core",
+  "DOTweenComponent"
+ ],
+ "4": [
+  "Fungus",
+  "Fungus",
+  "Reset"
+ ],
+ "5": [
+  "Unity.Burst",
+  "Unity.Burst.Intrinsics",
+  "X86"
+ ],
+ "6": [
+  "TapSDK.Login.Standalone.Runtime",
+  "TapSDK.Login.Internal",
+  "LoginLanguage"
+ ],
+ "7": [
+  "Fungus",
+  "Fungus",
+  "KeyPressed"
+ ],
+ "8": [
+  "Fungus",
+  "Fungus",
+  "CollectionCommandSort"
+ ],
+ "9": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.login.listener",
+  "HykbV2InitListener"
+ ],
+ "10": [
+  "TapSDK.Login.Standalone.Runtime",
+  "TapSDK.Login.Internal",
+  "AccountManager"
+ ],
+ "11": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "Range"
+ ],
+ "12": [
+  "Fungus",
+  "Fungus",
+  "ColliderVariable"
+ ],
+ "13": [
+  "UnityEngine.UI",
+  "UnityEngine.UI",
+  "LayoutRebuilder"
+ ],
+ "14": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.single",
+  "UnionFcmSDK"
+ ],
+ "15": [
+  "Fungus",
+  "Fungus",
+  "LoadScene"
+ ],
+ "16": [
+  "TapSDK.Compliance.Standalone.Runtime",
+  "TapSDK.Compliance.Model",
+  "PayableResult"
+ ],
+ "17": [
+  "Assembly-CSharp",
+  "CustomCommand",
+  "PlayerChoice"
+ ],
+ "18": [
+  "Assembly-CSharp",
+  "GameUI",
+  "MainUI"
+ ],
+ "19": [
+  "TapSDK.Compliance",
+  "TapSDK.Compliance",
+  "TapTapComplianceOption"
+ ],
+ "20": [
+  "Fungus",
+  "MoonSharp.Interpreter",
+  "ScriptGlobalOptions"
+ ],
+ "21": [
+  "UniTask.TextMeshPro",
+  "Cysharp.Threading.Tasks",
+  "TextMeshProAsyncExtensions"
+ ],
+ "22": [
+  "Fungus",
+  "MoonSharp.Interpreter.Interop",
+  "IUserDataMemberDescriptor"
+ ],
+ "23": [
+  "Unity.Timeline",
+  "UnityEngine.Timeline",
+  "AnimationPreviewUtilities"
+ ],
+ "24": [
+  "Fungus",
+  "MoonSharp.Interpreter.Tree.Statements",
+  "FunctionCallStatement"
+ ],
+ "25": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "SteamRemoteStorage"
+ ],
+ "26": [
+  "UnityEngine.UI",
+  "UnityEngine.UI",
+  "PositionAsUV1"
+ ],
+ "27": [
+  "TapSDK.Core.Runtime",
+  "TapSDK.Core.Internal.Utils",
+  "UrlUtils"
+ ],
+ "28": [
+  "Assembly-CSharp",
+  "",
+  "PlayerResMgr"
+ ],
+ "29": [
+  "Fungus",
+  "MoonSharp.Interpreter",
+  "DynamicExpressionException"
+ ],
+ "30": [
+  "TapSDK.Login.Standalone.Runtime",
+  "TapSDK.Login.Internal.Http",
+  "TokenData"
+ ],
+ "31": [
+  "Unity.Timeline",
+  "UnityEngine.Timeline",
+  "AnimationPlayableAsset"
+ ],
+ "32": [
+  "TapSDK.Core.Runtime",
+  "TapSDK.Core",
+  "Json"
+ ],
+ "33": [
+  "Fungus",
+  "MoonSharp.Interpreter",
+  "UserData"
+ ],
+ "34": [
+  "Unity.2D.Animation.Runtime",
+  "UnityEngine.U2D.Animation",
+  "UpdateOrder"
+ ],
+ "35": [
+  "Fungus",
+  "Fungus",
+  "PlayRandomSound"
+ ],
+ "36": [
+  "YuzeInspectorTool",
+  "YuzeToolkit",
+  "FixedListAttribute"
+ ],
+ "37": [
+  "Fungus",
+  "Fungus",
+  "Call"
+ ],
+ "38": [
+  "Fungus",
+  "MoonSharp.Interpreter",
+  "Extension_Methods"
+ ],
+ "39": [
+  "Unity.Burst",
+  "Unity.Burst.Intrinsics",
+  "Arm"
+ ],
+ "40": [
+  "Unity.TextMeshPro",
+  "TMPro",
+  "TMP_SubMeshUI"
+ ],
+ "41": [
+  "Unity.Collections",
+  "Unity.Jobs",
+  "EarlyInitHelpers"
+ ],
+ "42": [
+  "Fungus",
+  "MoonSharp.Interpreter",
+  "CallbackFunction"
+ ],
+ "43": [
+  "YuzeInspectorTool",
+  "YuzeToolkit",
+  "ButtonAttribute"
+ ],
+ "44": [
+  "UniTask",
+  "Cysharp.Threading.Tasks",
+  "UniTask"
+ ],
+ "45": [
+  "Unity.2D.SpriteShape.Runtime",
+  "UnityEngine.U2D",
+  "SpriteShapeGeometryModifier"
+ ],
+ "46": [
+  "Fungus",
+  "Fungus",
+  "SetAnimTrigger"
+ ],
+ "47": [
+  "Fungus",
+  "Fungus",
+  "FlowchartData"
+ ],
+ "48": [
+  "Fungus",
+  "MoonSharp.Interpreter.Interop.UserDataRegistries",
+  "ExtensionMethodsRegistry"
+ ],
+ "49": [
+  "Assembly-CSharp",
+  "SO",
+  "UiAnimatorConfig"
+ ],
+ "50": [
+  "TapSDK.Compliance",
+  "TapSDK.Compliance.Internal.Init",
+  "ComplianceInitTask"
+ ],
+ "51": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "bool2"
+ ],
+ "52": [
+  "TapSDK.Compliance.Standalone.Runtime",
+  "TapSDK.Compliance.Model",
+  "VerificationResult"
+ ],
+ "53": [
+  "Unity.TextMeshPro",
+  "TMPro",
+  "TMP_SubMesh"
+ ],
+ "54": [
+  "Unity.Collections",
+  "Unity.Collections",
+  "DoubleRewindableAllocators"
+ ],
+ "55": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "UniTaskAsyncEnumerable"
+ ],
+ "56": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "SteamGameServerStats"
+ ],
+ "57": [
+  "Fungus",
+  "MoonSharp.Interpreter.CoreLib.IO",
+  "StreamFileUserDataBase"
+ ],
+ "58": [
+  "Assembly-CSharp",
+  "OverallTK.Generic",
+  "Extension"
+ ],
+ "59": [
+  "Unity.Burst",
+  "Unity.Burst.Intrinsics",
+  "Arm"
+ ],
+ "60": [
+  "Fungus",
+  "Fungus",
+  "Fullscreen"
+ ],
+ "61": [
+  "Unity.Burst",
+  "Unity.Burst.Intrinsics",
+  "X86"
+ ],
+ "62": [
+  "Fungus",
+  "",
+  "SfxrCacheSurrogate"
+ ],
+ "63": [
+  "Assembly-CSharp",
+  "CustomEventHandler",
+  "OnGameStart"
+ ],
+ "64": [
+  "Unity.2D.SpriteShape.Runtime",
+  "Unity.SpriteShape.External.LibTessDotNet",
+  "PQHandle"
+ ],
+ "65": [
+  "Unity.Burst",
+  "Unity.Burst.Intrinsics",
+  "X86"
+ ],
+ "66": [
+  "Unity.2D.IK.Runtime",
+  "UnityEngine.U2D.IK",
+  "IKManager2D"
+ ],
+ "67": [
+  "Unity.2D.Animation.Runtime",
+  "UnityEngine.U2D.Animation",
+  "UpdateBoundJob"
+ ],
+ "68": [
+  "Unity.TextMeshPro",
+  "TMPro",
+  "TMP_FontAssetUtilities"
+ ],
+ "69": [
+  "TapSDK.Core.Standalone.Runtime",
+  "TapSDK.Core.Standalone.Internal",
+  "EventSender"
+ ],
+ "70": [
+  "UnityEngine.UI",
+  "UnityEngine.EventSystems",
+  "UIBehaviour"
+ ],
+ "71": [
+  "UniTask",
+  "Cysharp.Threading.Tasks.Triggers",
+  "IAsyncFixedUpdateHandler"
+ ],
+ "72": [
+  "Fungus",
+  "Fungus",
+  "SavePoint"
+ ],
+ "73": [
+  "Fungus",
+  "MoonSharp.Interpreter.Execution.Scopes",
+  "BuildTimeScopeBlock"
+ ],
+ "74": [
+  "Fungus",
+  "MoonSharp.Interpreter.Compatibility.Frameworks",
+  "FrameworkClrBase"
+ ],
+ "75": [
+  "TapSDK.Core.Runtime",
+  "TapSDK.Core",
+  "SafeDictionary"
+ ],
+ "76": [
+  "TapSDK.Compliance",
+  "TapSDK.Compliance",
+  "TapTapCompliance"
+ ],
+ "77": [
+  "UnityEngine.UI",
+  "UnityEngine.UI",
+  "CanvasScaler"
+ ],
+ "78": [
+  "Fungus",
+  "MoonSharp.Interpreter",
+  "MoonSharpUserDataAttribute"
+ ],
+ "79": [
+  "Fungus",
+  "Fungus",
+  "RandomFloat"
+ ],
+ "80": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "ISteamNetworkingConnectionSignaling"
+ ],
+ "81": [
+  "UnityEngine.UI",
+  "UnityEngine.UI",
+  "Dropdown"
+ ],
+ "82": [
+  "YuzeInspectorTool",
+  "YuzeToolkit",
+  "TypeSelectorAttribute"
+ ],
+ "83": [
+  "Fungus",
+  "Fungus",
+  "ScaleFrom"
+ ],
+ "84": [
+  "Fungus",
+  "Fungus",
+  "StopBlock"
+ ],
+ "85": [
+  "Unity.Timeline",
+  "UnityEngine.Timeline",
+  "AudioClipProperties"
+ ],
+ "86": [
+  "Unity.2D.Animation.Runtime",
+  "UnityEngine.U2D.Animation",
+  "CpuDeformationSystem"
+ ],
+ "87": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "PartyBeaconID_t"
+ ],
+ "88": [
+  "TapSDK.Core.Standalone.Runtime",
+  "TapSDK.Core.Standalone",
+  "TapClientStandalone"
+ ],
+ "89": [
+  "Fungus",
+  "MoonSharp.Interpreter",
+  "LuaTypeExtensions"
+ ],
+ "90": [
+  "Fungus",
+  "MoonSharp.Interpreter.Debugging",
+  "DebuggerAction"
+ ],
+ "91": [
+  "Unity.Collections",
+  "Unity.Collections",
+  "NativeHashMapDispose"
+ ],
+ "92": [
+  "UniTask",
+  "Cysharp.Threading.Tasks.Triggers",
+  "AsyncAwakeTrigger"
+ ],
+ "93": [
+  "TapSDK.Login.Standalone.Runtime",
+  "TapSDK.Login.Standalone",
+  "IComplianceProvider"
+ ],
+ "94": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "SequenceEqual"
+ ],
+ "95": [
+  "Fungus",
+  "MoonSharp.Interpreter.Serialization",
+  "SerializationExtensions"
+ ],
+ "96": [
+  "YuzeInspectorTool",
+  "YuzeToolkit",
+  "DisplayIfAttribute"
+ ],
+ "97": [
+  "TapSDK.Core.Standalone.Runtime",
+  "TapSDK.Core.Standalone.Internal.Http",
+  "TapHttpUtils"
+ ],
+ "98": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "UGCHandle_t"
+ ],
+ "99": [
+  "TapSDK.Core.Standalone.Runtime",
+  "TapSDK.Core.Standalone.Internal.Openlog",
+  "TapCoreTracker"
+ ],
+ "100": [
+  "Fungus",
+  "Fungus",
+  "QuaternionProperty"
+ ],
+ "101": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "SteamGameServerInventory"
+ ],
+ "102": [
+  "Fungus",
+  "Fungus",
+  "ShowSprite"
+ ],
+ "103": [
+  "Fungus",
+  "Fungus",
+  "ButtonClicked"
+ ],
+ "104": [
+  "TapSDK.Compliance",
+  "TapSDK.Compliance.Internal",
+  "ComplianceJobManager"
+ ],
+ "105": [
+  "Unity.TextMeshPro",
+  "TMPro",
+  "MaterialReferenceManager"
+ ],
+ "106": [
+  "TapSDK.Compliance.Standalone.Runtime",
+  "TapSDK.Compliance",
+  "ComplianceWorker"
+ ],
+ "107": [
+  "Fungus",
+  "Fungus",
+  "BlockSignals"
+ ],
+ "108": [
+  "Fungus",
+  "Fungus",
+  "GameObjectProperty"
+ ],
+ "109": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.im.listener",
+  "UnityIMFriendListListener"
+ ],
+ "110": [
+  "TapSDK.Login.Standalone.Runtime",
+  "TapSDK.Login.Standalone.Internal",
+  "TapLoginTracker"
+ ],
+ "111": [
+  "Fungus",
+  "Fungus",
+  "TaskManager"
+ ],
+ "112": [
+  "Unity.Collections",
+  "Unity.Collections.LowLevel.Unsafe",
+  "HashSetExtensions"
+ ],
+ "113": [
+  "Assembly-CSharp",
+  "CustomCommand",
+  "EndMark"
+ ],
+ "114": [
+  "UnityEngine.UI",
+  "UnityEngine.UI",
+  "RawImage"
+ ],
+ "115": [
+  "Unity.Collections",
+  "Unity.Collections.LowLevel.Unsafe.NotBurstCompatible",
+  "Extensions"
+ ],
+ "116": [
+  "Fungus",
+  "MoonSharp.Interpreter",
+  "Closure"
+ ],
+ "117": [
+  "Unity.Collections",
+  "Unity.Collections",
+  "DataStreamWriter"
+ ],
+ "118": [
+  "TapSDK.Login.Standalone.Runtime",
+  "TapSDK.Login.Internal",
+  "ContainerWindow"
+ ],
+ "119": [
+  "Unity.2D.Tilemap.Extras",
+  "UnityEngine.Tilemaps",
+  "AnimatedTile"
+ ],
+ "120": [
+  "UnityEngine.UI",
+  "UnityEngine.UI",
+  "FontData"
+ ],
+ "121": [
+  "Fungus",
+  "MoonSharp.Interpreter",
+  "InternalErrorException"
+ ],
+ "122": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "ScreenshotHandle"
+ ],
+ "123": [
+  "Fungus",
+  "Fungus",
+  "OpenURL"
+ ],
+ "124": [
+  "UniTask",
+  "Cysharp.Threading.Tasks",
+  "UniTaskExtensions"
+ ],
+ "125": [
+  "Unity.2D.Animation.Runtime",
+  "UnityEngine.U2D.Animation",
+  "SpriteLibraryUtility"
+ ],
+ "126": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "AccountID_t"
+ ],
+ "127": [
+  "UniTask",
+  "Cysharp.Threading.Tasks",
+  "Progress"
+ ],
+ "128": [
+  "Fungus",
+  "Fungus",
+  "GameObjectCollection"
+ ],
+ "129": [
+  "UnityEngine.UI",
+  "UnityEngine.EventSystems",
+  "BaseInput"
+ ],
+ "130": [
+  "Fungus",
+  "MoonSharp.Interpreter.CoreLib.StringLib",
+  "StringRange"
+ ],
+ "131": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.im.listener",
+  "UnityIMFriendOperationResultListListener"
+ ],
+ "132": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "HAuthTicket"
+ ],
+ "133": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.single",
+  "UnionFcmListener"
+ ],
+ "134": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "SteamNetworking"
+ ],
+ "135": [
+  "Unity.Timeline",
+  "UnityEngine.Timeline",
+  "SignalEmitter"
+ ],
+ "136": [
+  "Unity.Timeline",
+  "UnityEngine.Timeline",
+  "ControlTrack"
+ ],
+ "137": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "SteamDatagramRelayAuthTicket"
+ ],
+ "138": [
+  "TapSDK.Compliance.Standalone.Runtime",
+  "TapSDK.Compliance.Model",
+  "UserState"
+ ],
+ "139": [
+  "TapSDK.License.Standalone.Runtime",
+  "TapSDK.License.Standalone",
+  "TaplicenseTracker"
+ ],
+ "140": [
+  "TapSDK.Login.Standalone.Runtime",
+  "TapSDK.Login.Internal.Http",
+  "ProfileData"
+ ],
+ "141": [
+  "Fungus",
+  "Fungus",
+  "ControllerColliderHitVariable"
+ ],
+ "142": [
+  "Fungus",
+  "MoonSharp.Interpreter.Interop",
+  "ArrayMemberDescriptor"
+ ],
+ "143": [
+  "Unity.Burst",
+  "Unity.Burst.CompilerServices",
+  "AssumeRangeAttribute"
+ ],
+ "144": [
+  "Fungus",
+  "MoonSharp.Interpreter.Interop",
+  "PropertyMemberDescriptor"
+ ],
+ "145": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "SteamGameServerNetworkingSockets"
+ ],
+ "146": [
+  "Fungus",
+  "Fungus",
+  "CallMethod"
+ ],
+ "147": [
+  "Fungus",
+  "MoonSharp.Interpreter",
+  "Coroutine"
+ ],
+ "148": [
+  "TapSDK.Core.Runtime",
+  "TapSDK.UI.AillieoTech",
+  "ScrollViewEx"
+ ],
+ "149": [
+  "Fungus",
+  "Fungus",
+  "StringFormatter"
+ ],
+ "150": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "uint4x4"
+ ],
+ "151": [
+  "Assembly-CSharp-firstpass",
+  "DG.Tweening",
+  "DOTweenModuleSprite"
+ ],
+ "152": [
+  "Assembly-CSharp",
+  "",
+  "BillboardDemo"
+ ],
+ "153": [
+  "Fungus",
+  "Fungus",
+  "Draggable2D"
+ ],
+ "154": [
+  "Fungus",
+  "Fungus",
+  "ElseIf"
+ ],
+ "155": [
+  "Fungus",
+  "Fungus",
+  "AllVariableTypes"
+ ],
+ "156": [
+  "Fungus",
+  "Fungus",
+  "PlayMusic"
+ ],
+ "157": [
+  "Assembly-CSharp",
+  "",
+  "IMFriendList"
+ ],
+ "158": [
+  "Fungus",
+  "Fungus",
+  "RotateAdd"
+ ],
+ "159": [
+  "UnityEngine.UI",
+  "UnityEngine.UI",
+  "ScrollRect"
+ ],
+ "160": [
+  "UniTask",
+  "Cysharp.Threading.Tasks",
+  "UnityAsyncExtensions"
+ ],
+ "161": [
+  "Fungus",
+  "MoonSharp.Interpreter.Interop.Converters",
+  "ScriptToClrConversions"
+ ],
+ "162": [
+  "Assembly-CSharp",
+  "CustomCommand",
+  "DefaultChoice"
+ ],
+ "163": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "UniTaskAsyncEnumerable"
+ ],
+ "164": [
+  "Fungus",
+  "MoonSharp.Interpreter.Tree.Statements",
+  "EmptyStatement"
+ ],
+ "165": [
+  "Fungus",
+  "MoonSharp.Interpreter.CoreLib",
+  "OsSystemModule"
+ ],
+ "166": [
+  "Assembly-CSharp",
+  "CustomCommand",
+  "WaitCondition"
+ ],
+ "167": [
+  "Fungus",
+  "MoonSharp.Interpreter",
+  "TablePair"
+ ],
+ "168": [
+  "Fungus",
+  "Fungus",
+  "SaveVariable"
+ ],
+ "169": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.achievement.bean",
+  "HykbAchievementInfo"
+ ],
+ "170": [
+  "Unity.2D.Animation.Runtime",
+  "UnityEngine.U2D.Animation",
+  "NativeArrayHelpers"
+ ],
+ "171": [
+  "Fungus",
+  "Fungus",
+  "ReadTextFile"
+ ],
+ "172": [
+  "TapSDK.Core.Standalone.Runtime",
+  "TapSDK.Core.Standalone.Internal.Http",
+  "TapHttpResponse"
+ ],
+ "173": [
+  "TapSDK.Core.Runtime",
+  "TapSDK.Core",
+  "TapError"
+ ],
+ "174": [
+  "Fungus",
+  "MoonSharp.Interpreter.Interop.UserDataRegistries",
+  "TypeDescriptorRegistry"
+ ],
+ "175": [
+  "Fungus",
+  "Fungus",
+  "SelectOnEnable"
+ ],
+ "176": [
+  "Fungus",
+  "Fungus",
+  "ForEach"
+ ],
+ "177": [
+  "Assembly-CSharp",
+  "",
+  "ResMgr"
+ ],
+ "178": [
+  "Unity.2D.Animation.Runtime",
+  "UnityEngine.U2D.Animation",
+  "SpriteCategoryEntryOverride"
+ ],
+ "179": [
+  "Unity.Timeline",
+  "UnityEngine.Timeline",
+  "TimeControlPlayable"
+ ],
+ "180": [
+  "Unity.Timeline",
+  "UnityEngine.Timeline",
+  "ILayerable"
+ ],
+ "181": [
+  "Fungus",
+  "Fungus",
+  "CollectionCommandContainsAll"
+ ],
+ "182": [
+  "TapSDK.Login.Standalone.Runtime",
+  "TapSDK.Login.Internal",
+  "QRCodeController"
+ ],
+ "183": [
+  "Fungus",
+  "MoonSharp.Interpreter.Interop",
+  "ProxyUserDataDescriptor"
+ ],
+ "184": [
+  "Fungus",
+  "MoonSharp.Interpreter.CoreLib.IO",
+  "FileUserDataBase"
+ ],
+ "185": [
+  "Fungus",
+  "MoonSharp.Interpreter.Tree.Expressions",
+  "BinaryOperatorExpression"
+ ],
+ "186": [
+  "TapSDK.Login.Standalone.Runtime",
+  "TapSDK.Login.Internal",
+  "WebLoginRequestManager"
+ ],
+ "187": [
+  "UnityEngine.UI",
+  "UnityEngine.EventSystems",
+  "BaseInputModule"
+ ],
+ "188": [
+  "Unity.Burst",
+  "Unity.Burst",
+  "BurstCompiler"
+ ],
+ "189": [
+  "Fungus",
+  "MoonSharp.Interpreter",
+  "MoonSharpHiddenAttribute"
+ ],
+ "190": [
+  "Unity.Timeline",
+  "UnityEngine.Timeline",
+  "TimelineUndo"
+ ],
+ "191": [
+  "Assembly-CSharp",
+  "",
+  "JsonData"
+ ],
+ "192": [
+  "Fungus",
+  "MoonSharp.VsCodeDebugger",
+  "MoonSharpVsCodeDebugServer"
+ ],
+ "193": [
+  "UniTask",
+  "Cysharp.Threading.Tasks.Internal",
+  "StateTuple"
+ ],
+ "194": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "SteamVideo"
+ ],
+ "195": [
+  "Fungus",
+  "MoonSharp.Interpreter.Tree",
+  "NodeBase"
+ ],
+ "196": [
+  "TapSDK.Login.Runtime",
+  "TapSDK.Login.Internal",
+  "Region"
+ ],
+ "197": [
+  "Unity.TextMeshPro",
+  "TMPro",
+  "TMP_SpriteCharacter"
+ ],
+ "198": [
+  "Assembly-CSharp",
+  "SO",
+  "DailyInsertConfigs"
+ ],
+ "199": [
+  "Fungus",
+  "MoonSharp.Interpreter.Execution.VM",
+  "Processor"
+ ],
+ "200": [
+  "Fungus",
+  "Fungus",
+  "FadeScreen"
+ ],
+ "201": [
+  "Fungus",
+  "Fungus",
+  "ToInt"
+ ],
+ "202": [
+  "Unity.TextMeshPro",
+  "TMPro",
+  "TMP_FontStyleStack"
+ ],
+ "203": [
+  "UnityEngine.UI",
+  "UnityEngine.UI",
+  "IMaterialModifier"
+ ],
+ "204": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "UniTaskAsyncEnumerable"
+ ],
+ "205": [
+  "Unity.TextMeshPro",
+  "TMPro",
+  "TMP_Compatibility"
+ ],
+ "206": [
+  "Fungus",
+  "Fungus",
+  "LuaStore"
+ ],
+ "207": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "int3x3"
+ ],
+ "208": [
+  "Fungus",
+  "Fungus",
+  "Vector4Property"
+ ],
+ "209": [
+  "Fungus",
+  "Fungus",
+  "BasePhysicsEventHandler"
+ ],
+ "210": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "bool3x2"
+ ],
+ "211": [
+  "Unity.Timeline",
+  "UnityEngine.Timeline",
+  "ActivationTrack"
+ ],
+ "212": [
+  "UniTask",
+  "Cysharp.Threading.Tasks.Internal",
+  "ContinuationQueue"
+ ],
+ "213": [
+  "Fungus",
+  "Fungus",
+  "IntCollection"
+ ],
+ "214": [
+  "Fungus",
+  "Fungus",
+  "BaseLeanTweenCommand"
+ ],
+ "215": [
+  "Fungus",
+  "Fungus",
+  "AudioSourceProperty"
+ ],
+ "216": [
+  "Unity.2D.IK.Runtime",
+  "UnityEngine.U2D.IK",
+  "Limb"
+ ],
+ "217": [
+  "TapSDK.Core.Runtime",
+  "TapSDK.Core.Internal",
+  "PlatformTypeUtils"
+ ],
+ "218": [
+  "Fungus",
+  "Fungus",
+  "RigidbodyVariable"
+ ],
+ "219": [
+  "Assembly-CSharp-firstpass",
+  "DG.Tweening",
+  "DOTweenModulePhysics2D"
+ ],
+ "220": [
+  "Assembly-CSharp",
+  "CustomCommand",
+  "BanEHControl"
+ ],
+ "221": [
+  "UnityEngine.UI",
+  "UnityEngine.EventSystems",
+  "IEventSystemHandler"
+ ],
+ "222": [
+  "TapSDK.Compliance.Standalone.Runtime",
+  "TapSDK.Compliance",
+  "CompliancePoll"
+ ],
+ "223": [
+  "Fungus",
+  "Fungus",
+  "Pow"
+ ],
+ "224": [
+  "Fungus",
+  "Fungus",
+  "LoadVariable"
+ ],
+ "225": [
+  "TapSDK.Core.Standalone.Runtime",
+  "TapSDK.Core.Standalone.Internal",
+  "Constants"
+ ],
+ "226": [
+  "Unity.2D.Animation.Runtime",
+  "UnityEngine.U2D.Animation",
+  "SpriteSkinHelpers"
+ ],
+ "227": [
+  "Unity.Collections",
+  "Unity.Collections.LowLevel.Unsafe",
+  "UnsafeScratchAllocator"
+ ],
+ "228": [
+  "Assembly-CSharp",
+  "",
+  "FlowchartMgr"
+ ],
+ "229": [
+  "Unity.Burst",
+  "Unity.Burst.Editor",
+  "BurstAssemblyDisable"
+ ],
+ "230": [
+  "YuzeInspectorTool",
+  "YuzeToolkit",
+  "DisplayIfMatchAttribute"
+ ],
+ "231": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "UniTaskAsyncEnumerable"
+ ],
+ "232": [
+  "UniTask",
+  "Cysharp.Threading.Tasks",
+  "UniTaskScheduler"
+ ],
+ "233": [
+  "TapSDK.Compliance.Standalone.Runtime",
+  "TapSDK.Compliance.Internal",
+  "TaptapComplianceRetryAlertController"
+ ],
+ "234": [
+  "TapSDK.Core.Runtime",
+  "TapSDK.Core",
+  "TapLogger"
+ ],
+ "235": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "AppId_t"
+ ],
+ "236": [
+  "Fungus",
+  "Fungus",
+  "IFungusCollection"
+ ],
+ "237": [
+  "Assembly-CSharp",
+  "",
+  "DataMgr"
+ ],
+ "238": [
+  "Fungus",
+  "MoonSharp.Interpreter.CoreLib",
+  "ErrorHandlingModule"
+ ],
+ "239": [
+  "Fungus",
+  "MoonSharp.Interpreter.Compatibility.Frameworks",
+  "FrameworkCurrent"
+ ],
+ "240": [
+  "UnityEngine.UI",
+  "UnityEngine.UI",
+  "SpriteState"
+ ],
+ "241": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "AffineTransform"
+ ],
+ "242": [
+  "Assembly-CSharp",
+  "",
+  "SingleDemo"
+ ],
+ "243": [
+  "Fungus",
+  "Fungus",
+  "Character"
+ ],
+ "244": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "Any"
+ ],
+ "245": [
+  "UnityEngine.UI",
+  "UnityEngine.EventSystems",
+  "RaycasterManager"
+ ],
+ "246": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.login",
+  "HykbLogin"
+ ],
+ "247": [
+  "Fungus",
+  "MoonSharp.Interpreter.Tree.Expressions",
+  "TableConstructor"
+ ],
+ "248": [
+  "Unity.Burst",
+  "Unity.Burst",
+  "BurstRuntime"
+ ],
+ "249": [
+  "Unity.TextMeshPro",
+  "TMPro",
+  "TMP_Settings"
+ ],
+ "250": [
+  "TapSDK.Core.Runtime",
+  "TapSDK.UI",
+  "LoadingPanelController"
+ ],
+ "251": [
+  "Unity.Collections",
+  "Unity.Collections.LowLevel.Unsafe",
+  "UnsafeDisposeJob"
+ ],
+ "252": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "double4x2"
+ ],
+ "253": [
+  "Unity.TextMeshPro",
+  "TMPro",
+  "TMP_GlyphValueRecord"
+ ],
+ "254": [
+  "TapSDK.Compliance.Standalone.Runtime",
+  "TapSDK.Compliance",
+  "TapLoginPermissionConfig"
+ ],
+ "255": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.im.bean",
+  "HykbIMUserInfo"
+ ],
+ "256": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "noise"
+ ],
+ "257": [
+  "Assembly-CSharp",
+  "CustomCommand.Base",
+  "ChoiceBase"
+ ],
+ "258": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "SteamClient"
+ ],
+ "259": [
+  "Fungus",
+  "Fungus",
+  "ILocalizable"
+ ],
+ "260": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "SteamMusicRemote"
+ ],
+ "261": [
+  "Fungus",
+  "Fungus",
+  "CommandCopyBuffer"
+ ],
+ "262": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "SteamNetworkingUtils"
+ ],
+ "263": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.login.listener",
+  "HykbAntiListener"
+ ],
+ "264": [
+  "Fungus",
+  "MoonSharp.Interpreter.Tree",
+  "Token"
+ ],
+ "265": [
+  "Fungus",
+  "MoonSharp.Interpreter.Interop.Converters",
+  "NumericConversions"
+ ],
+ "266": [
+  "Fungus",
+  "Fungus",
+  "Clamp"
+ ],
+ "267": [
+  "Fungus",
+  "MoonSharp.Interpreter",
+  "Table"
+ ],
+ "268": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "InputActionSetHandle_t"
+ ],
+ "269": [
+  "Fungus",
+  "MoonSharp.Interpreter.CoreLib",
+  "OsTimeModule"
+ ],
+ "270": [
+  "Unity.2D.Animation.Runtime",
+  "UnityEngine.U2D.Animation",
+  "MeshUtilities"
+ ],
+ "271": [
+  "Unity.Collections",
+  "Unity.Collections.LowLevel.Unsafe",
+  "UnsafeStream"
+ ],
+ "272": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "int2"
+ ],
+ "273": [
+  "Fungus",
+  "Fungus",
+  "IStringLocationIdentifier"
+ ],
+ "274": [
+  "TapSDK.Compliance.Standalone.Runtime",
+  "TapSDK.Compliance",
+  "ComplianceNewJob"
+ ],
+ "275": [
+  "Fungus",
+  "MoonSharp.Interpreter.Interop",
+  "PropertyTableAssigner"
+ ],
+ "276": [
+  "Fungus",
+  "Fungus",
+  "ColliderCollection"
+ ],
+ "277": [
+  "Fungus",
+  "MoonSharp.Interpreter.Interop",
+  "ReflectionSpecialName"
+ ],
+ "278": [
+  "Fungus",
+  "MoonSharp.Interpreter.Interop",
+  "StandardUserDataDescriptor"
+ ],
+ "279": [
+  "Unity.Timeline",
+  "UnityEngine.Timeline",
+  "MarkerTrack"
+ ],
+ "280": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "float4x2"
+ ],
+ "281": [
+  "UnityEngine.UI",
+  "UnityEngine.UI",
+  "Scrollbar"
+ ],
+ "282": [
+  "Assembly-CSharp",
+  "",
+  "GameMgr"
+ ],
+ "283": [
+  "Fungus",
+  "MoonSharp.Interpreter.Execution",
+  "IClosureBuilder"
+ ],
+ "284": [
+  "Fungus",
+  "MoonSharp.Interpreter.Tree.Expressions",
+  "DynamicExprExpression"
+ ],
+ "285": [
+  "TapSDK.Login.Standalone.Runtime",
+  "TapSDK.Login.Internal",
+  "UIManager"
+ ],
+ "286": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "SteamNetworkingConfigValue_t"
+ ],
+ "287": [
+  "Fungus",
+  "MoonSharp.Interpreter",
+  "SyntaxErrorException"
+ ],
+ "288": [
+  "Fungus",
+  "Fungus",
+  "SaveManagerSignals"
+ ],
+ "289": [
+  "Fungus",
+  "Fungus",
+  "CollectionCommandRemoveAllOf"
+ ],
+ "290": [
+  "Assembly-CSharp",
+  "Utilities",
+  "ToastHelper"
+ ],
+ "291": [
+  "Fungus",
+  "MoonSharp.Interpreter.Execution.VM",
+  "Processor"
+ ],
+ "292": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "UniTaskAsyncEnumerable"
+ ],
+ "293": [
+  "TapSDK.Core.Runtime",
+  "TapSDK.Core.Internal.Init",
+  "IInitTask"
+ ],
+ "294": [
+  "Fungus",
+  "Fungus",
+  "SetAudioPitch"
+ ],
+ "295": [
+  "UnityEngine.UI",
+  "UnityEngine.EventSystems",
+  "TouchInputModule"
+ ],
+ "296": [
+  "Fungus",
+  "MoonSharp.Interpreter.Interop.LuaStateInterop",
+  "LuaBase"
+ ],
+ "297": [
+  "Fungus",
+  "Fungus",
+  "MessageReceived"
+ ],
+ "298": [
+  "Fungus",
+  "Fungus",
+  "SetSliderValue"
+ ],
+ "299": [
+  "Unity.TextMeshPro",
+  "TMPro",
+  "TMP_InputField"
+ ],
+ "300": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "bool2x3"
+ ],
+ "301": [
+  "UniTask",
+  "Cysharp.Threading.Tasks",
+  "UniTask"
+ ],
+ "302": [
+  "TapSDK.Core.Standalone.Runtime",
+  "TapSDK.Core.Standalone.Internal",
+  "Identity"
+ ],
+ "303": [
+  "Fungus",
+  "MoonSharp.Interpreter.Tree.Statements",
+  "FunctionDefinitionStatement"
+ ],
+ "304": [
+  "TapSDK.Core.Runtime",
+  "TapSDK.Core",
+  "TapEngineBridgeResult"
+ ],
+ "305": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.auxs.listener",
+  "HykbAuxActivationCheckListener"
+ ],
+ "306": [
+  "TapSDK.Core.Runtime",
+  "TapSDK.Core.Internal.Utils",
+  "TapVerifyInitStateUtils"
+ ],
+ "307": [
+  "Unity.Burst",
+  "Unity.Burst",
+  "NoAliasAttribute"
+ ],
+ "308": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "SteamLeaderboardEntries_t"
+ ],
+ "309": [
+  "Fungus",
+  "Fungus",
+  "DebugLog"
+ ],
+ "310": [
+  "UnityEngine.UI",
+  "UnityEngine.UI",
+  "ToggleGroup"
+ ],
+ "311": [
+  "Fungus",
+  "Fungus",
+  "TransformProperty"
+ ],
+ "312": [
+  "Fungus",
+  "Fungus",
+  "Collision2DVariable"
+ ],
+ "313": [
+  "UnityEngine.UI",
+  "UnityEngine.UI",
+  "HorizontalLayoutGroup"
+ ],
+ "314": [
+  "UnityEngine.UI",
+  "UnityEngine.UI",
+  "LayoutElement"
+ ],
+ "315": [
+  "Unity.2D.IK.Runtime",
+  "UnityEngine.U2D.IK",
+  "LimbSolver2D"
+ ],
+ "316": [
+  "Unity.TextMeshPro",
+  "TMPro",
+  "TMP_Style"
+ ],
+ "317": [
+  "Fungus",
+  "Fungus",
+  "ScaleLean"
+ ],
+ "318": [
+  "Fungus",
+  "MoonSharp.Interpreter.Interop.RegistrationPolicies",
+  "PermanentRegistrationPolicy"
+ ],
+ "319": [
+  "Fungus",
+  "Fungus",
+  "CollectionCommandCount"
+ ],
+ "320": [
+  "YuzeInspectorTool",
+  "YuzeToolkit",
+  "SerializedType"
+ ],
+ "321": [
+  "UnityEngine.UI",
+  "UnityEngine.UI",
+  "Mask"
+ ],
+ "322": [
+  "Fungus",
+  "Fungus",
+  "TextureProperty"
+ ],
+ "323": [
+  "Fungus",
+  "MoonSharp.Interpreter",
+  "TailCallData"
+ ],
+ "324": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "SteamInputActionEvent_t"
+ ],
+ "325": [
+  "Fungus",
+  "Fungus",
+  "StringSubstituter"
+ ],
+ "326": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "SteamLeaderboard_t"
+ ],
+ "327": [
+  "Unity.TextMeshPro",
+  "TMPro",
+  "TMP_DefaultControls"
+ ],
+ "328": [
+  "UnityEngine.UI",
+  "UnityEngine.UI",
+  "ContentSizeFitter"
+ ],
+ "329": [
+  "Unity.Timeline",
+  "UnityEngine.Timeline",
+  "Extrapolation"
+ ],
+ "330": [
+  "Fungus",
+  "MoonSharp.Interpreter.Execution",
+  "RuntimeScopeFrame"
+ ],
+ "331": [
+  "TapSDK.Core.Runtime",
+  "TapSDK.Core.Internal.Utils",
+  "EventManager"
+ ],
+ "332": [
+  "Fungus",
+  "Fungus",
+  "CollectionBaseIntCommand"
+ ],
+ "333": [
+  "Fungus",
+  "MoonSharp.Interpreter.Tree.Statements",
+  "GotoStatement"
+ ],
+ "334": [
+  "TapSDK.Core.Runtime",
+  "TapSDK.Core",
+  "DataStorage"
+ ],
+ "335": [
+  "Unity.TextMeshPro",
+  "TMPro",
+  "TextContainer"
+ ],
+ "336": [
+  "Assembly-CSharp",
+  "CustomCommand",
+  "WaitTime"
+ ],
+ "337": [
+  "UnityEngine.UI",
+  "UnityEngine.UI",
+  "RectMask2D"
+ ],
+ "338": [
+  "Fungus",
+  "Fungus",
+  "Wait"
+ ],
+ "339": [
+  "Fungus",
+  "Fungus",
+  "EventHandler"
+ ],
+ "340": [
+  "YuzeInspectorTool",
+  "YuzeToolkit",
+  "MemberAttribute"
+ ],
+ "341": [
+  "Fungus",
+  "Fungus",
+  "CustomTag"
+ ],
+ "342": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "SteamItemInstanceID_t"
+ ],
+ "343": [
+  "Unity.Burst",
+  "Unity.Burst.Intrinsics",
+  "X86"
+ ],
+ "344": [
+  "TapSDK.Compliance.Standalone.Runtime",
+  "TapSDK.Compliance",
+  "PlayableResult"
+ ],
+ "345": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "NativeMethods"
+ ],
+ "346": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "int2x3"
+ ],
+ "347": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "UniTaskAsyncEnumerable"
+ ],
+ "348": [
+  "Assembly-CSharp",
+  "CustomCommand",
+  "AliyaCommand"
+ ],
+ "349": [
+  "Unity.TextMeshPro",
+  "TMPro",
+  "TMP_ScrollbarEventHandler"
+ ],
+ "350": [
+  "TapSDK.Core.Standalone.Runtime",
+  "TapSDK.Core.Standalone.Internal",
+  "TapClientBridge"
+ ],
+ "351": [
+  "Fungus",
+  "MoonSharp.Interpreter",
+  "AutoDescribingUserDataDescriptor"
+ ],
+ "352": [
+  "UnityEngine.UI",
+  "UnityEngine.EventSystems",
+  "RaycastResult"
+ ],
+ "353": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "UniTaskAsyncEnumerable"
+ ],
+ "354": [
+  "Fungus",
+  "Fungus",
+  "ShakePosition"
+ ],
+ "355": [
+  "Fungus",
+  "MoonSharp.Interpreter.Execution.Scopes",
+  "BuildTimeScopeFrame"
+ ],
+ "356": [
+  "Fungus",
+  "MoonSharp.Interpreter.Platforms",
+  "IPlatformAccessor"
+ ],
+ "357": [
+  "TapSDK.Core.Runtime",
+  "TapSDK.UI",
+  "BasePanelConfig"
+ ],
+ "358": [
+  "TapSDK.Login.Standalone.Runtime",
+  "TapSDK.Login.Standalone",
+  "TapTapLoginStandalone"
+ ],
+ "359": [
+  "YuzeInspectorTool",
+  "YuzeToolkit",
+  "LabelByChildAttribute"
+ ],
+ "360": [
+  "Fungus",
+  "Fungus",
+  "MaterialProperty"
+ ],
+ "361": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "SteamInventoryResult_t"
+ ],
+ "362": [
+  "UnityEngine.UI",
+  "UnityEngine.UI",
+  "ILayoutElement"
+ ],
+ "363": [
+  "Unity.2D.Common.Runtime",
+  "UnityEngine.U2D.Common.UTess",
+  "Smoothen"
+ ],
+ "364": [
+  "Unity.2D.IK.Runtime",
+  "UnityEngine.U2D.IK",
+  "Solver2DMenuAttribute"
+ ],
+ "365": [
+  "Fungus",
+  "MoonSharp.Interpreter",
+  "ModuleRegister"
+ ],
+ "366": [
+  "Fungus",
+  "Fungus",
+  "Inv"
+ ],
+ "367": [
+  "Fungus",
+  "MoonSharp.Interpreter.Tree",
+  "Lexer"
+ ],
+ "368": [
+  "UnityEngine.UI",
+  "UnityEngine.UI",
+  "IClipper"
+ ],
+ "369": [
+  "Fungus",
+  "MoonSharp.Interpreter.Debugging",
+  "DebugService"
+ ],
+ "370": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "UniTaskAsyncEnumerable"
+ ],
+ "371": [
+  "Fungus",
+  "Fungus",
+  "Matrix4x4Property"
+ ],
+ "372": [
+  "Fungus",
+  "MoonSharp.Interpreter.CoreLib",
+  "MathModule"
+ ],
+ "373": [
+  "Fungus",
+  "",
+  "LTDescr"
+ ],
+ "374": [
+  "TapSDK.License.Standalone.Runtime",
+  "TapSDK.License.Standalone",
+  "TapLicenseStandalone"
+ ],
+ "375": [
+  "Fungus",
+  "MoonSharp.Interpreter.Tree.Statements",
+  "WhileStatement"
+ ],
+ "376": [
+  "Assembly-CSharp",
+  "CustomCommand",
+  "ChangeRadioMusic"
+ ],
+ "377": [
+  "YuzeInspectorTool",
+  "YuzeToolkit",
+  "HorizontalGroupAttribute"
+ ],
+ "378": [
+  "TapSDK.Login.Standalone.Runtime",
+  "",
+  "TitleController"
+ ],
+ "379": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "Version"
+ ],
+ "380": [
+  "TapSDK.Core.Runtime",
+  "TapTap.UI",
+  "GraphicRaycasterBugFixed"
+ ],
+ "381": [
+  "UnityEngine.UI",
+  "UnityEngine.UI",
+  "FontUpdateTracker"
+ ],
+ "382": [
+  "Unity.2D.IK.Runtime",
+  "UnityEngine.U2D.IK",
+  "AlwaysUpdateCullingStrategy"
+ ],
+ "383": [
+  "Fungus",
+  "Fungus",
+  "SayDialog"
+ ],
+ "384": [
+  "Fungus",
+  "Fungus",
+  "TMProLinkAnimLookup"
+ ],
+ "385": [
+  "Fungus",
+  "MoonSharp.Interpreter",
+  "IScriptPrivateResource"
+ ],
+ "386": [
+  "Fungus",
+  "Fungus",
+  "Portrait"
+ ],
+ "387": [
+  "Fungus",
+  "MoonSharp.Interpreter",
+  "ScriptRuntimeException"
+ ],
+ "388": [
+  "Unity.Timeline",
+  "UnityEngine.Timeline",
+  "TrackAsset"
+ ],
+ "389": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "float3x3"
+ ],
+ "390": [
+  "Fungus",
+  "MoonSharp.Interpreter.Interop",
+  "StandardEnumUserDataDescriptor"
+ ],
+ "391": [
+  "Fungus",
+  "Fungus",
+  "Parallax"
+ ],
+ "392": [
+  "Assembly-CSharp",
+  "Utilities",
+  "Encrypt"
+ ],
+ "393": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "UniTaskAsyncEnumerable"
+ ],
+ "394": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "SteamGameServerUtils"
+ ],
+ "395": [
+  "Unity.TextMeshPro",
+  "TMPro",
+  "TMP_Asset"
+ ],
+ "396": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "SteamAPI"
+ ],
+ "397": [
+  "TapSDK.Login.Standalone.Runtime",
+  "TapSDK.Login.Standalone.Internal.Http",
+  "TapLoginSign"
+ ],
+ "398": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "UniTaskAsyncEnumerable"
+ ],
+ "399": [
+  "Unity.Mathematics",
+  "Unity.IL2CPP.CompilerServices",
+  "Il2CppEagerStaticClassConstructionAttribute"
+ ],
+ "400": [
+  "Assembly-CSharp",
+  "CustomCommand",
+  "ConfigPlayerSkip"
+ ],
+ "401": [
+  "Fungus",
+  "Fungus",
+  "MoveLean"
+ ],
+ "402": [
+  "Fungus",
+  "Fungus",
+  "CollectionCommandResize"
+ ],
+ "403": [
+  "Assembly-CSharp",
+  "GameUI.Platform",
+  "PCUIController"
+ ],
+ "404": [
+  "Fungus",
+  "Fungus",
+  "FungusPriorityIncrease"
+ ],
+ "405": [
+  "Fungus",
+  "Fungus",
+  "Block"
+ ],
+ "406": [
+  "Unity.2D.SpriteShape.Runtime",
+  "Unity.SpriteShape.External.LibTessDotNet",
+  "Mesh"
+ ],
+ "407": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.achievement.listener",
+  "HykbAchievementIncrementListener"
+ ],
+ "408": [
+  "YuzeInspectorTool",
+  "YuzeToolkit",
+  "VerticalGroupAttribute"
+ ],
+ "409": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "RTime32"
+ ],
+ "410": [
+  "Fungus",
+  "Fungus",
+  "Quit"
+ ],
+ "411": [
+  "Fungus",
+  "Fungus",
+  "Rigidbody2DProperty"
+ ],
+ "412": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "double2x4"
+ ],
+ "413": [
+  "Fungus",
+  "Fungus",
+  "TransformChanged"
+ ],
+ "414": [
+  "Unity.2D.PixelPerfect",
+  "UnityEngine.U2D",
+  "CinemachinePixelPerfect"
+ ],
+ "415": [
+  "Fungus",
+  "Fungus",
+  "StopSwipe"
+ ],
+ "416": [
+  "Unity.Timeline",
+  "UnityEngine.Timeline",
+  "TrackClipTypeAttribute"
+ ],
+ "417": [
+  "Fungus",
+  "Fungus",
+  "LookTo"
+ ],
+ "418": [
+  "Assembly-CSharp",
+  "GameUI.Platform",
+  "MobileUIController"
+ ],
+ "419": [
+  "Fungus",
+  "MoonSharp.Interpreter.Interop",
+  "IGeneratorUserDataDescriptor"
+ ],
+ "420": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "uint3"
+ ],
+ "421": [
+  "Fungus",
+  "MoonSharp.Interpreter.Tree.Expressions",
+  "FunctionCallExpression"
+ ],
+ "422": [
+  "Fungus",
+  "Fungus",
+  "Else"
+ ],
+ "423": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "double2x2"
+ ],
+ "424": [
+  "Fungus",
+  "Fungus",
+  "SetLanguage"
+ ],
+ "425": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "ToArray"
+ ],
+ "426": [
+  "TapSDK.Login.Standalone.Runtime",
+  "TapSDK.Login.Standalone",
+  "IAuthorizationProvider"
+ ],
+ "427": [
+  "UniTask",
+  "Cysharp.Threading.Tasks",
+  "MoveNextSource"
+ ],
+ "428": [
+  "Assembly-CSharp",
+  "CustomCommand",
+  "SetVariable"
+ ],
+ "429": [
+  "UniTask",
+  "Cysharp.Threading.Tasks",
+  "TimeoutController"
+ ],
+ "430": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.im.listener",
+  "HykbIMFriendShipListener"
+ ],
+ "431": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "UniTaskAsyncEnumerable"
+ ],
+ "432": [
+  "UniTask",
+  "Cysharp.Threading.Tasks.Internal",
+  "ArrayPoolUtil"
+ ],
+ "433": [
+  "Unity.Timeline",
+  "UnityEngine.Timeline",
+  "TimelineCreateUtilities"
+ ],
+ "434": [
+  "UniTask",
+  "Cysharp.Threading.Tasks",
+  "UniTaskExtensions"
+ ],
+ "435": [
+  "Fungus",
+  "MoonSharp.VsCodeDebugger.SDK",
+  "DebugSession"
+ ],
+ "436": [
+  "Unity.2D.IK.Runtime",
+  "UnityEngine.U2D.IK",
+  "IKChain2D"
+ ],
+ "437": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "double3x4"
+ ],
+ "438": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "SteamInput"
+ ],
+ "439": [
+  "Unity.Collections",
+  "Unity.Collections",
+  "NativeArrayExtensions"
+ ],
+ "440": [
+  "Fungus",
+  "Fungus",
+  "SetToggleState"
+ ],
+ "441": [
+  "Unity.Burst",
+  "Unity.Burst.CompilerServices",
+  "Constant"
+ ],
+ "442": [
+  "UnityEngine.UI",
+  "UnityEngine.EventSystems",
+  "BaseRaycaster"
+ ],
+ "443": [
+  "Unity.2D.SpriteShape.Runtime",
+  "UnityEngine.U2D",
+  "Spline"
+ ],
+ "444": [
+  "Fungus",
+  "Fungus",
+  "AddTorque2D"
+ ],
+ "445": [
+  "Fungus",
+  "MoonSharp.Interpreter.Tree.Statements",
+  "ForEachLoopStatement"
+ ],
+ "446": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "PublishedFileUpdateHandle_t"
+ ],
+ "447": [
+  "Fungus",
+  "Fungus",
+  "ClearMenu"
+ ],
+ "448": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "float2"
+ ],
+ "449": [
+  "Unity.Timeline",
+  "UnityEngine.Timeline",
+  "MarkerList"
+ ],
+ "450": [
+  "Fungus",
+  "Fungus",
+  "LookFrom"
+ ],
+ "451": [
+  "Fungus",
+  "Fungus",
+  "FadeToView"
+ ],
+ "452": [
+  "Unity.Timeline",
+  "UnityEngine.Timeline",
+  "PrefabControlPlayable"
+ ],
+ "453": [
+  "Fungus",
+  "MoonSharp.VsCodeDebugger.DebuggerLogic",
+  "IAsyncDebuggerClient"
+ ],
+ "454": [
+  "Fungus",
+  "Fungus",
+  "DialogInput"
+ ],
+ "455": [
+  "Assembly-CSharp",
+  "",
+  "TimeMgr"
+ ],
+ "456": [
+  "Fungus",
+  "Fungus",
+  "MoveTo"
+ ],
+ "457": [
+  "UnityEngine.UI",
+  "UnityEngine.UI",
+  "GraphicRebuildTracker"
+ ],
+ "458": [
+  "Fungus",
+  "Fungus",
+  "CSVSupport"
+ ],
+ "459": [
+  "Fungus",
+  "Fungus",
+  "LuaScript"
+ ],
+ "460": [
+  "Fungus",
+  "MoonSharp.Interpreter.Interop.StandardDescriptors.HardwiredDescriptors",
+  "DefaultValue"
+ ],
+ "461": [
+  "Unity.Collections",
+  "Unity.Collections.LowLevel.Unsafe",
+  "UnsafeText"
+ ],
+ "462": [
+  "Fungus",
+  "Fungus",
+  "PhysicsCast"
+ ],
+ "463": [
+  "Assembly-CSharp",
+  "",
+  "IMSearchFriend"
+ ],
+ "464": [
+  "Fungus",
+  "Fungus",
+  "IExecuteHandlerConfigurator"
+ ],
+ "465": [
+  "Fungus",
+  "Fungus",
+  "CollectionVariable"
+ ],
+ "466": [
+  "Assembly-CSharp",
+  "CustomCommand",
+  "WaitPreciseTime"
+ ],
+ "467": [
+  "Fungus",
+  "Fungus",
+  "StringVariable"
+ ],
+ "468": [
+  "Unity.Burst",
+  "Unity.Burst",
+  "BurstString"
+ ],
+ "469": [
+  "Fungus",
+  "MoonSharp.Interpreter.Interop",
+  "EventMemberDescriptor"
+ ],
+ "470": [
+  "Fungus",
+  "Fungus",
+  "MoveToView"
+ ],
+ "471": [
+  "UniTask",
+  "Cysharp.Threading.Tasks.Triggers",
+  "AsyncStartTrigger"
+ ],
+ "472": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "UniTaskAsyncEnumerable"
+ ],
+ "473": [
+  "Assembly-CSharp",
+  "CustomCommand",
+  "CallFlowchart"
+ ],
+ "474": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "noise"
+ ],
+ "475": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "bool2x2"
+ ],
+ "476": [
+  "Fungus",
+  "Fungus",
+  "CollectionCommandReserve"
+ ],
+ "477": [
+  "Fungus",
+  "MoonSharp.Interpreter.Tree.Statements",
+  "ChunkStatement"
+ ],
+ "478": [
+  "TapSDK.License.Runtime",
+  "TapSDK.License",
+  "TapTapLicense"
+ ],
+ "479": [
+  "Unity.Collections",
+  "Unity.Collections.LowLevel.Unsafe",
+  "UnsafeAppendBuffer"
+ ],
+ "480": [
+  "Fungus",
+  "MoonSharp.Interpreter",
+  "YieldRequest"
+ ],
+ "481": [
+  "Fungus",
+  "Fungus",
+  "StopTweens"
+ ],
+ "482": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "HTTPCookieContainerHandle"
+ ],
+ "483": [
+  "Fungus",
+  "Fungus",
+  "LuaScriptLoader"
+ ],
+ "484": [
+  "Assembly-CSharp",
+  "com.m3839.sdk",
+  "ToastUtils"
+ ],
+ "485": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.login.listener",
+  "HykbUserExtInfoListener"
+ ],
+ "486": [
+  "Assembly-CSharp",
+  "CustomCommand",
+  "BanRadioControl"
+ ],
+ "487": [
+  "Fungus",
+  "MoonSharp.Interpreter.Interop.BasicDescriptors",
+  "IOverloadableMemberDescriptor"
+ ],
+ "488": [
+  "TapSDK.Compliance.Standalone.Runtime",
+  "TapSDK.Compliance.Model",
+  "StandaloneResponse"
+ ],
+ "489": [
+  "TapSDK.Compliance.Standalone.Runtime",
+  "TapSDK.Compliance.Internal",
+  "TaptapComplianceIDInputController"
+ ],
+ "490": [
+  "Fungus",
+  "MoonSharp.Interpreter.IO",
+  "UndisposableStream"
+ ],
+ "491": [
+  "Fungus",
+  "MoonSharp.Interpreter.Loaders",
+  "UnityAssetsScriptLoader"
+ ],
+ "492": [
+  "Fungus",
+  "",
+  "SfxrAudioPlayer"
+ ],
+ "493": [
+  "Fungus",
+  "Fungus",
+  "Log"
+ ],
+ "494": [
+  "Unity.2D.Animation.Runtime",
+  "UnityEngine.U2D.Animation",
+  "BufferManager"
+ ],
+ "495": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "UniTaskAsyncEnumerable"
+ ],
+ "496": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "UniTaskAsyncEnumerable"
+ ],
+ "497": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "UniTaskAsyncEnumerable"
+ ],
+ "498": [
+  "Unity.TextMeshPro",
+  "TMPro",
+  "TMP_ResourceManager"
+ ],
+ "499": [
+  "Unity.Timeline",
+  "UnityEngine.Timeline",
+  "ControlPlayableAsset"
+ ],
+ "500": [
+  "TapSDK.Compliance.Standalone.Runtime",
+  "TapSDK.Compliance.Internal",
+  "Verification"
+ ],
+ "501": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "UniTaskAsyncEnumerable"
+ ],
+ "502": [
+  "TapSDK.Core.Runtime",
+  "TapSDK.Core",
+  "TapTapSdkOptions"
+ ],
+ "503": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "UniTaskAsyncEnumerable"
+ ],
+ "504": [
+  "Assembly-CSharp",
+  "",
+  "ResourcesPathConfig"
+ ],
+ "505": [
+  "UniTask",
+  "Cysharp.Threading.Tasks",
+  "UniTaskObservableExtensions"
+ ],
+ "506": [
+  "UniTask",
+  "Cysharp.Threading.Tasks",
+  "TaskPool"
+ ],
+ "507": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.dlc.listener",
+  "HykbDLCQueryListener"
+ ],
+ "508": [
+  "Unity.Burst",
+  "Unity.Burst.Intrinsics",
+  "V64DebugView"
+ ],
+ "509": [
+  "Fungus",
+  "MoonSharp.Interpreter.Diagnostics",
+  "PerformanceResult"
+ ],
+ "510": [
+  "YuzeInspectorTool",
+  "YuzeToolkit",
+  "DisplayAttribute"
+ ],
+ "511": [
+  "Unity.TextMeshPro",
+  "TMPro",
+  "TMP_Character"
+ ],
+ "512": [
+  "Unity.TextMeshPro",
+  "TMPro",
+  "TMP_TextInfo"
+ ],
+ "513": [
+  "TapSDK.Login.Standalone.Runtime",
+  "TapSDK.Login.Internal",
+  "AuthorizationProviderImpl"
+ ],
+ "514": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "SteamGameServerClient"
+ ],
+ "515": [
+  "Fungus",
+  "Fungus",
+  "StopAmbiance"
+ ],
+ "516": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "UniTaskAsyncEnumerable"
+ ],
+ "517": [
+  "TapSDK.Core.Runtime",
+  "TapSDK.UI",
+  "TipPanelController"
+ ],
+ "518": [
+  "TapSDK.Login.Standalone.Runtime",
+  "TapSDK.Login.Internal",
+  "ClientButtonListener"
+ ],
+ "519": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "Average"
+ ],
+ "520": [
+  "Unity.2D.Tilemap.Extras",
+  "UnityEngine.Tilemaps",
+  "RuleOverrideTile"
+ ],
+ "521": [
+  "Unity.Timeline",
+  "UnityEngine.Timeline",
+  "IMarker"
+ ],
+ "522": [
+  "Fungus",
+  "Fungus",
+  "LuaBindings"
+ ],
+ "523": [
+  "Assembly-CSharp",
+  "SO.Struct",
+  "SingleDailyInsertConfig"
+ ],
+ "524": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "noise"
+ ],
+ "525": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "int4x4"
+ ],
+ "526": [
+  "Unity.Burst",
+  "Unity.Burst.Intrinsics",
+  "X86"
+ ],
+ "527": [
+  "Fungus",
+  "Fungus",
+  "Vector3Variable"
+ ],
+ "528": [
+  "Fungus",
+  "Fungus",
+  "MenuShuffle"
+ ],
+ "529": [
+  "Fungus",
+  "MoonSharp.Interpreter.Diagnostics",
+  "PerformanceStatistics"
+ ],
+ "530": [
+  "UnityEngine.UI",
+  "UnityEngine.UI",
+  "Button"
+ ],
+ "531": [
+  "Assembly-CSharp",
+  "",
+  "IMDemo"
+ ],
+ "532": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "RemotePlaySessionID_t"
+ ],
+ "533": [
+  "Assembly-CSharp",
+  "Customs",
+  "Funcs"
+ ],
+ "534": [
+  "Assembly-CSharp",
+  "",
+  "TestMgr"
+ ],
+ "535": [
+  "Assembly-CSharp",
+  "CustomCommand",
+  "SetRadioValue"
+ ],
+ "536": [
+  "Unity.TextMeshPro",
+  "TMPro",
+  "TMP_TextUtilities"
+ ],
+ "537": [
+  "Unity.Timeline",
+  "UnityEngine.Timeline",
+  "AudioPlayableAsset"
+ ],
+ "538": [
+  "UnityEngine.UI",
+  "UnityEngine.EventSystems",
+  "StandaloneInputModule"
+ ],
+ "539": [
+  "Fungus",
+  "Fungus",
+  "iTween"
+ ],
+ "540": [
+  "TapSDK.Login.Runtime",
+  "TapSDK.Login",
+  "TapTapLogin"
+ ],
+ "541": [
+  "Assembly-CSharp",
+  "",
+  "Test"
+ ],
+ "542": [
+  "UniTask",
+  "Cysharp.Threading.Tasks",
+  "UniTaskVoid"
+ ],
+ "543": [
+  "Unity.2D.SpriteShape.Runtime",
+  "UnityEngine.U2D",
+  "SpriteShapeObjectPlacement"
+ ],
+ "544": [
+  "Unity.Timeline",
+  "UnityEngine.Timeline",
+  "INotificationOptionProvider"
+ ],
+ "545": [
+  "Fungus",
+  "MoonSharp.Interpreter.Interop.StandardDescriptors.HardwiredDescriptors",
+  "HardwiredMethodMemberDescriptor"
+ ],
+ "546": [
+  "UniTask",
+  "Cysharp.Threading.Tasks",
+  "UniTask"
+ ],
+ "547": [
+  "YuzeInspectorTool",
+  "YuzeToolkit",
+  "GroupAttribute"
+ ],
+ "548": [
+  "Fungus",
+  "MoonSharp.Interpreter.Interop",
+  "IUserDataDescriptor"
+ ],
+ "549": [
+  "Fungus",
+  "Fungus",
+  "FromString"
+ ],
+ "550": [
+  "UniTask",
+  "Cysharp.Threading.Tasks.Triggers",
+  "AsyncTriggerExtensions"
+ ],
+ "551": [
+  "Fungus",
+  "Fungus",
+  "BaseUnaryMathCommand"
+ ],
+ "552": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "SNetSocket_t"
+ ],
+ "553": [
+  "Unity.TextMeshPro",
+  "TMPro",
+  "TMP_Text"
+ ],
+ "554": [
+  "Fungus",
+  "Fungus",
+  "MinMax"
+ ],
+ "555": [
+  "Fungus",
+  "Fungus",
+  "Vector4Variable"
+ ],
+ "556": [
+  "Fungus",
+  "MoonSharp.Interpreter.CoreLib",
+  "IoModule"
+ ],
+ "557": [
+  "Unity.Collections",
+  "Unity.Collections.LowLevel.Unsafe",
+  "UnsafeParallelHashMapBucketData"
+ ],
+ "558": [
+  "TapSDK.License.Runtime",
+  "TapSDK.License.Internal",
+  "TapLicenseInitTask"
+ ],
+ "559": [
+  "Fungus",
+  "MoonSharp.Interpreter.Loaders",
+  "FileSystemScriptLoader"
+ ],
+ "560": [
+  "Fungus",
+  "",
+  "LeanAudio"
+ ],
+ "561": [
+  "Fungus",
+  "Fungus",
+  "PlayAnimState"
+ ],
+ "562": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "float4x4"
+ ],
+ "563": [
+  "Fungus",
+  "Fungus",
+  "DragStarted"
+ ],
+ "564": [
+  "TapSDK.Core.Standalone.Runtime",
+  "TapSDK.Core.Standalone.Internal.Service",
+  "ITapLoginService"
+ ],
+ "565": [
+  "Fungus",
+  "MoonSharp.Interpreter.Tree.Statements",
+  "RepeatStatement"
+ ],
+ "566": [
+  "Unity.Timeline",
+  "UnityEngine.Timeline",
+  "ITimeControl"
+ ],
+ "567": [
+  "Unity.TextMeshPro",
+  "TMPro",
+  "TMP_TextElement"
+ ],
+ "568": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "servernetadr_t"
+ ],
+ "569": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.login.bean",
+  "HykbUserExtInfo"
+ ],
+ "570": [
+  "YuzeInspectorTool",
+  "YuzeToolkit",
+  "FoldoutGroupAttribute"
+ ],
+ "571": [
+  "Unity.TextMeshPro",
+  "TMPro",
+  "TMP_ColorGradient"
+ ],
+ "572": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.im.listener",
+  "HykbIMInitListener"
+ ],
+ "573": [
+  "Fungus",
+  "Fungus",
+  "Rigidbody2DVariable"
+ ],
+ "574": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.dlc.bean",
+  "HykbDLCSkuStatusData"
+ ],
+ "575": [
+  "Unity.2D.Tilemap.Extras",
+  "UnityEngine",
+  "HexagonalRuleTile"
+ ],
+ "576": [
+  "Fungus",
+  "Fungus",
+  "CollectionRandomBag"
+ ],
+ "577": [
+  "Fungus",
+  "Fungus",
+  "CollectionBaseVarAndIntCommand"
+ ],
+ "578": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "HSteamListenSocket"
+ ],
+ "579": [
+  "Unity.2D.SpriteShape.Runtime",
+  "UnityEngine.U2D",
+  "SpriteShapeDefaultCreator"
+ ],
+ "580": [
+  "UnityEngine.UI",
+  "UnityEngine.EventSystems",
+  "Physics2DRaycaster"
+ ],
+ "581": [
+  "Assembly-CSharp",
+  "CustomCommand",
+  "BanEOGControl"
+ ],
+ "582": [
+  "Fungus",
+  "Fungus",
+  "CollectionCommandAddAll"
+ ],
+ "583": [
+  "TapSDK.Core.Runtime",
+  "TapSDK.Core.Internal.Utils",
+  "BridgeUtils"
+ ],
+ "584": [
+  "TapSDK.Core.Runtime",
+  "TapSDK.Core",
+  "TapTapEvent"
+ ],
+ "585": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "ISteamMatchmakingServerListResponse"
+ ],
+ "586": [
+  "Fungus",
+  "Fungus",
+  "EnumFlagAttribute"
+ ],
+ "587": [
+  "TapSDK.Login.Standalone.Runtime",
+  "TapSDK.Login.Internal",
+  "LoginPanelController"
+ ],
+ "588": [
+  "TapSDK.Login.Standalone.Runtime",
+  "TapSDK.Login.Internal",
+  "UIAnimator"
+ ],
+ "589": [
+  "Unity.Burst",
+  "Unity.Burst.CompilerServices",
+  "Aliasing"
+ ],
+ "590": [
+  "TapSDK.Core.Standalone.Runtime",
+  "TapSDK.Core.Standalone.Internal.Openlog",
+  "TapOpenlogStartParamConstants"
+ ],
+ "591": [
+  "Unity.2D.Animation.Runtime",
+  "UnityEngine.U2D.Animation",
+  "SpriteSkin"
+ ],
+ "592": [
+  "Fungus",
+  "",
+  "SfxrSynth"
+ ],
+ "593": [
+  "Unity.Collections",
+  "Unity.Collections.LowLevel.Unsafe",
+  "UnsafeAtomicCounter32"
+ ],
+ "594": [
+  "Fungus",
+  "MoonSharp.Interpreter.Platforms",
+  "PlatformAccessorBase"
+ ],
+ "595": [
+  "Fungus",
+  "Fungus",
+  "CollectionCommandIntersection"
+ ],
+ "596": [
+  "Fungus",
+  "MoonSharp.Interpreter",
+  "SymbolRef"
+ ],
+ "597": [
+  "Fungus",
+  "Fungus",
+  "EndEdit"
+ ],
+ "598": [
+  "Fungus",
+  "MoonSharp.Interpreter.Interop.StandardDescriptors",
+  "EventFacade"
+ ],
+ "599": [
+  "Fungus",
+  "Fungus",
+  "MoveAdd"
+ ],
+ "600": [
+  "Fungus",
+  "Fungus",
+  "AddForce2D"
+ ],
+ "601": [
+  "Fungus",
+  "Fungus",
+  "PhysicsOverlap"
+ ],
+ "602": [
+  "Fungus",
+  "Fungus",
+  "CollectionCommandUnique"
+ ],
+ "603": [
+  "Fungus",
+  "Fungus",
+  "CollectionCommandFind"
+ ],
+ "604": [
+  "UnityEngine.UI",
+  "UnityEngine.UI",
+  "VerticalLayoutGroup"
+ ],
+ "605": [
+  "Fungus",
+  "Fungus",
+  "StringCollection"
+ ],
+ "606": [
+  "Fungus",
+  "Fungus.TMProLinkAnimEffects",
+  "BaseEffect"
+ ],
+ "607": [
+  "Assembly-CSharp",
+  "CustomCommand",
+  "ActivateEOG"
+ ],
+ "608": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "SteamGameServerHTTP"
+ ],
+ "609": [
+  "UniTask",
+  "Cysharp.Threading.Tasks",
+  "PlayerLoopHelper"
+ ],
+ "610": [
+  "UniTask",
+  "Cysharp.Threading.Tasks.CompilerServices",
+  "AsyncUniTaskMethodBuilder"
+ ],
+ "611": [
+  "Fungus",
+  "MoonSharp.Interpreter",
+  "DynamicExpression"
+ ],
+ "612": [
+  "Unity.Burst",
+  "Unity.Burst.Intrinsics",
+  "Common"
+ ],
+ "613": [
+  "Unity.Burst",
+  "Unity.Burst.CompilerServices",
+  "SkipLocalsInitAttribute"
+ ],
+ "614": [
+  "Unity.TextMeshPro",
+  "TMPro",
+  "TMP_SpriteGlyph"
+ ],
+ "615": [
+  "Fungus",
+  "MoonSharp.Interpreter.Tree.Expressions",
+  "LiteralExpression"
+ ],
+ "616": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "uint2x3"
+ ],
+ "617": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "UniTaskAsyncEnumerable"
+ ],
+ "618": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.im.listener",
+  "HykbIMCallback"
+ ],
+ "619": [
+  "Unity.2D.Animation.Runtime",
+  "UnityEngine.U2D.Animation",
+  "SpriteLibraryAsset"
+ ],
+ "620": [
+  "YuzeInspectorTool",
+  "YuzeToolkit",
+  "IndentGroupAttribute"
+ ],
+ "621": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "double2x3"
+ ],
+ "622": [
+  "Assembly-CSharp",
+  "CustomCommand",
+  "ConfigSpecialEnd"
+ ],
+ "623": [
+  "Fungus",
+  "Fungus",
+  "FadeUI"
+ ],
+ "624": [
+  "Fungus",
+  "Fungus",
+  "IUpdateable"
+ ],
+ "625": [
+  "Fungus",
+  "Fungus",
+  "BooleanVariable"
+ ],
+ "626": [
+  "Fungus",
+  "Fungus",
+  "SetSpriteOrder"
+ ],
+ "627": [
+  "Assembly-CSharp",
+  "CustomCommand",
+  "DisableRadioMusic"
+ ],
+ "628": [
+  "Fungus",
+  "MoonSharp.Interpreter.Diagnostics.PerformanceCounters",
+  "IPerformanceStopwatch"
+ ],
+ "629": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.achievement.listener",
+  "HykbAchievementInitListener"
+ ],
+ "630": [
+  "Fungus",
+  "Fungus",
+  "CollisionProperty"
+ ],
+ "631": [
+  "TapSDK.Core.Runtime",
+  "TapSDK.UI",
+  "ToastWhitePanelController"
+ ],
+ "632": [
+  "Unity.2D.Tilemap.Extras",
+  "UnityEngine",
+  "IsometricRuleTile"
+ ],
+ "633": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.im.listener",
+  "HykbIMSignalingListener"
+ ],
+ "634": [
+  "TapSDK.Login.Standalone.Runtime",
+  "TapSDK.Login.Internal",
+  "QRCodeUtils"
+ ],
+ "635": [
+  "Unity.TextMeshPro",
+  "TMPro",
+  "TMP_FontFeatureTable"
+ ],
+ "636": [
+  "UnityEngine.UI",
+  "UnityEngine.UI",
+  "MultipleDisplayUtilities"
+ ],
+ "637": [
+  "Fungus",
+  "Fungus",
+  "Stop"
+ ],
+ "638": [
+  "UniTask",
+  "Cysharp.Threading.Tasks",
+  "UniTask"
+ ],
+ "639": [
+  "UnityEngine.UI",
+  "UnityEngine.UI",
+  "Text"
+ ],
+ "640": [
+  "TapSDK.Compliance.Standalone.Runtime",
+  "TapSDK.Compliance.Internal",
+  "TaptapComplianceHealthPaymentController"
+ ],
+ "641": [
+  "Fungus",
+  "MoonSharp.Interpreter.Execution.VM",
+  "Processor"
+ ],
+ "642": [
+  "Fungus",
+  "MoonSharp.Interpreter.Interop",
+  "CustomConvertersCollection"
+ ],
+ "643": [
+  "TapSDK.Core.Runtime",
+  "TapSDK.UI",
+  "BasePanelController"
+ ],
+ "644": [
+  "Fungus",
+  "Fungus",
+  "SaveData"
+ ],
+ "645": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.pay.listener",
+  "HykbPayListener"
+ ],
+ "646": [
+  "Fungus",
+  "MoonSharp.Interpreter.Platforms",
+  "PlatformAutoDetector"
+ ],
+ "647": [
+  "Fungus",
+  "Fungus",
+  "ShakeCamera"
+ ],
+ "648": [
+  "Fungus",
+  "MoonSharp.Interpreter",
+  "MoonSharpModuleMethodAttribute"
+ ],
+ "649": [
+  "UnityEngine.UI",
+  "UnityEngine.UI",
+  "IMaskable"
+ ],
+ "650": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "PostNormalizeAttribute"
+ ],
+ "651": [
+  "UnityEngine.UI",
+  "UnityEngine.UI",
+  "Navigation"
+ ],
+ "652": [
+  "Fungus",
+  "Fungus",
+  "FungusState"
+ ],
+ "653": [
+  "UnityEngine.UI",
+  "UnityEngine.EventSystems",
+  "ExecuteEvents"
+ ],
+ "654": [
+  "TapSDK.Compliance.Standalone.Runtime",
+  "TapSDK.Compliance.Internal",
+  "Persistence"
+ ],
+ "655": [
+  "Fungus",
+  "MoonSharp.VsCodeDebugger.SDK",
+  "ProtocolMessage"
+ ],
+ "656": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.auxs.bean",
+  "HykbActivationUiInfo"
+ ],
+ "657": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "int4x3"
+ ],
+ "658": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "UniTaskAsyncEnumerable"
+ ],
+ "659": [
+  "UniTask.DOTween",
+  "Cysharp.Threading.Tasks",
+  "DOTweenAsyncExtensions"
+ ],
+ "660": [
+  "Fungus",
+  "Fungus",
+  "TransformVariable"
+ ],
+ "661": [
+  "Unity.TextMeshPro",
+  "TMPro",
+  "TMP_SpriteAnimator"
+ ],
+ "662": [
+  "Assembly-CSharp-firstpass",
+  "DG.Tweening",
+  "DOTweenModuleUnityVersion"
+ ],
+ "663": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "bool4"
+ ],
+ "664": [
+  "Fungus",
+  "MoonSharp.Interpreter",
+  "MoonSharpModuleAttribute"
+ ],
+ "665": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "Aggregate"
+ ],
+ "666": [
+  "Unity.Collections",
+  "Unity.Collections",
+  "NativeStream"
+ ],
+ "667": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "SNetListenSocket_t"
+ ],
+ "668": [
+  "Unity.2D.SpriteShape.Runtime",
+  "Unity.SpriteShape.External.LibTessDotNet",
+  "Tess"
+ ],
+ "669": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "SteamMatchmaking"
+ ],
+ "670": [
+  "Unity.Collections",
+  "Unity.Collections.LowLevel.Unsafe",
+  "UnsafeUtilityExtensions"
+ ],
+ "671": [
+  "Unity.TextMeshPro",
+  "TMPro",
+  "ITweenValue"
+ ],
+ "672": [
+  "Unity.2D.IK.Runtime",
+  "UnityEngine.U2D.IK",
+  "BaseCullingStrategy"
+ ],
+ "673": [
+  "Unity.Collections",
+  "Unity.Collections",
+  "xxHash3"
+ ],
+ "674": [
+  "Fungus",
+  "Fungus",
+  "TransformCollection"
+ ],
+ "675": [
+  "Unity.Timeline",
+  "UnityEngine.Timeline",
+  "TimelineClip"
+ ],
+ "676": [
+  "Unity.Burst",
+  "Unity.Burst.Editor",
+  "BurstReflection"
+ ],
+ "677": [
+  "Assembly-CSharp",
+  "",
+  "PlayerInteractMgr"
+ ],
+ "678": [
+  "Fungus",
+  "Fungus",
+  "While"
+ ],
+ "679": [
+  "TapSDK.Login.Runtime",
+  "TapSDK.Login",
+  "Profile"
+ ],
+ "680": [
+  "Fungus",
+  "Fungus",
+  "ScaleTo"
+ ],
+ "681": [
+  "Unity.Collections",
+  "Unity.Collections",
+  "HashSetExtensions"
+ ],
+ "682": [
+  "Unity.Timeline",
+  "UnityEngine.Timeline",
+  "TimelineClipCapsExtensions"
+ ],
+ "683": [
+  "Unity.Timeline",
+  "UnityEngine.Timeline",
+  "IPropertyCollector"
+ ],
+ "684": [
+  "TapSDK.Compliance.Standalone.Runtime",
+  "TapSDK.Compliance.Model",
+  "Prompt"
+ ],
+ "685": [
+  "Unity.Collections",
+  "Unity.Collections",
+  "FixedString"
+ ],
+ "686": [
+  "Assembly-CSharp",
+  "",
+  "MessageMgr"
+ ],
+ "687": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "HSteamPipe"
+ ],
+ "688": [
+  "Fungus",
+  "Fungus",
+  "SetSortingLayer"
+ ],
+ "689": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "double4x3"
+ ],
+ "690": [
+  "Fungus",
+  "MoonSharp.Interpreter.CoreLib.IO",
+  "BinaryEncoding"
+ ],
+ "691": [
+  "Assembly-CSharp",
+  "",
+  "JsonMapper"
+ ],
+ "692": [
+  "UnityEngine.UI",
+  "UnityEngine.UI",
+  "Slider"
+ ],
+ "693": [
+  "Fungus",
+  "Fungus",
+  "SaveDataItem"
+ ],
+ "694": [
+  "UnityEngine.UI",
+  "UnityEngine.UI",
+  "Clipping"
+ ],
+ "695": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "CallbackDispatcher"
+ ],
+ "696": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "int3x4"
+ ],
+ "697": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "noise"
+ ],
+ "698": [
+  "Fungus",
+  "Fungus",
+  "InvokeMethod"
+ ],
+ "699": [
+  "Fungus",
+  "MoonSharp.Interpreter.Interop",
+  "MethodMemberDescriptor"
+ ],
+ "700": [
+  "Fungus",
+  "MoonSharp.Interpreter.Execution.VM",
+  "Processor"
+ ],
+ "701": [
+  "Unity.Collections",
+  "Unity.Collections",
+  "CollectionHelper"
+ ],
+ "702": [
+  "Unity.TextMeshPro",
+  "TMPro",
+  "TMP_UpdateManager"
+ ],
+ "703": [
+  "TapSDK.Core.Runtime",
+  "TapSDK.Core.Internal",
+  "ITapCorePlatform"
+ ],
+ "704": [
+  "UnityEngine.UI",
+  "UnityEngine.UI",
+  "StencilMaterial"
+ ],
+ "705": [
+  "UnityEngine.UI",
+  "UnityEngine.UI",
+  "GraphicRegistry"
+ ],
+ "706": [
+  "Fungus",
+  "MoonSharp.Interpreter.Execution.VM",
+  "ByteCode"
+ ],
+ "707": [
+  "Fungus",
+  "Fungus",
+  "Sign"
+ ],
+ "708": [
+  "Unity.2D.PixelPerfect",
+  "UnityEngine.U2D",
+  "PixelPerfectCamera"
+ ],
+ "709": [
+  "Unity.Timeline",
+  "UnityEngine.Timeline",
+  "TimelineClip"
+ ],
+ "710": [
+  "TapSDK.Login.Standalone.Runtime",
+  "TapSDK.Login.Internal",
+  "UIElement"
+ ],
+ "711": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "uint2x4"
+ ],
+ "712": [
+  "Unity.TextMeshPro",
+  "TMPro",
+  "TMP_TextParsingUtilities"
+ ],
+ "713": [
+  "Fungus",
+  "Fungus",
+  "RandomInteger"
+ ],
+ "714": [
+  "Fungus",
+  "MoonSharp.Interpreter",
+  "Script"
+ ],
+ "715": [
+  "TapSDK.Login.Runtime",
+  "TapSDK.Login",
+  "AccessToken"
+ ],
+ "716": [
+  "Fungus",
+  "Fungus",
+  "TextTagParser"
+ ],
+ "717": [
+  "Unity.Collections",
+  "Unity.Collections",
+  "UIntFloat"
+ ],
+ "718": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "ToDictionary"
+ ],
+ "719": [
+  "Unity.2D.IK.Runtime",
+  "UnityEngine.U2D.IK",
+  "FABRIK2D"
+ ],
+ "720": [
+  "Fungus",
+  "Fungus",
+  "CollectionCommandContains"
+ ],
+ "721": [
+  "Unity.Timeline",
+  "UnityEngine.Timeline",
+  "TrackColorAttribute"
+ ],
+ "722": [
+  "Assembly-CSharp",
+  "",
+  "JsonWriter"
+ ],
+ "723": [
+  "Fungus",
+  "",
+  "LTSeq"
+ ],
+ "724": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.auxs.bean",
+  "HykbGiftUiInfo"
+ ],
+ "725": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "noise"
+ ],
+ "726": [
+  "Fungus",
+  "Fungus",
+  "RotateFrom"
+ ],
+ "727": [
+  "Fungus",
+  "Fungus",
+  "Abs"
+ ],
+ "728": [
+  "Assembly-CSharp",
+  "com.m3839.sdk",
+  "LogUtils"
+ ],
+ "729": [
+  "Assembly-CSharp",
+  "CustomCommand",
+  "SetEHValue"
+ ],
+ "730": [
+  "Assembly-CSharp",
+  "",
+  "IJsonWrapper"
+ ],
+ "731": [
+  "Unity.TextMeshPro",
+  "TMPro",
+  "TMP_MaterialManager"
+ ],
+ "732": [
+  "Assembly-CSharp",
+  "CustomCommand",
+  "PlayerInput"
+ ],
+ "733": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "int3x2"
+ ],
+ "734": [
+  "Fungus",
+  "MoonSharp.Interpreter.Debugging",
+  "SourceCode"
+ ],
+ "735": [
+  "Fungus",
+  "MoonSharp.Interpreter.Tree.Statements",
+  "CompositeStatement"
+ ],
+ "736": [
+  "Fungus",
+  "Fungus",
+  "CollectionCommandRemove"
+ ],
+ "737": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "Last"
+ ],
+ "738": [
+  "Fungus",
+  "Fungus",
+  "Sqrt"
+ ],
+ "739": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "float3"
+ ],
+ "740": [
+  "Fungus",
+  "Fungus",
+  "ConversationManager"
+ ],
+ "741": [
+  "Fungus",
+  "Fungus",
+  "ExecuteHandler"
+ ],
+ "742": [
+  "Fungus",
+  "Fungus",
+  "CollectionProperty"
+ ],
+ "743": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "ToHashSet"
+ ],
+ "744": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.auxs.listener",
+  "HykbAuxInitListener"
+ ],
+ "745": [
+  "Fungus",
+  "Fungus",
+  "Stage"
+ ],
+ "746": [
+  "TapSDK.License.Runtime",
+  "TapSDK.License",
+  "ITapLicenseCallback"
+ ],
+ "747": [
+  "Fungus",
+  "Fungus",
+  "FloatVariable"
+ ],
+ "748": [
+  "Fungus",
+  "Fungus",
+  "ControllerColliderHitProperty"
+ ],
+ "749": [
+  "Unity.Timeline",
+  "UnityEngine.Timeline",
+  "RuntimeClip"
+ ],
+ "750": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "float2x4"
+ ],
+ "751": [
+  "Fungus",
+  "Fungus",
+  "If"
+ ],
+ "752": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "UniTaskAsyncEnumerable"
+ ],
+ "753": [
+  "Unity.Timeline",
+  "UnityEngine.Timeline",
+  "RuntimeClipBase"
+ ],
+ "754": [
+  "Assembly-CSharp",
+  "CustomCommand",
+  "Else"
+ ],
+ "755": [
+  "UnityEngine.UI",
+  "UnityEngine.UI",
+  "BaseMeshEffect"
+ ],
+ "756": [
+  "Unity.TextMeshPro",
+  "TMPro",
+  "TMP_FontAsset"
+ ],
+ "757": [
+  "Unity.2D.Animation.Runtime",
+  "UnityEngine.U2D.Animation",
+  "SpriteSkinUtility"
+ ],
+ "758": [
+  "Fungus",
+  "Fungus",
+  "ExecuteLua"
+ ],
+ "759": [
+  "Fungus",
+  "Fungus",
+  "PunchPosition"
+ ],
+ "760": [
+  "UniTask",
+  "Cysharp.Threading.Tasks.Internal",
+  "PlayerLoopRunner"
+ ],
+ "761": [
+  "Unity.Burst",
+  "Unity.Burst",
+  "SafeStringArrayHelper"
+ ],
+ "762": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "SteamMusic"
+ ],
+ "763": [
+  "Unity.Burst",
+  "Unity.Burst",
+  "BurstString"
+ ],
+ "764": [
+  "Fungus",
+  "MoonSharp.Interpreter.Execution",
+  "ClosureContext"
+ ],
+ "765": [
+  "UniTask",
+  "Cysharp.Threading.Tasks",
+  "UnityAsyncExtensions"
+ ],
+ "766": [
+  "Fungus",
+  "Fungus",
+  "Collider2DCollection"
+ ],
+ "767": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.auxs.listener",
+  "HykbAuxGiftListener"
+ ],
+ "768": [
+  "UniTask",
+  "Cysharp.Threading.Tasks.CompilerServices",
+  "IStateMachineRunner"
+ ],
+ "769": [
+  "Unity.Collections",
+  "Unity.Jobs",
+  "IJobParallelForBatch"
+ ],
+ "770": [
+  "Unity.InternalAPIEngineBridge.001",
+  "UnityEngine.U2D.Common",
+  "InternalEngineBridge"
+ ],
+ "771": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "Max"
+ ],
+ "772": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "InteropHelp"
+ ],
+ "773": [
+  "TapSDK.Core.Runtime",
+  "TapSDK.UI",
+  "UIManager"
+ ],
+ "774": [
+  "Unity.Timeline",
+  "UnityEngine.Timeline",
+  "AnimationPreviewUpdateCallback"
+ ],
+ "775": [
+  "Fungus",
+  "Fungus",
+  "CollectionCommandOccurrences"
+ ],
+ "776": [
+  "Assembly-CSharp",
+  "CustomCommand",
+  "SetHeartRate"
+ ],
+ "777": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "bool3"
+ ],
+ "778": [
+  "Fungus",
+  "Fungus",
+  "LuaCondition"
+ ],
+ "779": [
+  "UnityEngine.UI",
+  "UnityEngine.EventSystems",
+  "PointerEventData"
+ ],
+ "780": [
+  "Assembly-CSharp",
+  "CustomCommand",
+  "DynamicWaitTime"
+ ],
+ "781": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.im.listener",
+  "UnityIMUserListener"
+ ],
+ "782": [
+  "TapSDK.Login.Runtime",
+  "TapSDK.Login.Internal",
+  "TapTapSdk"
+ ],
+ "783": [
+  "Fungus",
+  "Fungus",
+  "SetAnimInteger"
+ ],
+ "784": [
+  "Unity.Timeline",
+  "UnityEngine.Timeline",
+  "RuntimeElement"
+ ],
+ "785": [
+  "Fungus",
+  "Fungus",
+  "MaterialVariable"
+ ],
+ "786": [
+  "Fungus",
+  "Fungus",
+  "GlobalVariables"
+ ],
+ "787": [
+  "Fungus",
+  "Fungus",
+  "NarrativeLogMenu"
+ ],
+ "788": [
+  "UnityEngine.UI",
+  "UnityEngine.EventSystems",
+  "EventSystem"
+ ],
+ "789": [
+  "TapSDK.Compliance.Standalone.Runtime",
+  "TapSDK.Compliance.Model",
+  "ServerTimeResult"
+ ],
+ "790": [
+  "Fungus",
+  "MoonSharp.Interpreter",
+  "ScriptOptions"
+ ],
+ "791": [
+  "Unity.TextMeshPro",
+  "TMPro",
+  "TMPro_ExtensionMethods"
+ ],
+ "792": [
+  "Fungus",
+  "Fungus",
+  "DestroyOnLoad"
+ ],
+ "793": [
+  "Unity.2D.IK.Runtime",
+  "UnityEngine.U2D.IK",
+  "CullingManager"
+ ],
+ "794": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.dlc",
+  "HykbDLC"
+ ],
+ "795": [
+  "Fungus",
+  "MoonSharp.Interpreter.Execution.VM",
+  "Processor"
+ ],
+ "796": [
+  "Unity.TextMeshPro",
+  "TMPro",
+  "SingleSubstitutionRecord"
+ ],
+ "797": [
+  "TapSDK.Core.Runtime",
+  "TapSDK.Core.Internal.Http",
+  "TapHttpClient"
+ ],
+ "798": [
+  "Fungus",
+  "Fungus",
+  "SetText"
+ ],
+ "799": [
+  "Fungus",
+  "Fungus",
+  "Trigger2D"
+ ],
+ "800": [
+  "Fungus",
+  "Fungus",
+  "Map"
+ ],
+ "801": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "RigidTransform"
+ ],
+ "802": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.auxs.listener",
+  "HykbAuxActivationListener"
+ ],
+ "803": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "uint4x2"
+ ],
+ "804": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "half2"
+ ],
+ "805": [
+  "Unity.Burst",
+  "Unity.Burst.Intrinsics",
+  "X86"
+ ],
+ "806": [
+  "Unity.TextMeshPro",
+  "TMPro",
+  "TMP_InputValidator"
+ ],
+ "807": [
+  "Unity.Timeline",
+  "UnityEngine.Timeline",
+  "TimelineClipExtensions"
+ ],
+ "808": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.pay.listener",
+  "HykbV2PayListener"
+ ],
+ "809": [
+  "Fungus",
+  "Fungus",
+  "Flowchart"
+ ],
+ "810": [
+  "Unity.Collections",
+  "Unity.Collections",
+  "ListExtensions"
+ ],
+ "811": [
+  "UnityEngine.UI",
+  "UnityEngine.UIElements",
+  "PanelRaycaster"
+ ],
+ "812": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "Subscribe"
+ ],
+ "813": [
+  "UnityEngine.UI",
+  "UnityEngine.UI",
+  "Selectable"
+ ],
+ "814": [
+  "UniTask",
+  "Cysharp.Threading.Tasks",
+  "AsyncUnit"
+ ],
+ "815": [
+  "TapSDK.Core.Runtime",
+  "TapSDK.Core.Internal",
+  "ITapEventPlatform"
+ ],
+ "816": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "uint3x2"
+ ],
+ "817": [
+  "Fungus",
+  "MoonSharp.Interpreter.Platforms",
+  "LimitedPlatformAccessor"
+ ],
+ "818": [
+  "Unity.TextMeshPro",
+  "TMPro",
+  "TMP_Dropdown"
+ ],
+ "819": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "noise"
+ ],
+ "820": [
+  "Assembly-CSharp-firstpass",
+  "DG.Tweening",
+  "DOTweenModuleUtils"
+ ],
+ "821": [
+  "UnityEngine.UI",
+  "UnityEngine.UI",
+  "MaskUtilities"
+ ],
+ "822": [
+  "UnityEngine.UI",
+  "UnityEngine.UI.CoroutineTween",
+  "ITweenValue"
+ ],
+ "823": [
+  "TapSDK.Core.Runtime",
+  "TapSDK.Core.Internal.Http",
+  "TapHttpUtils"
+ ],
+ "824": [
+  "Assembly-CSharp",
+  "CustomCommand",
+  "GetAchievement"
+ ],
+ "825": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "gameserveritem_t"
+ ],
+ "826": [
+  "Fungus",
+  "Fungus",
+  "SaveManager"
+ ],
+ "827": [
+  "Fungus",
+  "MoonSharp.Interpreter.Interop.LuaStateInterop",
+  "LuaLBuffer"
+ ],
+ "828": [
+  "UniTask",
+  "Cysharp.Threading.Tasks",
+  "UnityAsyncExtensions"
+ ],
+ "829": [
+  "Assembly-CSharp",
+  "",
+  "AndroidPermissionMgr"
+ ],
+ "830": [
+  "TapSDK.Compliance",
+  "TapSDK.Compliance.Model",
+  "IComplianceJob"
+ ],
+ "831": [
+  "Unity.2D.Animation.Runtime",
+  "UnityEngine.U2D.Animation",
+  "GpuDeformationSystem"
+ ],
+ "832": [
+  "Unity.InternalAPIEngineBridge.001",
+  "UnityEngine.U2D.Common",
+  "IPreviewable"
+ ],
+ "833": [
+  "Fungus",
+  "Fungus",
+  "PODTypeFactory"
+ ],
+ "834": [
+  "Fungus",
+  "MoonSharp.Interpreter.CoreLib",
+  "TableModule"
+ ],
+ "835": [
+  "TapSDK.Core.Runtime",
+  "TapSDK.Core.Internal.Json",
+  "TapJsonConverter"
+ ],
+ "836": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "UniTaskAsyncEnumerable"
+ ],
+ "837": [
+  "Unity.2D.Animation.Runtime",
+  "UnityEngine.U2D.Animation",
+  "IconUtility"
+ ],
+ "838": [
+  "Fungus",
+  "MoonSharp.Interpreter.Interop",
+  "MoonSharpVisibleAttribute"
+ ],
+ "839": [
+  "Fungus",
+  "MoonSharp.Interpreter.Tree",
+  "IVariable"
+ ],
+ "840": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.dlc.bean",
+  "HykbDLCSkuStatusInfo"
+ ],
+ "841": [
+  "Fungus",
+  "MoonSharp.Interpreter.Interop.LuaStateInterop",
+  "Tools"
+ ],
+ "842": [
+  "Unity.2D.IK.Runtime",
+  "UnityEngine.U2D.IK",
+  "CCD2D"
+ ],
+ "843": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "UniTaskAsyncEnumerable"
+ ],
+ "844": [
+  "Fungus",
+  "MoonSharp.Interpreter",
+  "MoonSharpModuleConstantAttribute"
+ ],
+ "845": [
+  "Fungus",
+  "Ideafixxxer.CsvParser",
+  "CsvParser"
+ ],
+ "846": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "UniTaskAsyncEnumerable"
+ ],
+ "847": [
+  "UniTask",
+  "Cysharp.Threading.Tasks",
+  "EnumeratorAsyncExtensions"
+ ],
+ "848": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "SteamAppInstalled_t"
+ ],
+ "849": [
+  "Unity.Timeline",
+  "UnityEngine.Timeline",
+  "TimelinePlayable"
+ ],
+ "850": [
+  "Fungus",
+  "Fungus",
+  "InvLerp"
+ ],
+ "851": [
+  "Unity.Collections",
+  "Unity.Collections",
+  "xxHash3"
+ ],
+ "852": [
+  "Fungus",
+  "MoonSharp.Interpreter.Interop.BasicDescriptors",
+  "DispatchingUserDataDescriptor"
+ ],
+ "853": [
+  "Fungus",
+  "MoonSharp.Interpreter",
+  "MoonSharpUserDataMetamethodAttribute"
+ ],
+ "854": [
+  "Fungus",
+  "Fungus",
+  "ICollectionCompatible"
+ ],
+ "855": [
+  "Unity.Collections",
+  "Unity.Collections",
+  "FixedStringUtils"
+ ],
+ "856": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "uint4x3"
+ ],
+ "857": [
+  "TapSDK.Login.Standalone.Runtime",
+  "TapSDK.Login.Internal.Http",
+  "QRCodeData"
+ ],
+ "858": [
+  "Fungus",
+  "MoonSharp.Interpreter.Tree.Expressions",
+  "FunctionDefinitionExpression"
+ ],
+ "859": [
+  "Unity.2D.Common.Runtime",
+  "UnityEngine.U2D.Common.UTess",
+  "PlanarGraph"
+ ],
+ "860": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "HHTMLBrowser"
+ ],
+ "861": [
+  "Fungus",
+  "Fungus",
+  "CollectionCommandCopy"
+ ],
+ "862": [
+  "TapSDK.Core.Runtime",
+  "TapSDK.Core.Internal.Utils",
+  "ImageUtils"
+ ],
+ "863": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "All"
+ ],
+ "864": [
+  "Fungus",
+  "",
+  "LeanTest"
+ ],
+ "865": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "UniTaskAsyncEnumerable"
+ ],
+ "866": [
+  "Fungus",
+  "Fungus",
+  "NarrativeLogEntryDisplay"
+ ],
+ "867": [
+  "Fungus",
+  "Fungus",
+  "CollectionCommandExclusive"
+ ],
+ "868": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "bool3x4"
+ ],
+ "869": [
+  "TapSDK.Compliance.Standalone.Runtime",
+  "TapSDK.Compliance.Internal",
+  "TaptapComplianceHealthReminderController"
+ ],
+ "870": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "int2x4"
+ ],
+ "871": [
+  "UnityEngine.UI",
+  "UnityEngine.UI",
+  "Misc"
+ ],
+ "872": [
+  "Unity.2D.SpriteShape.Runtime",
+  "Unity.SpriteShape.External.LibTessDotNet",
+  "Tess"
+ ],
+ "873": [
+  "UnityEngine.UI",
+  "UnityEngine.UI",
+  "LayoutUtility"
+ ],
+ "874": [
+  "Fungus",
+  "Fungus",
+  "ShakeRotation"
+ ],
+ "875": [
+  "Unity.Timeline",
+  "UnityEngine.Timeline",
+  "PlayableTrack"
+ ],
+ "876": [
+  "Fungus",
+  "Fungus",
+  "SetUIImage"
+ ],
+ "877": [
+  "UnityEngine.UI",
+  "UnityEngine.UI",
+  "ColorBlock"
+ ],
+ "878": [
+  "Fungus",
+  "Fungus",
+  "PlayAmbianceSound"
+ ],
+ "879": [
+  "Fungus",
+  "Fungus",
+  "Menu"
+ ],
+ "880": [
+  "UniTask",
+  "Cysharp.Threading.Tasks",
+  "CancellationTokenEqualityComparer"
+ ],
+ "881": [
+  "Fungus",
+  "MoonSharp.Interpreter.Execution.VM",
+  "Processor"
+ ],
+ "882": [
+  "Unity.Burst",
+  "Unity.Burst",
+  "SharedStatic"
+ ],
+ "883": [
+  "Unity.TextMeshPro",
+  "TMPro",
+  "TMP_SpriteAsset"
+ ],
+ "884": [
+  "UniTask",
+  "Cysharp.Threading.Tasks",
+  "UniTask"
+ ],
+ "885": [
+  "Fungus",
+  "Fungus",
+  "GameObjectFind"
+ ],
+ "886": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "double3"
+ ],
+ "887": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "CallbackIdentities"
+ ],
+ "888": [
+  "Fungus",
+  "Fungus",
+  "Collision2DProperty"
+ ],
+ "889": [
+  "Fungus",
+  "MoonSharp.Interpreter.Interop",
+  "OverloadedMethodMemberDescriptor"
+ ],
+ "890": [
+  "Unity.Collections",
+  "Unity.Collections",
+  "NativeParallelHashMapExtensions"
+ ],
+ "891": [
+  "YuzeInspectorTool",
+  "YuzeToolkit",
+  "NotYuzePropertyAttribute"
+ ],
+ "892": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.im.listener",
+  "UnityIMUserListListener"
+ ],
+ "893": [
+  "Assembly-CSharp",
+  "",
+  "Lexer"
+ ],
+ "894": [
+  "UnityEngine.UI",
+  "UnityEngine.UI",
+  "IMeshModifier"
+ ],
+ "895": [
+  "UnityEngine.UI",
+  "UnityEngine.UI",
+  "AspectRatioFitter"
+ ],
+ "896": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.archives.v2.listener",
+  "HykbV2AllArchivesListener"
+ ],
+ "897": [
+  "Unity.TextMeshPro",
+  "TMPro",
+  "FastAction"
+ ],
+ "898": [
+  "Fungus",
+  "Fungus",
+  "Node"
+ ],
+ "899": [
+  "TapSDK.Core.Runtime",
+  "",
+  "TapMessage"
+ ],
+ "900": [
+  "Unity.TextMeshPro",
+  "TMPro",
+  "TMP_TextElement_Legacy"
+ ],
+ "901": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "int3"
+ ],
+ "902": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.billboard.listener",
+  "BillBoardUnreadListener"
+ ],
+ "903": [
+  "Fungus",
+  "",
+  "JSONTemplates"
+ ],
+ "904": [
+  "TapSDK.Core.Standalone.Runtime",
+  "TapSDK.Core.Standalone.Internal.Http",
+  "TapHttpRetryStrategy"
+ ],
+ "905": [
+  "UniTask",
+  "Cysharp.Threading.Tasks",
+  "CancellationTokenSourceExtensions"
+ ],
+ "906": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "SteamNetworkingIdentity"
+ ],
+ "907": [
+  "TapSDK.Core.Standalone.Runtime",
+  "TapSDK.Core.Standalone.Internal",
+  "TapClientConnectTipController"
+ ],
+ "908": [
+  "Assembly-CSharp",
+  "CustomCommand",
+  "CallBlock"
+ ],
+ "909": [
+  "Fungus",
+  "Fungus",
+  "StartSwipe"
+ ],
+ "910": [
+  "YuzeInspectorTool",
+  "YuzeToolkit",
+  "UnityToolboxHelper"
+ ],
+ "911": [
+  "UniTask",
+  "Cysharp.Threading.Tasks.Internal",
+  "ValueStopwatch"
+ ],
+ "912": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "Random"
+ ],
+ "913": [
+  "Fungus",
+  "MoonSharp.Interpreter.Interop.Converters",
+  "ClrToScriptConversions"
+ ],
+ "914": [
+  "Fungus",
+  "MoonSharp.Interpreter.Interop",
+  "FunctionMemberDescriptorBase"
+ ],
+ "915": [
+  "Unity.Timeline",
+  "UnityEngine.Timeline",
+  "ICurvesOwner"
+ ],
+ "916": [
+  "Unity.Timeline",
+  "UnityEngine.Timeline",
+  "Marker"
+ ],
+ "917": [
+  "UniTask",
+  "Cysharp.Threading.Tasks",
+  "EnumerableAsyncExtensions"
+ ],
+ "918": [
+  "Fungus",
+  "MoonSharp.Interpreter.Interop.BasicDescriptors",
+  "IOptimizableDescriptor"
+ ],
+ "919": [
+  "Fungus",
+  "MoonSharp.Interpreter.Interop",
+  "StandardGenericsUserDataDescriptor"
+ ],
+ "920": [
+  "Unity.Collections",
+  "Unity.Collections",
+  "FixedStringMethods"
+ ],
+ "921": [
+  "Fungus",
+  "Fungus",
+  "TextAdapter"
+ ],
+ "922": [
+  "UnityEngine.UI",
+  "UnityEngine.UIElements",
+  "PanelEventHandler"
+ ],
+ "923": [
+  "TapSDK.Compliance.Standalone.Runtime",
+  "TapSDK.Compliance.Model",
+  "BaseResponse"
+ ],
+ "924": [
+  "UnityEngine.UI",
+  "UnityEngine.UI",
+  "GridLayoutGroup"
+ ],
+ "925": [
+  "Fungus",
+  "MarkerMetro.Unity.WinLegacy.Reflection",
+  "ReflectionExtensions"
+ ],
+ "926": [
+  "Fungus",
+  "Fungus",
+  "CollectionCommandClear"
+ ],
+ "927": [
+  "Unity.Timeline",
+  "UnityEngine.Timeline",
+  "AudioTrack"
+ ],
+ "928": [
+  "TapSDK.Login.Standalone.Runtime",
+  "TapSDK.Login.Internal",
+  "UIOperation"
+ ],
+ "929": [
+  "Fungus",
+  "Fungus",
+  "SetSprite"
+ ],
+ "930": [
+  "Unity.Timeline",
+  "UnityEngine.Timeline",
+  "DiscreteTime"
+ ],
+ "931": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "noise"
+ ],
+ "932": [
+  "Fungus",
+  "MoonSharp.Interpreter.Execution",
+  "InstructionFieldUsage_Extensions"
+ ],
+ "933": [
+  "Fungus",
+  "Fungus",
+  "InfoText"
+ ],
+ "934": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "SteamGameServer"
+ ],
+ "935": [
+  "Fungus",
+  "MoonSharp.Interpreter.REPL",
+  "ReplInterpreterScriptLoader"
+ ],
+ "936": [
+  "Fungus",
+  "Fungus",
+  "ColorProperty"
+ ],
+ "937": [
+  "TapSDK.Core.Standalone.Runtime",
+  "TapSDK.Core.Standalone.Internal.Openlog",
+  "TapOpenlogStandalone"
+ ],
+ "938": [
+  "UniTask",
+  "Cysharp.Threading.Tasks.Triggers",
+  "AsyncDestroyTrigger"
+ ],
+ "939": [
+  "Fungus",
+  "Fungus",
+  "AnimatorVariable"
+ ],
+ "940": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "SteamRemotePlay"
+ ],
+ "941": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "double4"
+ ],
+ "942": [
+  "Fungus",
+  "Fungus",
+  "ThrowException"
+ ],
+ "943": [
+  "Assembly-CSharp",
+  "",
+  "InputMgr"
+ ],
+ "944": [
+  "Fungus",
+  "MoonSharp.Interpreter.Tree.Statements",
+  "IfStatement"
+ ],
+ "945": [
+  "Fungus",
+  "Fungus",
+  "DragCompleted"
+ ],
+ "946": [
+  "Assembly-CSharp",
+  "",
+  "PaidDemo"
+ ],
+ "947": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "double2"
+ ],
+ "948": [
+  "Unity.Burst",
+  "Unity.Burst.Editor",
+  "BurstCompileTarget"
+ ],
+ "949": [
+  "Fungus",
+  "Fungus",
+  "Command"
+ ],
+ "950": [
+  "Fungus",
+  "MoonSharp.VsCodeDebugger.DebuggerLogic",
+  "MoonSharpDebugSession"
+ ],
+ "951": [
+  "Assembly-CSharp",
+  "",
+  "PayDemo"
+ ],
+ "952": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "float3x4"
+ ],
+ "953": [
+  "Unity.2D.SpriteShape.Runtime",
+  "Unity.SpriteShape.External.LibTessDotNet",
+  "Geom"
+ ],
+ "954": [
+  "Fungus",
+  "Fungus",
+  "TextureVariable"
+ ],
+ "955": [
+  "Assembly-CSharp",
+  "CustomCommand",
+  "ClampWaterRes"
+ ],
+ "956": [
+  "Assembly-CSharp",
+  "CustomCommand",
+  "InvisibleChoice"
+ ],
+ "957": [
+  "Unity.Timeline",
+  "UnityEngine.Timeline",
+  "IInterval"
+ ],
+ "958": [
+  "Fungus",
+  "MoonSharp.Interpreter.CoreLib",
+  "TableIteratorsModule"
+ ],
+ "959": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.auxs.listener",
+  "HykbV2AuxGiftListener"
+ ],
+ "960": [
+  "Fungus",
+  "Fungus",
+  "FlowchartEnabled"
+ ],
+ "961": [
+  "Unity.2D.SpriteShape.Runtime",
+  "UnityEngine.U2D",
+  "SpriteShapeController"
+ ],
+ "962": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "int4"
+ ],
+ "963": [
+  "UnityEngine.UI",
+  "UnityEngine.UI",
+  "Toggle"
+ ],
+ "964": [
+  "Fungus",
+  "MoonSharp.Interpreter.Tree.Statements",
+  "ScopeBlockStatement"
+ ],
+ "965": [
+  "Fungus",
+  "MoonSharp.Interpreter.CoreLib",
+  "LoadModule"
+ ],
+ "966": [
+  "Fungus",
+  "MoonSharp.Interpreter.Interop.RegistrationPolicies",
+  "IRegistrationPolicy"
+ ],
+ "967": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "FriendsGroupID_t"
+ ],
+ "968": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "UGCUpdateHandle_t"
+ ],
+ "969": [
+  "Unity.TextMeshPro",
+  "TMPro",
+  "TMP_CharacterInfo"
+ ],
+ "970": [
+  "TapSDK.Compliance.Standalone.Runtime",
+  "TapSDK.Compliance.Internal",
+  "Network"
+ ],
+ "971": [
+  "TapSDK.Core.Standalone.Runtime",
+  "TapSDK.Core.Standalone.Internal",
+  "User"
+ ],
+ "972": [
+  "UniTask",
+  "Cysharp.Threading.Tasks",
+  "UniTask"
+ ],
+ "973": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.auxs",
+  "HykbAuxsSDK"
+ ],
+ "974": [
+  "Assembly-CSharp",
+  "",
+  "AchievementDemo"
+ ],
+ "975": [
+  "Assembly-CSharp",
+  "YuzeToolkit",
+  "NullNotifications"
+ ],
+ "976": [
+  "Fungus",
+  "MoonSharp.Interpreter.Tree",
+  "Expression"
+ ],
+ "977": [
+  "Fungus",
+  "MoonSharp.VsCodeDebugger.SDK",
+  "Utilities"
+ ],
+ "978": [
+  "UnityEngine.UI",
+  "UnityEngine.EventSystems",
+  "BaseEventData"
+ ],
+ "979": [
+  "Fungus",
+  "MoonSharp.Interpreter.Loaders",
+  "InvalidScriptLoader"
+ ],
+ "980": [
+  "Fungus",
+  "MoonSharp.Interpreter.Interop.LuaStateInterop",
+  "LuaBase"
+ ],
+ "981": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.im.listener",
+  "HykbIMSDKListener"
+ ],
+ "982": [
+  "UnityEngine.UI",
+  "UnityEngine.UI",
+  "IGraphicEnabledDisabled"
+ ],
+ "983": [
+  "TapSDK.License.Runtime",
+  "TapSDK.License",
+  "ITapDlcCallback"
+ ],
+ "984": [
+  "Fungus",
+  "Fungus",
+  "Matrix4x4Variable"
+ ],
+ "985": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "float2x2"
+ ],
+ "986": [
+  "Fungus",
+  "MoonSharp.Interpreter",
+  "MoonSharpHideMemberAttribute"
+ ],
+ "987": [
+  "TapSDK.Login.Standalone.Runtime",
+  "TapSDK.Login.Internal",
+  "TapLoginStandaloneImpl"
+ ],
+ "988": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "uint2x2"
+ ],
+ "989": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.auxs.listener",
+  "HykbV2AuxActivationListener"
+ ],
+ "990": [
+  "Fungus",
+  "Fungus",
+  "End"
+ ],
+ "991": [
+  "Fungus",
+  "MoonSharp.Interpreter.Diagnostics.PerformanceCounters",
+  "PerformanceStopwatch"
+ ],
+ "992": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "EveryUpdate"
+ ],
+ "993": [
+  "Unity.TextMeshPro",
+  "TMPro",
+  "TextMeshPro"
+ ],
+ "994": [
+  "TapSDK.Login.Standalone.Runtime",
+  "TapSDK.Login.Internal",
+  "TapLoginClientBridge"
+ ],
+ "995": [
+  "Fungus",
+  "Fungus",
+  "Variable"
+ ],
+ "996": [
+  "Fungus",
+  "Fungus",
+  "View"
+ ],
+ "997": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "UniTaskAsyncEnumerable"
+ ],
+ "998": [
+  "Fungus",
+  "Fungus",
+  "InvokeEvent"
+ ],
+ "999": [
+  "Fungus",
+  "MoonSharp.Interpreter.IO",
+  "BinDumpBinaryReader"
+ ],
+ "1000": [
+  "Unity.TextMeshPro",
+  "TMPro",
+  "TMP_Sprite"
+ ],
+ "1001": [
+  "Fungus",
+  "MoonSharp.Interpreter.Compatibility",
+  "Framework"
+ ],
+ "1002": [
+  "Unity.TextMeshPro",
+  "TMPro",
+  "TMPro_EventManager"
+ ],
+ "1003": [
+  "Unity.Burst",
+  "Unity.Burst.Intrinsics",
+  "v64"
+ ],
+ "1004": [
+  "Fungus",
+  "Fungus",
+  "Vector3Fields"
+ ],
+ "1005": [
+  "Fungus",
+  "Fungus",
+  "LuaElseIf"
+ ],
+ "1006": [
+  "TapSDK.Core.Runtime",
+  "TapSDK.Core",
+  "TapLocalizeManager"
+ ],
+ "1007": [
+  "Assembly-CSharp",
+  "",
+  "IMFriendApplicationList"
+ ],
+ "1008": [
+  "Fungus",
+  "Fungus",
+  "GetToggleState"
+ ],
+ "1009": [
+  "UnityEngine.UI",
+  "UnityEngine.UI",
+  "MaskableGraphic"
+ ],
+ "1010": [
+  "Assembly-CSharp",
+  "CustomCommand",
+  "ActivateRadio"
+ ],
+ "1011": [
+  "Assembly-CSharp",
+  "SO.Struct",
+  "SerializableDateTime"
+ ],
+ "1012": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "ToLookup"
+ ],
+ "1013": [
+  "Unity.2D.SpriteShape.Runtime",
+  "UnityEngine.U2D",
+  "SplineUtility"
+ ],
+ "1014": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "UniTaskAsyncEnumerable"
+ ],
+ "1015": [
+  "Assembly-CSharp",
+  "SDKInterface",
+  "TapSDKFunction"
+ ],
+ "1016": [
+  "TapSDK.Compliance.Standalone.Runtime",
+  "TapSDK.Compliance.Internal",
+  "AccessTokenJsonConverter"
+ ],
+ "1017": [
+  "Fungus",
+  "MoonSharp.Interpreter.Tree.Statements",
+  "AssignmentStatement"
+ ],
+ "1018": [
+  "Fungus",
+  "Fungus",
+  "SetCollider"
+ ],
+ "1019": [
+  "Unity.2D.Animation.Runtime",
+  "UnityEngine.U2D.Animation",
+  "ISpriteLibraryCategory"
+ ],
+ "1020": [
+  "TapSDK.Compliance.Standalone.Runtime",
+  "TapSDK.Compliance",
+  "BaseComplianceWorker"
+ ],
+ "1021": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.billboard",
+  "HykbBillboard"
+ ],
+ "1022": [
+  "Assembly-CSharp",
+  "",
+  "DailyPartMgr"
+ ],
+ "1023": [
+  "Fungus",
+  "MoonSharp.Interpreter.Serialization",
+  "ObjectValueConverter"
+ ],
+ "1024": [
+  "Fungus",
+  "MoonSharp.VsCodeDebugger.DebuggerLogic",
+  "AsyncDebugger"
+ ],
+ "1025": [
+  "Fungus",
+  "Fungus",
+  "SetSaveProfile"
+ ],
+ "1026": [
+  "Unity.2D.Animation.Runtime",
+  "UnityEngine.U2D.Animation",
+  "PerSkinJobData"
+ ],
+ "1027": [
+  "Unity.2D.SpriteShape.Runtime",
+  "",
+  "SpriteShapeGeometryCache"
+ ],
+ "1028": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "UniTaskAsyncEnumerable"
+ ],
+ "1029": [
+  "Assembly-CSharp",
+  "SDKInterface",
+  "MobileSDKMgr"
+ ],
+ "1030": [
+  "TapSDK.Core.Runtime",
+  "TapSDK.Core.Internal.Utils",
+  "TapLoom"
+ ],
+ "1031": [
+  "Fungus",
+  "MoonSharp.Interpreter.CoreLib",
+  "DebugModule"
+ ],
+ "1032": [
+  "Unity.Timeline",
+  "UnityEngine.Timeline",
+  "InfiniteRuntimeClip"
+ ],
+ "1033": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "UGCQueryHandle_t"
+ ],
+ "1034": [
+  "Fungus",
+  "",
+  "SfxrParams"
+ ],
+ "1035": [
+  "Fungus",
+  "MoonSharp.VsCodeDebugger.DebuggerLogic",
+  "VariableInspector"
+ ],
+ "1036": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "Timer"
+ ],
+ "1037": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "SteamUGC"
+ ],
+ "1038": [
+  "Fungus",
+  "",
+  "LeanTween"
+ ],
+ "1039": [
+  "Fungus",
+  "Fungus",
+  "ReloadScene"
+ ],
+ "1040": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "float4"
+ ],
+ "1041": [
+  "Fungus",
+  "Fungus",
+  "SavePointLoaded"
+ ],
+ "1042": [
+  "Unity.2D.Tilemap.Extras",
+  "UnityEngine",
+  "RuleTile"
+ ],
+ "1043": [
+  "Fungus",
+  "MoonSharp.Interpreter.Interop.StandardDescriptors.HardwiredDescriptors",
+  "HardwiredMemberDescriptor"
+ ],
+ "1044": [
+  "UniTask",
+  "Cysharp.Threading.Tasks",
+  "Channel"
+ ],
+ "1045": [
+  "Unity.Burst",
+  "Unity.Burst.Intrinsics",
+  "X86"
+ ],
+ "1046": [
+  "Fungus",
+  "Fungus",
+  "SceneLoader"
+ ],
+ "1047": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "int2x2"
+ ],
+ "1048": [
+  "UnityEngine.UI",
+  "UnityEngine.UI",
+  "ClipperRegistry"
+ ],
+ "1049": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "UniTaskAsyncEnumerable"
+ ],
+ "1050": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.login.listener",
+  "HykbUserListener"
+ ],
+ "1051": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "uint4"
+ ],
+ "1052": [
+  "Unity.2D.Tilemap.Extras",
+  "UnityEngine.Tilemaps",
+  "AdvancedRuleOverrideTile"
+ ],
+ "1053": [
+  "Assembly-CSharp-firstpass",
+  "DG.Tweening",
+  "DOTweenModuleUI"
+ ],
+ "1054": [
+  "Unity.Burst",
+  "Unity.Burst.Intrinsics",
+  "Arm"
+ ],
+ "1055": [
+  "Fungus",
+  "MoonSharp.Interpreter.Interop",
+  "ValueTypeDefaultCtorMemberDescriptor"
+ ],
+ "1056": [
+  "Fungus",
+  "MoonSharp.Interpreter",
+  "CallbackArguments"
+ ],
+ "1057": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "ForEach"
+ ],
+ "1058": [
+  "Fungus",
+  "Fungus",
+  "DebugBreak"
+ ],
+ "1059": [
+  "Fungus",
+  "Fungus",
+  "CollectionCommandShuffle"
+ ],
+ "1060": [
+  "TapSDK.Core.Standalone.Runtime",
+  "TapSDK.Core.Standalone.Internal.Http",
+  "TapHttpErrorConstants"
+ ],
+ "1061": [
+  "Unity.Collections",
+  "Unity.Collections.LowLevel.Unsafe",
+  "UnsafeBitArray"
+ ],
+ "1062": [
+  "Fungus",
+  "Fungus",
+  "TextTagToken"
+ ],
+ "1063": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "UniTaskAsyncEnumerable"
+ ],
+ "1064": [
+  "Fungus",
+  "Fungus",
+  "MenuSignals"
+ ],
+ "1065": [
+  "UniTask",
+  "Cysharp.Threading.Tasks",
+  "UniTask"
+ ],
+ "1066": [
+  "Unity.Collections",
+  "Unity.Collections",
+  "AutoFreeAllocator"
+ ],
+ "1067": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "UniTaskAsyncEnumerable"
+ ],
+ "1068": [
+  "Fungus",
+  "Fungus",
+  "CollectionCommandAdd"
+ ],
+ "1069": [
+  "Fungus",
+  "MoonSharp.Interpreter",
+  "InterpreterException"
+ ],
+ "1070": [
+  "Fungus",
+  "Fungus",
+  "FungusPriorityCount"
+ ],
+ "1071": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "bool3x3"
+ ],
+ "1072": [
+  "Fungus",
+  "Fungus",
+  "Collider2DVariable"
+ ],
+ "1073": [
+  "Fungus",
+  "Fungus",
+  "PlayUsfxrSound"
+ ],
+ "1074": [
+  "Fungus",
+  "Fungus",
+  "SetAudioVolume"
+ ],
+ "1075": [
+  "Unity.Timeline",
+  "UnityEngine.Timeline",
+  "AnimationOutputWeightProcessor"
+ ],
+ "1076": [
+  "Fungus",
+  "Fungus",
+  "Collection"
+ ],
+ "1077": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "noise"
+ ],
+ "1078": [
+  "Assembly-CSharp",
+  "",
+  "LocalizationMgr"
+ ],
+ "1079": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "half4"
+ ],
+ "1080": [
+  "Fungus",
+  "Fungus",
+  "ObjectClicked"
+ ],
+ "1081": [
+  "Assembly-CSharp",
+  "YuzeToolkit",
+  "WinNotifications"
+ ],
+ "1082": [
+  "Fungus",
+  "Fungus",
+  "ApplicationState"
+ ],
+ "1083": [
+  "Unity.TextMeshPro",
+  "TMPro",
+  "GlyphAnchorPoint"
+ ],
+ "1084": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "half"
+ ],
+ "1085": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "math"
+ ],
+ "1086": [
+  "Unity.TextMeshPro",
+  "TMPro",
+  "TMP_UpdateRegistry"
+ ],
+ "1087": [
+  "Fungus",
+  "Fungus",
+  "SetClickable2D"
+ ],
+ "1088": [
+  "Fungus",
+  "Fungus",
+  "Condition"
+ ],
+ "1089": [
+  "TapSDK.Core.Runtime",
+  "TapSDK.UI",
+  "AbstractOpenPanelParameter"
+ ],
+ "1090": [
+  "UnityEngine.UI",
+  "UnityEngine.UI",
+  "HorizontalOrVerticalLayoutGroup"
+ ],
+ "1091": [
+  "Unity.2D.Animation.Runtime",
+  "UnityEngine.U2D.Animation",
+  "SpriteLibrarySourceAsset"
+ ],
+ "1092": [
+  "Fungus",
+  "Fungus",
+  "MusicManager"
+ ],
+ "1093": [
+  "UnityEngine.UI",
+  "UnityEngine.UI",
+  "Graphic"
+ ],
+ "1094": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.im.bean",
+  "HykbIMFriendApplicationResult"
+ ],
+ "1095": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.dlc.listener",
+  "HykbDLCExchangeListener"
+ ],
+ "1096": [
+  "Fungus",
+  "Fungus",
+  "Writer"
+ ],
+ "1097": [
+  "Fungus",
+  "MoonSharp.Interpreter.DataStructs",
+  "ReferenceEqualityComparer"
+ ],
+ "1098": [
+  "Fungus",
+  "Fungus",
+  "Vector2Property"
+ ],
+ "1099": [
+  "Fungus",
+  "MoonSharp.Interpreter.Diagnostics.PerformanceCounters",
+  "DummyPerformanceStopwatch"
+ ],
+ "1100": [
+  "Unity.Timeline",
+  "UnityEngine.Timeline",
+  "CustomSignalEventDrawer"
+ ],
+ "1101": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.im.listener",
+  "UnityIMFriendOperationResultListener"
+ ],
+ "1102": [
+  "Fungus",
+  "MoonSharp.Interpreter.CoreLib",
+  "DynamicModule"
+ ],
+ "1103": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "quaternion"
+ ],
+ "1104": [
+  "Fungus",
+  "Fungus",
+  "IntVarCollection"
+ ],
+ "1105": [
+  "UniTask",
+  "Cysharp.Threading.Tasks",
+  "UnityWebRequestException"
+ ],
+ "1106": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.pay",
+  "HykbPay"
+ ],
+ "1107": [
+  "TapSDK.Core.Standalone.Runtime",
+  "TapSDK.Core.Standalone.Internal.Http",
+  "TapHttpSign"
+ ],
+ "1108": [
+  "Fungus",
+  "Fungus",
+  "LuaIf"
+ ],
+ "1109": [
+  "UniTask",
+  "Cysharp.Threading.Tasks.Internal",
+  "RuntimeHelpersAbstraction"
+ ],
+ "1110": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "Sum"
+ ],
+ "1111": [
+  "Unity.2D.SpriteShape.Runtime",
+  "UnityEngine.U2D",
+  "SpriteShapeGeometryCreator"
+ ],
+ "1112": [
+  "Assembly-CSharp",
+  "Utilities",
+  "StrHelper"
+ ],
+ "1113": [
+  "Fungus",
+  "Fungus",
+  "Trigger"
+ ],
+ "1114": [
+  "Fungus",
+  "Fungus",
+  "FungusPrefs"
+ ],
+ "1115": [
+  "Unity.Burst",
+  "Unity.Burst.Intrinsics",
+  "X86"
+ ],
+ "1116": [
+  "Fungus",
+  "MoonSharp.Interpreter.Execution.VM",
+  "Processor"
+ ],
+ "1117": [
+  "Fungus",
+  "MoonSharp.Interpreter.Execution.VM",
+  "Processor"
+ ],
+ "1118": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "UniTaskAsyncEnumerable"
+ ],
+ "1119": [
+  "TapSDK.Login.Standalone.Runtime",
+  "TapSDK.Login.Internal",
+  "UIBase"
+ ],
+ "1120": [
+  "Unity.TextMeshPro",
+  "TMPro",
+  "TMP_DynamicFontAssetUtilities"
+ ],
+ "1121": [
+  "Fungus",
+  "Fungus",
+  "SetInteractable"
+ ],
+ "1122": [
+  "Unity.TextMeshPro",
+  "TMPro",
+  "TMP_StyleSheet"
+ ],
+ "1123": [
+  "TapSDK.Core.Standalone.Runtime",
+  "TapSDK.Core.Standalone.Internal.Http",
+  "TapHttpParser"
+ ],
+ "1124": [
+  "Unity.Collections",
+  "Unity.Collections",
+  "FixedBytes16Align8"
+ ],
+ "1125": [
+  "Fungus",
+  "Fungus",
+  "MenuTimer"
+ ],
+ "1126": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "noise"
+ ],
+ "1127": [
+  "Fungus",
+  "Fungus",
+  "CollisionVariable"
+ ],
+ "1128": [
+  "Fungus",
+  "Fungus",
+  "BlockReference"
+ ],
+ "1129": [
+  "Fungus",
+  "Fungus",
+  "SaveMenu"
+ ],
+ "1130": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "SteamNetworkingMessages"
+ ],
+ "1131": [
+  "Fungus",
+  "Fungus",
+  "GetKey"
+ ],
+ "1132": [
+  "TapSDK.Compliance",
+  "TapSDK.Compliance.Model",
+  "StartUpResult"
+ ],
+ "1133": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.achievement",
+  "HykbAchievement"
+ ],
+ "1134": [
+  "Fungus",
+  "Fungus",
+  "ResetAnimTrigger"
+ ],
+ "1135": [
+  "Fungus",
+  "Fungus",
+  "FadeSprite"
+ ],
+ "1136": [
+  "Fungus",
+  "Fungus",
+  "Write"
+ ],
+ "1137": [
+  "Unity.Collections",
+  "Unity.Jobs",
+  "IJobParallelForDefer"
+ ],
+ "1138": [
+  "Unity.2D.SpriteShape.Runtime",
+  "Unity.SpriteShape.External.LibTessDotNet",
+  "MeshUtils"
+ ],
+ "1139": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "SteamHTTP"
+ ],
+ "1140": [
+  "Unity.Burst",
+  "Unity.Burst.Intrinsics",
+  "Arm"
+ ],
+ "1141": [
+  "Unity.Burst",
+  "Unity.Burst.Intrinsics",
+  "X86"
+ ],
+ "1142": [
+  "Unity.Burst",
+  "Unity.Burst.Intrinsics",
+  "Arm"
+ ],
+ "1143": [
+  "Assembly-CSharp",
+  "GameUI.Platform",
+  "MobileStartUp"
+ ],
+ "1144": [
+  "Fungus",
+  "Fungus",
+  "StopFlowchart"
+ ],
+ "1145": [
+  "Fungus",
+  "Fungus",
+  "Jump"
+ ],
+ "1146": [
+  "Unity.Burst",
+  "Unity.Burst.Editor",
+  "BurstLoader"
+ ],
+ "1147": [
+  "Unity.Collections",
+  "Unity.Collections",
+  "FixedStringMethods"
+ ],
+ "1148": [
+  "Fungus",
+  "MoonSharp.Interpreter.Loaders",
+  "ScriptLoaderBase"
+ ],
+ "1149": [
+  "Unity.2D.SpriteShape.Runtime",
+  "UnityEngine.U2D",
+  "SpriteShape"
+ ],
+ "1150": [
+  "Fungus",
+  "MoonSharp.Interpreter.CoreLib.IO",
+  "FileUserData"
+ ],
+ "1151": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "Count"
+ ],
+ "1152": [
+  "TapSDK.Compliance.Standalone.Runtime",
+  "TapSDK.Compliance.Standalone.Internal",
+  "TapComplianceTracker"
+ ],
+ "1153": [
+  "Fungus",
+  "Fungus",
+  "IntegerVariable"
+ ],
+ "1154": [
+  "Assembly-CSharp",
+  "",
+  "AudioMgr"
+ ],
+ "1155": [
+  "Unity.TextMeshPro",
+  "TMPro",
+  "ITextPreprocessor"
+ ],
+ "1156": [
+  "Fungus",
+  "MoonSharp.Interpreter.Interop",
+  "InteropRegistrationPolicy"
+ ],
+ "1157": [
+  "Unity.Timeline",
+  "UnityEngine.Timeline",
+  "TimeNotificationBehaviour"
+ ],
+ "1158": [
+  "Fungus",
+  "MoonSharp.Interpreter.Interop.LuaStateInterop",
+  "LuaState"
+ ],
+ "1159": [
+  "UniTask",
+  "Cysharp.Threading.Tasks",
+  "UnityAsyncExtensions"
+ ],
+ "1160": [
+  "Unity.Collections",
+  "Unity.Collections.NotBurstCompatible",
+  "Extensions"
+ ],
+ "1161": [
+  "Fungus",
+  "MoonSharp.Interpreter",
+  "LinqHelpers"
+ ],
+ "1162": [
+  "Fungus",
+  "Fungus",
+  "VariableCondition"
+ ],
+ "1163": [
+  "Fungus",
+  "Fungus",
+  "SetMenuDialog"
+ ],
+ "1164": [
+  "Fungus",
+  "MoonSharp.Interpreter.Execution.VM",
+  "CallStackItem"
+ ],
+ "1165": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "noise"
+ ],
+ "1166": [
+  "Fungus",
+  "Fungus",
+  "LoopRange"
+ ],
+ "1167": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "SteamNetworkingSockets"
+ ],
+ "1168": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.paid",
+  "HykbPaidChecker"
+ ],
+ "1169": [
+  "UnityEngine.UI",
+  "UnityEngine.EventSystems",
+  "AxisEventData"
+ ],
+ "1170": [
+  "Fungus",
+  "Fungus",
+  "GameObjectVariable"
+ ],
+ "1171": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "UniTaskAsyncEnumerable"
+ ],
+ "1172": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "HTTPRequestHandle"
+ ],
+ "1173": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.dlc.listener",
+  "HykbDLCPurchaseListener"
+ ],
+ "1174": [
+  "Unity.Timeline",
+  "UnityEngine.Timeline",
+  "ScheduleRuntimeClip"
+ ],
+ "1175": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "uint3x4"
+ ],
+ "1176": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.archives.v2.listener",
+  "HykbV2ArchivesListener"
+ ],
+ "1177": [
+  "Fungus",
+  "Fungus",
+  "DragCancelled"
+ ],
+ "1178": [
+  "Fungus",
+  "Fungus",
+  "StopMusic"
+ ],
+ "1179": [
+  "Assembly-CSharp",
+  "CustomCommand",
+  "SetO2ConsumeFactor"
+ ],
+ "1180": [
+  "Fungus",
+  "Fungus",
+  "IStringSubstituter"
+ ],
+ "1181": [
+  "Fungus",
+  "MoonSharp.Interpreter.CoreLib",
+  "MetaTableModule"
+ ],
+ "1182": [
+  "YuzeInspectorTool",
+  "YuzeToolkit",
+  "LabelAttribute"
+ ],
+ "1183": [
+  "YuzeInspectorTool",
+  "YuzeToolkit",
+  "TitleAttribute"
+ ],
+ "1184": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "SteamInventory"
+ ],
+ "1185": [
+  "Unity.Collections",
+  "Unity.Collections",
+  "FixedStringMethods"
+ ],
+ "1186": [
+  "Fungus",
+  "MoonSharp.Interpreter.CoreLib",
+  "StringModule"
+ ],
+ "1187": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "HServerQuery"
+ ],
+ "1188": [
+  "Fungus",
+  "Fungus",
+  "Lerp"
+ ],
+ "1189": [
+  "Unity.2D.IK.Runtime",
+  "UnityEngine.U2D.IK",
+  "IconUtility"
+ ],
+ "1190": [
+  "Unity.TextMeshPro",
+  "TMPro",
+  "CodePoint"
+ ],
+ "1191": [
+  "Unity.Timeline",
+  "UnityEngine.Timeline",
+  "SignalTrack"
+ ],
+ "1192": [
+  "Unity.Collections",
+  "Unity.Collections",
+  "AllocatorManager"
+ ],
+ "1193": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "SteamDatagramHostedAddress"
+ ],
+ "1194": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "SteamAppList"
+ ],
+ "1195": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "UniTaskAsyncEnumerable"
+ ],
+ "1196": [
+  "Fungus",
+  "MoonSharp.Interpreter.REPL",
+  "ReplHistoryInterpreter"
+ ],
+ "1197": [
+  "TapSDK.Login.Standalone.Runtime",
+  "TapSDK.Login.Standalone.Internal",
+  "TapLoginService"
+ ],
+ "1198": [
+  "UniTask",
+  "Cysharp.Threading.Tasks.CompilerServices",
+  "AsyncUniTaskVoidMethodBuilder"
+ ],
+ "1199": [
+  "Unity.Burst",
+  "Unity.Burst.CompilerServices",
+  "Hint"
+ ],
+ "1200": [
+  "Fungus",
+  "Fungus",
+  "FungusPriorityReset"
+ ],
+ "1201": [
+  "Unity.Timeline",
+  "UnityEngine.Timeline",
+  "IPropertyPreview"
+ ],
+ "1202": [
+  "Unity.2D.IK.Runtime",
+  "UnityEngine.U2D.IK",
+  "IKUtility"
+ ],
+ "1203": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "SteamParentalSettings"
+ ],
+ "1204": [
+  "Fungus",
+  "MoonSharp.Interpreter.Execution.VM",
+  "Instruction"
+ ],
+ "1205": [
+  "Assembly-CSharp",
+  "",
+  "LoginDemo"
+ ],
+ "1206": [
+  "Unity.TextMeshPro",
+  "TMPro",
+  "TMP_LineInfo"
+ ],
+ "1207": [
+  "Unity.Burst",
+  "Unity.Burst.Intrinsics",
+  "v256"
+ ],
+ "1208": [
+  "Unity.Mathematics",
+  "Unity.Mathematics.Geometry",
+  "Plane"
+ ],
+ "1209": [
+  "Fungus",
+  "MoonSharp.Interpreter.Debugging",
+  "IDebugger"
+ ],
+ "1210": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "SteamUser"
+ ],
+ "1211": [
+  "Assembly-CSharp-firstpass",
+  "DG.Tweening",
+  "DOTweenModuleAudio"
+ ],
+ "1212": [
+  "UniTask.TextMeshPro",
+  "Cysharp.Threading.Tasks",
+  "TextMeshProAsyncExtensions"
+ ],
+ "1213": [
+  "Assembly-CSharp",
+  "",
+  "AuxsDemo"
+ ],
+ "1214": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.billboard.listener",
+  "BillBoardInitListener"
+ ],
+ "1215": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "InputDigitalActionHandle_t"
+ ],
+ "1216": [
+  "TapSDK.Compliance.Standalone.Runtime",
+  "TapSDK.Compliance.Model",
+  "SubmitPaymentResponse"
+ ],
+ "1217": [
+  "TapSDK.Core.Runtime",
+  "TapSDK.Core",
+  "TapException"
+ ],
+ "1218": [
+  "Unity.Burst",
+  "Unity.Burst.Intrinsics",
+  "X86"
+ ],
+ "1219": [
+  "Fungus",
+  "MoonSharp.Interpreter.Tree.Statements",
+  "ForLoopStatement"
+ ],
+ "1220": [
+  "Unity.Collections",
+  "Unity.Collections",
+  "UnsafeQueueBlockHeader"
+ ],
+ "1221": [
+  "Fungus",
+  "Fungus",
+  "ToggleChanged"
+ ],
+ "1222": [
+  "TapSDK.Compliance.Standalone.Runtime",
+  "TapSDK.Compliance.Internal",
+  "Tool"
+ ],
+ "1223": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "float4x3"
+ ],
+ "1224": [
+  "Fungus",
+  "Fungus",
+  "RotateLean"
+ ],
+ "1225": [
+  "Unity.Timeline",
+  "UnityEngine.Timeline",
+  "NotificationUtilities"
+ ],
+ "1226": [
+  "Fungus",
+  "MoonSharp.Interpreter.Tree",
+  "Loop"
+ ],
+ "1227": [
+  "UnityEngine.UI",
+  "UnityEngine.UI",
+  "SetPropertyUtility"
+ ],
+ "1228": [
+  "Fungus",
+  "Fungus",
+  "Round"
+ ],
+ "1229": [
+  "Fungus",
+  "Fungus",
+  "Vector3Normalise"
+ ],
+ "1230": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "InputHandle_t"
+ ],
+ "1231": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.login.listener",
+  "HykbLoginListener"
+ ],
+ "1232": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.dlc.listener",
+  "HykbDLCInitListener"
+ ],
+ "1233": [
+  "Fungus",
+  "Fungus",
+  "LuaEnvironment"
+ ],
+ "1234": [
+  "TapSDK.Core.Standalone.Runtime",
+  "TapSDK.Core.Standalone.Internal.Bean",
+  "TapGatekeeper"
+ ],
+ "1235": [
+  "Fungus",
+  "MoonSharp.Interpreter.Execution.VM",
+  "Processor"
+ ],
+ "1236": [
+  "UniTask",
+  "Cysharp.Threading.Tasks",
+  "IUniTaskSource"
+ ],
+ "1237": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.dlc.bean",
+  "HykbDLCInitData"
+ ],
+ "1238": [
+  "Assembly-CSharp",
+  "CustomCommand",
+  "CallDailyPart"
+ ],
+ "1239": [
+  "Unity.Collections",
+  "Unity.Collections",
+  "Memory"
+ ],
+ "1240": [
+  "TapSDK.Core.Runtime",
+  "TapSDK.UI.AillieoTech",
+  "ScrollView"
+ ],
+ "1241": [
+  "Unity.Burst",
+  "Unity.Burst.Intrinsics",
+  "X86"
+ ],
+ "1242": [
+  "Fungus",
+  "MoonSharp.Interpreter.Interop",
+  "DescriptorHelpers"
+ ],
+ "1243": [
+  "UniTask",
+  "Cysharp.Threading.Tasks.Internal",
+  "Error"
+ ],
+ "1244": [
+  "Fungus",
+  "Fungus",
+  "GetAxis"
+ ],
+ "1245": [
+  "TapSDK.Login.Runtime",
+  "TapSDK.Login.Internal",
+  "ITapTapLoginPlatform"
+ ],
+ "1246": [
+  "Assembly-CSharp",
+  "",
+  "JsonTool"
+ ],
+ "1247": [
+  "Fungus",
+  "Fungus",
+  "SpawnObject"
+ ],
+ "1248": [
+  "Unity.2D.Animation.Runtime",
+  "UnityEngine.U2D.Animation",
+  "DeformationManager"
+ ],
+ "1249": [
+  "Assembly-CSharp",
+  "",
+  "DLCDemo"
+ ],
+ "1250": [
+  "TapSDK.Compliance.Standalone.Runtime",
+  "TapSDK.Compliance.Model",
+  "ErrorResponse"
+ ],
+ "1251": [
+  "Unity.Burst",
+  "Unity.Burst.Intrinsics",
+  "X86"
+ ],
+ "1252": [
+  "UniTask",
+  "Cysharp.Threading.Tasks.Internal",
+  "ArrayUtil"
+ ],
+ "1253": [
+  "Fungus",
+  "Fungus",
+  "ControlAudio"
+ ],
+ "1254": [
+  "Unity.Collections",
+  "Unity.Collections",
+  "Unicode"
+ ],
+ "1255": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "svd"
+ ],
+ "1256": [
+  "Unity.2D.Animation.Runtime",
+  "UnityEngine.U2D.Animation",
+  "Bone"
+ ],
+ "1257": [
+  "Fungus",
+  "MoonSharp.Interpreter.Interop.Converters",
+  "StringConversions"
+ ],
+ "1258": [
+  "Fungus",
+  "Fungus",
+  "StopMotionRigidBody2D"
+ ],
+ "1259": [
+  "Fungus",
+  "Fungus",
+  "PlaySound"
+ ],
+ "1260": [
+  "Unity.2D.Animation.Runtime",
+  "UnityEngine.U2D.Animation",
+  "DeformationManagerUpdater"
+ ],
+ "1261": [
+  "Unity.Timeline",
+  "UnityEngine.Timeline",
+  "DirectorControlPlayable"
+ ],
+ "1262": [
+  "Unity.2D.Common.Runtime",
+  "UnityEngine.U2D.Common.UTess",
+  "UEvent"
+ ],
+ "1263": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "SteamNetworkingMessage_t"
+ ],
+ "1264": [
+  "UniTask",
+  "Cysharp.Threading.Tasks",
+  "TaskTracker"
+ ],
+ "1265": [
+  "Fungus",
+  "Fungus",
+  "TMProLinkAnimator"
+ ],
+ "1266": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.archives.v2",
+  "HykbV2GameArchives"
+ ],
+ "1267": [
+  "Fungus",
+  "Fungus",
+  "CollectionCommandElement"
+ ],
+ "1268": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "UniTaskAsyncEnumerable"
+ ],
+ "1269": [
+  "UnityEngine.UI",
+  "UnityEngine.UI",
+  "DefaultControls"
+ ],
+ "1270": [
+  "UnityEngine.UI",
+  "UnityEngine.UI",
+  "CanvasUpdateRegistry"
+ ],
+ "1271": [
+  "Unity.Timeline",
+  "UnityEngine.Timeline",
+  "TimelineAsset"
+ ],
+ "1272": [
+  "Fungus",
+  "MoonSharp.Interpreter.Interop.BasicDescriptors",
+  "ParameterDescriptor"
+ ],
+ "1273": [
+  "TapSDK.Core.Runtime",
+  "TapSDK.Core",
+  "ITapPropertiesProxy"
+ ],
+ "1274": [
+  "Fungus",
+  "Fungus",
+  "Curve"
+ ],
+ "1275": [
+  "TapSDK.Compliance.Standalone.Runtime",
+  "TapSDK.Compliance.Localization",
+  "ComplianceLocalizationItems"
+ ],
+ "1276": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.single",
+  "UnionV2FcmListener"
+ ],
+ "1277": [
+  "Fungus",
+  "Fungus",
+  "BaseVariableProperty"
+ ],
+ "1278": [
+  "Unity.Burst",
+  "Unity.Burst",
+  "BurstCompileAttribute"
+ ],
+ "1279": [
+  "Fungus",
+  "Fungus",
+  "QuaternionVariable"
+ ],
+ "1280": [
+  "Fungus",
+  "Fungus",
+  "LuaUtils"
+ ],
+ "1281": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "uint3x3"
+ ],
+ "1282": [
+  "Fungus",
+  "Fungus",
+  "IBlockCaller"
+ ],
+ "1283": [
+  "Fungus",
+  "MoonSharp.Interpreter.CoreLib",
+  "CoroutineModule"
+ ],
+ "1284": [
+  "Fungus",
+  "",
+  "LTDescrOptional"
+ ],
+ "1285": [
+  "Fungus",
+  "MoonSharp.Interpreter.CoreLib.IO",
+  "StandardIOFileUserDataBase"
+ ],
+ "1286": [
+  "Fungus",
+  "MoonSharp.Interpreter.Interop.RegistrationPolicies",
+  "DefaultRegistrationPolicy"
+ ],
+ "1287": [
+  "Fungus",
+  "Fungus",
+  "Collision2D"
+ ],
+ "1288": [
+  "TapSDK.Compliance.Standalone.Runtime",
+  "TapSDK.Compliance",
+  "ComplianceException"
+ ],
+ "1289": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "HSteamUser"
+ ],
+ "1290": [
+  "Fungus",
+  "Fungus",
+  "Physics2DOverlap"
+ ],
+ "1291": [
+  "TapSDK.Core.Standalone.Runtime",
+  "TapSDK.Core.Standalone.Internal",
+  "PlayRecorder"
+ ],
+ "1292": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.login.listener",
+  "HykbInitListener"
+ ],
+ "1293": [
+  "UniTask",
+  "Cysharp.Threading.Tasks",
+  "UnityAwaitableExtensions"
+ ],
+ "1294": [
+  "Unity.2D.Animation.Runtime",
+  "UnityEngine.U2D.Animation",
+  "SpriteLibrary"
+ ],
+ "1295": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.achievement.listener",
+  "HykbAchievementListener"
+ ],
+ "1296": [
+  "Assembly-CSharp",
+  "",
+  "JsonReader"
+ ],
+ "1297": [
+  "Fungus",
+  "MoonSharp.Interpreter.Interop.Converters",
+  "TableConversions"
+ ],
+ "1298": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "UGCFileWriteStreamHandle_t"
+ ],
+ "1299": [
+  "YuzeInspectorTool",
+  "YuzeToolkit",
+  "DisplayIfPlayAttribute"
+ ],
+ "1300": [
+  "TapSDK.License.Runtime",
+  "TapSDK.License.Internal",
+  "ITapLicenseBridge"
+ ],
+ "1301": [
+  "Unity.Timeline",
+  "UnityEngine.Timeline",
+  "TimelineHelpURLAttribute"
+ ],
+ "1302": [
+  "Fungus",
+  "MoonSharp.Interpreter.Loaders",
+  "IScriptLoader"
+ ],
+ "1303": [
+  "YuzeInspectorTool",
+  "YuzeToolkit",
+  "NotParentAttribute"
+ ],
+ "1304": [
+  "TapSDK.Compliance",
+  "TapSDK.Compliance",
+  "ComplianceCodeData"
+ ],
+ "1305": [
+  "Unity.Collections",
+  "Unity.Jobs",
+  "IJobFilter"
+ ],
+ "1306": [
+  "Fungus",
+  "Fungus",
+  "CollectionBaseTwoCollectionCommand"
+ ],
+ "1307": [
+  "Fungus",
+  "Fungus",
+  "AssertCommand"
+ ],
+ "1308": [
+  "Fungus",
+  "Fungus",
+  "SendMessage"
+ ],
+ "1309": [
+  "Fungus",
+  "Fungus",
+  "TweenUI"
+ ],
+ "1310": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "SteamHTMLSurface"
+ ],
+ "1311": [
+  "UnityEngine.UI",
+  "UnityEngine.UI",
+  "VertexHelper"
+ ],
+ "1312": [
+  "Fungus",
+  "Fungus",
+  "WriterAudio"
+ ],
+ "1313": [
+  "Fungus",
+  "MoonSharp.Interpreter.Tree.Expressions",
+  "AdjustmentExpression"
+ ],
+ "1314": [
+  "Fungus",
+  "Fungus",
+  "ScaleAdd"
+ ],
+ "1315": [
+  "UnityEngine.UI",
+  "UnityEngine.EventSystems",
+  "PhysicsRaycaster"
+ ],
+ "1316": [
+  "Fungus",
+  "Fungus",
+  "CollectionCommandContainsAny"
+ ],
+ "1317": [
+  "Fungus",
+  "Fungus",
+  "NarrativeLog"
+ ],
+ "1318": [
+  "Fungus",
+  "MoonSharp.Interpreter.Debugging",
+  "SourceRef"
+ ],
+ "1319": [
+  "Fungus",
+  "Fungus",
+  "Collider2DProperty"
+ ],
+ "1320": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.im.bean",
+  "HykbIMFriendInfo"
+ ],
+ "1321": [
+  "UnityEngine.UI",
+  "UnityEngine.UI",
+  "RectangularVertexClipper"
+ ],
+ "1322": [
+  "Assembly-CSharp",
+  "utils",
+  "ToastUtils"
+ ],
+ "1323": [
+  "TapSDK.Core.Standalone.Runtime",
+  "TapSDK.Core.Standalone",
+  "TapEventStandalone"
+ ],
+ "1324": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "SteamUserStats"
+ ],
+ "1325": [
+  "Unity.Collections",
+  "Unity.Collections",
+  "ConcurrentMask"
+ ],
+ "1326": [
+  "UniTask",
+  "Cysharp.Threading.Tasks",
+  "UniTask"
+ ],
+ "1327": [
+  "UnityEngine.UI",
+  "UnityEngine.UI",
+  "AnimationTriggers"
+ ],
+ "1328": [
+  "Fungus",
+  "MoonSharp.Interpreter.Execution",
+  "LoopTracker"
+ ],
+ "1329": [
+  "Fungus",
+  "MoonSharp.Interpreter",
+  "MoonSharpPropertyAttribute"
+ ],
+ "1330": [
+  "Unity.2D.Animation.Runtime",
+  "UnityEngine.U2D.Animation",
+  "BaseDeformationSystem"
+ ],
+ "1331": [
+  "Fungus",
+  "MoonSharp.Interpreter",
+  "RefIdObject"
+ ],
+ "1332": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "SteamNetworkingPOPID"
+ ],
+ "1333": [
+  "Fungus",
+  "MoonSharp.Interpreter.CoreLib",
+  "Bit32Module"
+ ],
+ "1334": [
+  "Assembly-CSharp",
+  "",
+  "InviteDialog"
+ ],
+ "1335": [
+  "UniTask",
+  "Cysharp.Threading.Tasks.Internal",
+  "UnityEqualityComparer"
+ ],
+ "1336": [
+  "Fungus",
+  "MoonSharp.Interpreter.Execution",
+  "RuntimeScopeBlock"
+ ],
+ "1337": [
+  "TapSDK.Core.Standalone.Runtime",
+  "TapSDK.Core.Standalone.Internal",
+  "TapClientBridgePoll"
+ ],
+ "1338": [
+  "Assembly-CSharp",
+  "SO.Struct",
+  "SerializableMomentTime"
+ ],
+ "1339": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "Packsize"
+ ],
+ "1340": [
+  "Fungus",
+  "MoonSharp.Interpreter.Interop",
+  "DynValueMemberDescriptor"
+ ],
+ "1341": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "UniTaskAsyncEnumerable"
+ ],
+ "1342": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "UniTaskAsyncEnumerable"
+ ],
+ "1343": [
+  "Fungus",
+  "Fungus",
+  "CollectionCommandRemoveAt"
+ ],
+ "1344": [
+  "Unity.TextMeshPro",
+  "TMPro",
+  "CharacterElement"
+ ],
+ "1345": [
+  "Fungus",
+  "Fungus",
+  "SpriteProperty"
+ ],
+ "1346": [
+  "Unity.2D.SpriteShape.Runtime",
+  "UnityEngine.U2D",
+  "SpriteShapeGenerator"
+ ],
+ "1347": [
+  "Unity.Collections",
+  "Unity.Collections",
+  "NativeText"
+ ],
+ "1348": [
+  "Fungus",
+  "Fungus",
+  "SetDraggable2D"
+ ],
+ "1349": [
+  "Fungus",
+  "Fungus",
+  "Break"
+ ],
+ "1350": [
+  "Fungus",
+  "Fungus",
+  "Vector3Property"
+ ],
+ "1351": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "UniTaskAsyncEnumerable"
+ ],
+ "1352": [
+  "Fungus",
+  "Fungus",
+  "DragExited"
+ ],
+ "1353": [
+  "Fungus",
+  "Fungus",
+  "ColliderProperty"
+ ],
+ "1354": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "int4x2"
+ ],
+ "1355": [
+  "Unity.TextMeshPro",
+  "TMPro",
+  "TMP_SelectionCaret"
+ ],
+ "1356": [
+  "Fungus",
+  "MoonSharp.Interpreter.IO",
+  "BinDumpBinaryWriter"
+ ],
+ "1357": [
+  "Assembly-CSharp",
+  "CustomCommand",
+  "EndIf"
+ ],
+ "1358": [
+  "Assembly-CSharp",
+  "",
+  "ArchivesDemo"
+ ],
+ "1359": [
+  "Fungus",
+  "MoonSharp.Interpreter.Interop",
+  "ObjectCallbackMemberDescriptor"
+ ],
+ "1360": [
+  "Unity.Collections",
+  "Unity.Collections",
+  "StreamCompressionModel"
+ ],
+ "1361": [
+  "UnityEngine.UI",
+  "UnityEngine.UI",
+  "LayoutGroup"
+ ],
+ "1362": [
+  "UnityEngine.UI",
+  "UnityEngine.EventSystems",
+  "PointerInputModule"
+ ],
+ "1363": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "SteamItemDef_t"
+ ],
+ "1364": [
+  "Fungus",
+  "Fungus",
+  "Clickable2D"
+ ],
+ "1365": [
+  "YuzeInspectorTool",
+  "YuzeToolkit",
+  "AddTypeMenuAttribute"
+ ],
+ "1366": [
+  "Fungus",
+  "Fungus",
+  "PortraitController"
+ ],
+ "1367": [
+  "Fungus",
+  "Fungus",
+  "SpriteFader"
+ ],
+ "1368": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.dlc.bean",
+  "HykbDLCSkuInfo"
+ ],
+ "1369": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "uint2"
+ ],
+ "1370": [
+  "Fungus",
+  "Fungus",
+  "RigidbodyProperty"
+ ],
+ "1371": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "noise"
+ ],
+ "1372": [
+  "Fungus",
+  "MoonSharp.Interpreter",
+  "NamespaceDoc"
+ ],
+ "1373": [
+  "Fungus",
+  "Fungus",
+  "VariableReference"
+ ],
+ "1374": [
+  "Fungus",
+  "MoonSharp.Interpreter.Tree.Expressions",
+  "UnaryOperatorExpression"
+ ],
+ "1375": [
+  "UnityEngine.UI",
+  "UnityEngine.UI",
+  "IMask"
+ ],
+ "1376": [
+  "Assembly-CSharp",
+  "CustomCommand",
+  "ToggleWarningAni"
+ ],
+ "1377": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "CSteamID"
+ ],
+ "1378": [
+  "TapSDK.Core.Standalone.Runtime",
+  "TapSDK.Core.Standalone.Internal.Openlog",
+  "TapOpenlogParamConstants"
+ ],
+ "1379": [
+  "Unity.TextMeshPro",
+  "TMPro",
+  "TMP_PackageResourceImporter"
+ ],
+ "1380": [
+  "Fungus",
+  "MoonSharp.Interpreter.REPL",
+  "ReplInterpreter"
+ ],
+ "1381": [
+  "Unity.Collections",
+  "Unity.Collections",
+  "GenerateTestsForBurstCompatibilityAttribute"
+ ],
+ "1382": [
+  "Fungus",
+  "Fungus",
+  "SpriteVariable"
+ ],
+ "1383": [
+  "UniTask",
+  "Cysharp.Threading.Tasks",
+  "PlayerLoopTimer"
+ ],
+ "1384": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "SteamNetworkingIPAddr"
+ ],
+ "1385": [
+  "UnityEngine.UI",
+  "UnityEngine.UI",
+  "Shadow"
+ ],
+ "1386": [
+  "TapSDK.Core.Runtime",
+  "TapSDK.UI",
+  "ToastBlackPanelController"
+ ],
+ "1387": [
+  "Fungus",
+  "MoonSharp.Interpreter.Tree",
+  "LexerUtils"
+ ],
+ "1388": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.share",
+  "HykbShare"
+ ],
+ "1389": [
+  "Unity.Timeline",
+  "UnityEngine.Timeline",
+  "AnimatorBindingCache"
+ ],
+ "1390": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.paid",
+  "HykbCheckListener"
+ ],
+ "1391": [
+  "UnityEngine.UI",
+  "UnityEngine.EventSystems",
+  "EventTrigger"
+ ],
+ "1392": [
+  "Unity.Timeline",
+  "UnityEngine.Timeline",
+  "HashUtility"
+ ],
+ "1393": [
+  "Unity.Burst",
+  "Unity.Burst",
+  "IFunctionPointer"
+ ],
+ "1394": [
+  "Unity.Timeline",
+  "UnityEngine.Timeline",
+  "GroupTrack"
+ ],
+ "1395": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "math"
+ ],
+ "1396": [
+  "TapSDK.Compliance.Standalone.Runtime",
+  "TapSDK.Compliance",
+  "TapComplianceUI"
+ ],
+ "1397": [
+  "TapSDK.Core.Standalone.Runtime",
+  "TapSDK.Core.Standalone.Internal",
+  "DeviceInfo"
+ ],
+ "1398": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "UniTaskAsyncEnumerable"
+ ],
+ "1399": [
+  "UnityEngine.UI",
+  "UnityEngine.UI",
+  "InputField"
+ ],
+ "1400": [
+  "Fungus",
+  "Fungus",
+  "SavePointData"
+ ],
+ "1401": [
+  "Unity.Collections",
+  "Unity.Collections",
+  "FixedStringMethods"
+ ],
+ "1402": [
+  "Unity.Timeline",
+  "UnityEngine.Timeline",
+  "ActivationControlPlayable"
+ ],
+ "1403": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "float3x2"
+ ],
+ "1404": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "HSteamNetConnection"
+ ],
+ "1405": [
+  "Unity.Timeline",
+  "UnityEngine.Timeline",
+  "AnimationTrack"
+ ],
+ "1406": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "half3"
+ ],
+ "1407": [
+  "Fungus",
+  "Fungus",
+  "VariableUtil"
+ ],
+ "1408": [
+  "Fungus",
+  "MoonSharp.Interpreter.Tree.Fast_Interface",
+  "Loader_Fast"
+ ],
+ "1409": [
+  "Fungus",
+  "Fungus",
+  "RotateTo"
+ ],
+ "1410": [
+  "TapSDK.Core.Standalone.Runtime",
+  "TapSDK.Core.Standalone.Internal.Http",
+  "TapHttp"
+ ],
+ "1411": [
+  "Fungus",
+  "Fungus",
+  "GameStarted"
+ ],
+ "1412": [
+  "Fungus",
+  "Fungus",
+  "UpdateTick"
+ ],
+ "1413": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "SteamUtils"
+ ],
+ "1414": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "bool4x2"
+ ],
+ "1415": [
+  "Unity.Timeline",
+  "UnityEngine.Timeline",
+  "TrackAssetExtensions"
+ ],
+ "1416": [
+  "UniTask",
+  "Cysharp.Threading.Tasks",
+  "UniTaskValueTaskExtensions"
+ ],
+ "1417": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "UniTaskAsyncEnumerable"
+ ],
+ "1418": [
+  "Fungus",
+  "Fungus",
+  "Vector3ToVector2"
+ ],
+ "1419": [
+  "Fungus",
+  "Fungus",
+  "Collision"
+ ],
+ "1420": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.auxs.listener",
+  "HykbV2AuxInitListener"
+ ],
+ "1421": [
+  "TapSDK.Core.Standalone.Runtime",
+  "TapSDK.Core.Standalone.Internal.Http",
+  "AbsTapHttpException"
+ ],
+ "1422": [
+  "UniTask",
+  "Cysharp.Threading.Tasks",
+  "UniTaskCompletionSource"
+ ],
+ "1423": [
+  "TapSDK.Compliance.Standalone.Runtime",
+  "TapSDK.Compliance.Internal",
+  "TapTapChinaVerifyFinishPanelController"
+ ],
+ "1424": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "ToList"
+ ],
+ "1425": [
+  "Fungus",
+  "MoonSharp.Interpreter.Interop",
+  "FieldMemberDescriptor"
+ ],
+ "1426": [
+  "YuzeInspectorTool",
+  "YuzeToolkit",
+  "IsNotNullAttribute"
+ ],
+ "1427": [
+  "Fungus",
+  "MoonSharp.Interpreter.Diagnostics.PerformanceCounters",
+  "GlobalPerformanceStopwatch"
+ ],
+ "1428": [
+  "Fungus",
+  "Fungus",
+  "LuaEnvironmentInitializer"
+ ],
+ "1429": [
+  "Fungus",
+  "Fungus",
+  "CollectionRandom"
+ ],
+ "1430": [
+  "Fungus",
+  "Fungus",
+  "MoveFrom"
+ ],
+ "1431": [
+  "Assembly-CSharp",
+  "",
+  "ShareDemo"
+ ],
+ "1432": [
+  "Fungus",
+  "Fungus",
+  "SetSayDialog"
+ ],
+ "1433": [
+  "Fungus",
+  "Fungus",
+  "EventDispatcher"
+ ],
+ "1434": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "DepotId_t"
+ ],
+ "1435": [
+  "Unity.Timeline",
+  "UnityEngine.Timeline",
+  "SignalAsset"
+ ],
+ "1436": [
+  "Fungus",
+  "Fungus",
+  "CharacterControllerCollide"
+ ],
+ "1437": [
+  "Fungus",
+  "MoonSharp.Interpreter.Execution.VM",
+  "ExecutionState"
+ ],
+ "1438": [
+  "Fungus",
+  "Fungus",
+  "CollectionCommandReverse"
+ ],
+ "1439": [
+  "Assembly-CSharp",
+  "GameUI",
+  "UIFrameAnimator"
+ ],
+ "1440": [
+  "Fungus",
+  "Fungus",
+  "Destroy"
+ ],
+ "1441": [
+  "Unity.Burst",
+  "Unity.Burst.Editor",
+  "BurstEditorOptions"
+ ],
+ "1442": [
+  "TapSDK.Compliance.Standalone.Runtime",
+  "TapSDK.Compliance.Internal",
+  "TapTapComplianceQuickVerifyTipController"
+ ],
+ "1443": [
+  "Unity.Timeline",
+  "UnityEngine.Timeline",
+  "AudioMixerProperties"
+ ],
+ "1444": [
+  "Fungus",
+  "Fungus",
+  "WriterSignals"
+ ],
+ "1445": [
+  "Fungus",
+  "MoonSharp.Interpreter.CoreLib.StringLib",
+  "KopiLua_StringLib"
+ ],
+ "1446": [
+  "Fungus",
+  "MoonSharp.Interpreter.Tree.Statements",
+  "BreakStatement"
+ ],
+ "1447": [
+  "TapSDK.Core.Standalone.Runtime",
+  "TapSDK.Core.Standalone.Internal",
+  "Prefs"
+ ],
+ "1448": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "FriendGameInfo_t"
+ ],
+ "1449": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.im",
+  "HykbIM"
+ ],
+ "1450": [
+  "Fungus",
+  "Fungus",
+  "StopTweensLean"
+ ],
+ "1451": [
+  "Unity.2D.IK.Runtime",
+  "UnityEngine.U2D.IK",
+  "FabrikSolver2D"
+ ],
+ "1452": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "SteamGameServerUGC"
+ ],
+ "1453": [
+  "YuzeInspectorTool",
+  "YuzeToolkit",
+  "TabGroupAttribute"
+ ],
+ "1454": [
+  "Fungus",
+  "Fungus",
+  "Physics2DCast"
+ ],
+ "1455": [
+  "Fungus",
+  "Fungus",
+  "IDialogInputListener"
+ ],
+ "1456": [
+  "Fungus",
+  "Fungus",
+  "CollectionBaseCommand"
+ ],
+ "1457": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.im.bean",
+  "HykbIMUserStatus"
+ ],
+ "1458": [
+  "UniTask",
+  "Cysharp.Threading.Tasks",
+  "UnityAsyncExtensions"
+ ],
+ "1459": [
+  "Unity.Collections",
+  "Unity.Jobs",
+  "RegisterGenericJobTypeAttribute"
+ ],
+ "1460": [
+  "UniTask",
+  "Cysharp.Threading.Tasks",
+  "AsyncLazy"
+ ],
+ "1461": [
+  "Assembly-CSharp-firstpass",
+  "DG.Tweening",
+  "DOTweenModulePhysics"
+ ],
+ "1462": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.im.bean",
+  "HykbIMFriendOperationResult"
+ ],
+ "1463": [
+  "Fungus",
+  "MoonSharp.Interpreter.CodeAnalysis",
+  "AstNode"
+ ],
+ "1464": [
+  "Fungus",
+  "MoonSharp.Interpreter.Interop",
+  "AnonWrapper"
+ ],
+ "1465": [
+  "Unity.Burst",
+  "Unity.Burst.Intrinsics",
+  "Arm"
+ ],
+ "1466": [
+  "Fungus",
+  "MoonSharp.Interpreter.Execution",
+  "BuildTimeScope"
+ ],
+ "1467": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "double3x2"
+ ],
+ "1468": [
+  "Fungus",
+  "MoonSharp.Interpreter.Compatibility.Frameworks",
+  "FrameworkBase"
+ ],
+ "1469": [
+  "Fungus",
+  "Fungus",
+  "SetActive"
+ ],
+ "1470": [
+  "UnityEngine.UI",
+  "UnityEngine.UI",
+  "GraphicRaycaster"
+ ],
+ "1471": [
+  "Fungus",
+  "Fungus",
+  "CollectionCommandInsert"
+ ],
+ "1472": [
+  "UniTask",
+  "Cysharp.Threading.Tasks.Internal",
+  "UnityWebRequestResultExtensions"
+ ],
+ "1473": [
+  "TapSDK.Core.Standalone.Runtime",
+  "TapSDK.Core.Standalone.Internal.Openlog",
+  "TapAppDurationStandalone"
+ ],
+ "1474": [
+  "Unity.2D.Common.Runtime",
+  "UnityEngine.U2D.Common.UTess",
+  "Refinery"
+ ],
+ "1475": [
+  "Fungus",
+  "MoonSharp.Interpreter.Tree.Expressions",
+  "ExprListExpression"
+ ],
+ "1476": [
+  "Fungus",
+  "MoonSharp.Interpreter.Tree.Expressions",
+  "IndexExpression"
+ ],
+ "1477": [
+  "Unity.Collections",
+  "Unity.Collections.LowLevel.Unsafe",
+  "DataStreamExtensions"
+ ],
+ "1478": [
+  "Unity.Burst",
+  "Unity.Burst.Intrinsics",
+  "v128"
+ ],
+ "1479": [
+  "Assembly-CSharp",
+  "com.m3839.sdk",
+  "HykbContext"
+ ],
+ "1480": [
+  "Fungus",
+  "Fungus",
+  "WaitFrames"
+ ],
+ "1481": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "UniTaskAsyncEnumerable"
+ ],
+ "1482": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "First"
+ ],
+ "1483": [
+  "Fungus",
+  "MoonSharp.Interpreter.CoreLib",
+  "JsonModule"
+ ],
+ "1484": [
+  "Fungus",
+  "Fungus",
+  "Vector3Arithmetic"
+ ],
+ "1485": [
+  "Fungus",
+  "Fungus",
+  "Mouse"
+ ],
+ "1486": [
+  "Assembly-CSharp",
+  "CustomCommand",
+  "RestartGame"
+ ],
+ "1487": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "double4x4"
+ ],
+ "1488": [
+  "UniTask",
+  "Cysharp.Threading.Tasks",
+  "UnityAsyncExtensions"
+ ],
+ "1489": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "LongCount"
+ ],
+ "1490": [
+  "Fungus",
+  "MoonSharp.Interpreter.Serialization.Json",
+  "JsonTableConverter"
+ ],
+ "1491": [
+  "Fungus",
+  "Fungus",
+  "TagFilteredEventHandler"
+ ],
+ "1492": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "HSteamNetPollGroup"
+ ],
+ "1493": [
+  "Unity.Mathematics",
+  "Unity.Mathematics.Geometry",
+  "MinMaxAABB"
+ ],
+ "1494": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "Contains"
+ ],
+ "1495": [
+  "Fungus",
+  "MoonSharp.Interpreter.Tree",
+  "Statement"
+ ],
+ "1496": [
+  "Fungus",
+  "Fungus",
+  "DeleteSaveKey"
+ ],
+ "1497": [
+  "Fungus",
+  "MoonSharp.Interpreter",
+  "WellKnownSymbols"
+ ],
+ "1498": [
+  "Unity.Timeline",
+  "UnityEngine.Timeline",
+  "ActivationMixerPlayable"
+ ],
+ "1499": [
+  "UnityEngine.UI",
+  "UnityEngine.UI",
+  "Outline"
+ ],
+ "1500": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "SteamNetworkingMicroseconds"
+ ],
+ "1501": [
+  "Unity.TextMeshPro",
+  "TMPro",
+  "TMP_MeshInfo"
+ ],
+ "1502": [
+  "YuzeInspectorTool",
+  "YuzeToolkit",
+  "HelpBoxAttribute"
+ ],
+ "1503": [
+  "Assembly-CSharp",
+  "YuzeToolkit",
+  "INotifications"
+ ],
+ "1504": [
+  "Unity.2D.PixelPerfect",
+  "UnityEngine.U2D",
+  "PixelPerfectCameraInternal"
+ ],
+ "1505": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "CGameID"
+ ],
+ "1506": [
+  "Fungus",
+  "Fungus",
+  "Particle"
+ ],
+ "1507": [
+  "Assembly-CSharp",
+  "",
+  "JsonException"
+ ],
+ "1508": [
+  "Unity.2D.Animation.Runtime",
+  "UnityEngine.U2D.Animation",
+  "TransformAccessJob"
+ ],
+ "1509": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "float2x2"
+ ],
+ "1510": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "bool4x3"
+ ],
+ "1511": [
+  "Fungus",
+  "MoonSharp.Interpreter.Interop.RegistrationPolicies",
+  "AutomaticRegistrationPolicy"
+ ],
+ "1512": [
+  "Fungus",
+  "Fungus",
+  "AnimatorProperty"
+ ],
+ "1513": [
+  "Unity.Collections",
+  "Unity.Collections",
+  "NativeBitArray"
+ ],
+ "1514": [
+  "Unity.Burst",
+  "Unity.Burst.Intrinsics",
+  "X86"
+ ],
+ "1515": [
+  "Assembly-CSharp",
+  "OverallTK.Generic",
+  "PlatformTool"
+ ],
+ "1516": [
+  "Unity.2D.SpriteShape.Runtime",
+  "UnityEngine.U2D",
+  "BezierUtility"
+ ],
+ "1517": [
+  "Assembly-CSharp",
+  "SDKInterface",
+  "HykbSDKFunction"
+ ],
+ "1518": [
+  "Unity.TextMeshPro",
+  "TMPro.SpriteAssetUtilities",
+  "TexturePacker_JsonArray"
+ ],
+ "1519": [
+  "Assembly-CSharp",
+  "CustomCommand",
+  "If"
+ ],
+ "1520": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "SteamIPAddress_t"
+ ],
+ "1521": [
+  "Unity.Timeline",
+  "UnityEngine.Timeline",
+  "SignalReceiver"
+ ],
+ "1522": [
+  "TapSDK.Core.Standalone.Runtime",
+  "TapSDK.Core.Standalone",
+  "TapCoreStandalone"
+ ],
+ "1523": [
+  "Fungus",
+  "Fungus",
+  "Localization"
+ ],
+ "1524": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.dlc.listener",
+  "HykbDLCQueryAllListener"
+ ],
+ "1525": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "UniTaskAsyncEnumerable"
+ ],
+ "1526": [
+  "TapSDK.Login.Standalone.Runtime",
+  "TapSDK.Login.Internal",
+  "LoginService"
+ ],
+ "1527": [
+  "Assembly-CSharp",
+  "",
+  "UnityDemo"
+ ],
+ "1528": [
+  "Fungus",
+  "Fungus",
+  "ShakeScale"
+ ],
+ "1529": [
+  "Fungus",
+  "MoonSharp.Interpreter.Interop",
+  "IProxyFactory"
+ ],
+ "1530": [
+  "Fungus",
+  "MoonSharp.Interpreter.Interop.StandardDescriptors.HardwiredDescriptors",
+  "HardwiredUserDataDescriptor"
+ ],
+ "1531": [
+  "Fungus",
+  "MoonSharp.Interpreter.Tree.Statements",
+  "LabelStatement"
+ ],
+ "1532": [
+  "Fungus",
+  "MoonSharp.Interpreter.Tree.Statements",
+  "ReturnStatement"
+ ],
+ "1533": [
+  "Fungus",
+  "MoonSharp.Interpreter.Interop",
+  "IUserDataType"
+ ],
+ "1534": [
+  "Fungus",
+  "Fungus",
+  "StopTween"
+ ],
+ "1535": [
+  "Unity.2D.Animation.Runtime",
+  "UnityEngine.U2D.Animation",
+  "ISpriteLibraryLabel"
+ ],
+ "1536": [
+  "Fungus",
+  "Fungus",
+  "ToString"
+ ],
+ "1537": [
+  "Unity.Timeline",
+  "UnityEngine.Timeline",
+  "WeightUtility"
+ ],
+ "1538": [
+  "Unity.2D.Tilemap.Extras",
+  "UnityEngine.Tilemaps",
+  "GridInformation"
+ ],
+ "1539": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.login.bean",
+  "HykbUser"
+ ],
+ "1540": [
+  "Fungus",
+  "Fungus",
+  "GetText"
+ ],
+ "1541": [
+  "UniTask",
+  "Cysharp.Threading.Tasks",
+  "UnityBindingExtensions"
+ ],
+ "1542": [
+  "Fungus",
+  "Fungus",
+  "IVariableReference"
+ ],
+ "1543": [
+  "Fungus",
+  "MoonSharp.Interpreter.Execution",
+  "ScriptLoadingContext"
+ ],
+ "1544": [
+  "Fungus",
+  "MoonSharp.VsCodeDebugger.DebuggerLogic",
+  "EmptyDebugSession"
+ ],
+ "1545": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.pay.bean",
+  "HykbPayInfo"
+ ],
+ "1546": [
+  "Fungus",
+  "MoonSharp.Interpreter",
+  "ScriptExecutionContext"
+ ],
+ "1547": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "noise"
+ ],
+ "1548": [
+  "TapSDK.Compliance.Standalone.Runtime",
+  "",
+  "ComplianceConst"
+ ],
+ "1549": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.im.listener",
+  "UnityIMFriendApplicationResultListener"
+ ],
+ "1550": [
+  "Fungus",
+  "MoonSharp.Interpreter",
+  "CoreModules_ExtensionMethods"
+ ],
+ "1551": [
+  "Unity.Collections",
+  "Unity.Collections",
+  "NativeSortExtension"
+ ],
+ "1552": [
+  "Fungus",
+  "Fungus",
+  "PunchRotation"
+ ],
+ "1553": [
+  "Fungus",
+  "Fungus",
+  "PunchScale"
+ ],
+ "1554": [
+  "Fungus",
+  "Fungus",
+  "Label"
+ ],
+ "1555": [
+  "Fungus",
+  "Fungus",
+  "ColorVariable"
+ ],
+ "1556": [
+  "Assembly-CSharp",
+  "CustomCommand",
+  "AliyaMessage"
+ ],
+ "1557": [
+  "Fungus",
+  "Fungus",
+  "Comment"
+ ],
+ "1558": [
+  "Assembly-CSharp",
+  "CustomCommand",
+  "ExitDailyInsert"
+ ],
+ "1559": [
+  "Unity.Collections",
+  "Unity.Collections",
+  "xxHash3"
+ ],
+ "1560": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "UniTaskAsyncEnumerable"
+ ],
+ "1561": [
+  "Assembly-CSharp",
+  "CustomCommand",
+  "SetENGRes"
+ ],
+ "1562": [
+  "Fungus",
+  "MoonSharp.Interpreter.Serialization.Json",
+  "JsonNull"
+ ],
+ "1563": [
+  "Fungus",
+  "Fungus",
+  "TextVariationHandler"
+ ],
+ "1564": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "SteamGameServerNetworking"
+ ],
+ "1565": [
+  "Fungus",
+  "Fungus",
+  "FungusPriorityDecrease"
+ ],
+ "1566": [
+  "Fungus",
+  "Fungus",
+  "Vector2Variable"
+ ],
+ "1567": [
+  "Unity.Burst",
+  "Unity.Burst",
+  "BurstCompilerOptions"
+ ],
+ "1568": [
+  "Unity.Collections",
+  "Unity.Collections",
+  "Bitwise"
+ ],
+ "1569": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "bool4x4"
+ ],
+ "1570": [
+  "Fungus",
+  "Fungus",
+  "Say"
+ ],
+ "1571": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "UniTaskAsyncEnumerable"
+ ],
+ "1572": [
+  "UniTask",
+  "Cysharp.Threading.Tasks",
+  "ExceptionExtensions"
+ ],
+ "1573": [
+  "UniTask",
+  "Cysharp.Threading.Tasks",
+  "UniTaskSynchronizationContext"
+ ],
+ "1574": [
+  "Unity.2D.Animation.Runtime",
+  "UnityEngine.U2D.Animation",
+  "SkeletonAsset"
+ ],
+ "1575": [
+  "Fungus",
+  "Fungus",
+  "ObjectVariable"
+ ],
+ "1576": [
+  "TapSDK.Core.Standalone.Runtime",
+  "TapSDK.Core.Standalone.Internal.Http",
+  "TapHttpBuilder"
+ ],
+ "1577": [
+  "Fungus",
+  "MoonSharp.Interpreter.Interop.BasicDescriptors",
+  "IWireableDescriptor"
+ ],
+ "1578": [
+  "Fungus",
+  "Fungus",
+  "AnimatorState"
+ ],
+ "1579": [
+  "Unity.2D.Animation.Runtime",
+  "UnityEngine.U2D.Animation",
+  "SpriteResolver"
+ ],
+ "1580": [
+  "TapSDK.Core.Standalone.Runtime",
+  "TapSDK.Core.Standalone.Internal",
+  "Tracker"
+ ],
+ "1581": [
+  "Assembly-CSharp",
+  "CustomCommand",
+  "ClampO2Res"
+ ],
+ "1582": [
+  "Unity.2D.IK.Runtime",
+  "UnityEngine.U2D.IK",
+  "SpriteSkinVisibilityCullingStrategy"
+ ],
+ "1583": [
+  "TapSDK.Compliance.Standalone.Runtime",
+  "TapSDK.Compliance.Internal",
+  "Config"
+ ],
+ "1584": [
+  "Fungus",
+  "Fungus",
+  "SetAnimBool"
+ ],
+ "1585": [
+  "Fungus",
+  "Fungus",
+  "MenuDialog"
+ ],
+ "1586": [
+  "Fungus",
+  "Fungus",
+  "Trig"
+ ],
+ "1587": [
+  "Assembly-CSharp",
+  "CustomCommand",
+  "ChangeBGMusic"
+ ],
+ "1588": [
+  "Fungus",
+  "Fungus",
+  "DragEntered"
+ ],
+ "1589": [
+  "Fungus",
+  "MoonSharp.Interpreter.CoreLib",
+  "BasicModule"
+ ],
+ "1590": [
+  "UniTask",
+  "Cysharp.Threading.Tasks",
+  "CancellationTokenExtensions"
+ ],
+ "1591": [
+  "TapSDK.Login.Runtime",
+  "TapSDK.Login.Internal.Init",
+  "LoginInitTask"
+ ],
+ "1592": [
+  "Assembly-CSharp",
+  "",
+  "SteamManager"
+ ],
+ "1593": [
+  "TapSDK.Core.Runtime",
+  "TapSDK.Core",
+  "Platform"
+ ],
+ "1594": [
+  "Unity.2D.IK.Runtime",
+  "UnityEngine.U2D.IK",
+  "CCDSolver2D"
+ ],
+ "1595": [
+  "Fungus",
+  "Fungus",
+  "CameraManager"
+ ],
+ "1596": [
+  "Unity.TextMeshPro",
+  "TMPro",
+  "VertexGradient"
+ ],
+ "1597": [
+  "Fungus",
+  "MoonSharp.Interpreter.Compatibility.Frameworks",
+  "FrameworkReflectionBase"
+ ],
+ "1598": [
+  "Unity.Burst",
+  "Unity.Burst.Intrinsics",
+  "X86"
+ ],
+ "1599": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "UniTaskAsyncEnumerable"
+ ],
+ "1600": [
+  "TapSDK.Login.Standalone.Runtime",
+  "TapSDK.Login.Internal",
+  "WebController"
+ ],
+ "1601": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.billboard.listener",
+  "BillBoardPanelListener"
+ ],
+ "1602": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "double3x3"
+ ],
+ "1603": [
+  "Fungus",
+  "Fungus",
+  "ControlStage"
+ ],
+ "1604": [
+  "TapSDK.Compliance.Standalone.Runtime",
+  "TapSDK.Compliance",
+  "TapTapComplianceManager"
+ ],
+ "1605": [
+  "Unity.2D.Common.Runtime",
+  "UnityEngine.U2D.Common.UAi",
+  "kMeans"
+ ],
+ "1606": [
+  "Fungus",
+  "Fungus",
+  "Exp"
+ ],
+ "1607": [
+  "Fungus",
+  "MoonSharp.Interpreter.Interop.LuaStateInterop",
+  "CharPtr"
+ ],
+ "1608": [
+  "Fungus",
+  "MoonSharp.Interpreter.Tree.Expressions",
+  "SymbolRefExpression"
+ ],
+ "1609": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "bool2x4"
+ ],
+ "1610": [
+  "Fungus",
+  "Fungus",
+  "Render"
+ ],
+ "1611": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "UniTaskAsyncEnumerable"
+ ],
+ "1612": [
+  "Unity.TextMeshPro",
+  "TMPro",
+  "TextMeshProUGUI"
+ ],
+ "1613": [
+  "Fungus",
+  "MoonSharp.Interpreter.Interop",
+  "EnumerableWrapper"
+ ],
+ "1614": [
+  "TapSDK.Core.Runtime",
+  "TapSDK.Core",
+  "TapTapSDK"
+ ],
+ "1615": [
+  "UniTask",
+  "Cysharp.Threading.Tasks",
+  "UniTask"
+ ],
+ "1616": [
+  "Fungus",
+  "Fungus",
+  "FloatCollection"
+ ],
+ "1617": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "SteamScreenshots"
+ ],
+ "1618": [
+  "Fungus",
+  "MoonSharp.Interpreter.Debugging",
+  "WatchItem"
+ ],
+ "1619": [
+  "Fungus",
+  "MoonSharp.Interpreter.Platforms",
+  "StandardPlatformAccessor"
+ ],
+ "1620": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "Min"
+ ],
+ "1621": [
+  "Fungus",
+  "MoonSharp.Interpreter.Interop.BasicDescriptors",
+  "IMemberDescriptor"
+ ],
+ "1622": [
+  "Fungus",
+  "Fungus",
+  "FungusConstants"
+ ],
+ "1623": [
+  "Fungus",
+  "MoonSharp.Interpreter.Interop",
+  "CompositeUserDataDescriptor"
+ ],
+ "1624": [
+  "Unity.Timeline",
+  "UnityEngine.Timeline",
+  "ParticleControlPlayable"
+ ],
+ "1625": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "float2x3"
+ ],
+ "1626": [
+  "Fungus",
+  "Fungus",
+  "Conversation"
+ ],
+ "1627": [
+  "TapSDK.Compliance.Standalone.Runtime",
+  "TapSDK.Compliance.Internal.Http",
+  "ComplianceHttpClient"
+ ],
+ "1628": [
+  "Assembly-CSharp",
+  "CustomCommand",
+  "ActivateEH"
+ ],
+ "1629": [
+  "Assembly-CSharp",
+  "CustomCommand",
+  "HighlightButton"
+ ],
+ "1630": [
+  "Unity.TextMeshPro",
+  "TMPro",
+  "FaceInfo_Legacy"
+ ],
+ "1631": [
+  "YuzeInspectorTool",
+  "YuzeToolkit",
+  "HideLabelAttribute"
+ ],
+ "1632": [
+  "Assembly-CSharp",
+  "Designer",
+  "DesignerFormula"
+ ],
+ "1633": [
+  "Fungus",
+  "",
+  "JSONObject"
+ ],
+ "1634": [
+  "Unity.2D.Animation.Runtime",
+  "UnityEngine.U2D.Animation",
+  "SpriteSkinContainer"
+ ],
+ "1635": [
+  "UniTask",
+  "Cysharp.Threading.Tasks.Internal",
+  "DiagnosticsExtensions"
+ ],
+ "1636": [
+  "Unity.Timeline",
+  "UnityEngine.Timeline",
+  "TimeUtility"
+ ],
+ "1637": [
+  "Fungus",
+  "Fungus",
+  "iTweenCommand"
+ ],
+ "1638": [
+  "TapSDK.Core.Standalone.Runtime",
+  "TapSDK.Core.Standalone.Internal.Openlog",
+  "TapOpenlogWrapper"
+ ],
+ "1639": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "SteamAPICall_t"
+ ],
+ "1640": [
+  "Assembly-CSharp",
+  "GameUI",
+  "SliderToggleButton"
+ ],
+ "1641": [
+  "UniTask",
+  "Cysharp.Threading.Tasks",
+  "UniTask"
+ ],
+ "1642": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "InputAnalogActionHandle_t"
+ ],
+ "1643": [
+  "UniTask",
+  "Cysharp.Threading.Tasks",
+  "UniTask"
+ ],
+ "1644": [
+  "Assembly-CSharp",
+  "",
+  "IMSearchUser"
+ ],
+ "1645": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.single",
+  "UnionFcmUser"
+ ],
+ "1646": [
+  "UniTask",
+  "System.Runtime.CompilerServices",
+  "AsyncMethodBuilderAttribute"
+ ],
+ "1647": [
+  "TapSDK.Core.Runtime",
+  "TapSDK.Core.Internal.Log",
+  "TapLog"
+ ],
+ "1648": [
+  "Unity.Collections",
+  "Unity.Collections",
+  "UTF8ArrayUnsafeUtility"
+ ],
+ "1649": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "ISteamNetworkingSignalingRecvContext"
+ ],
+ "1650": [
+  "Assembly-CSharp",
+  "",
+  "ActivationUI"
+ ],
+ "1651": [
+  "Fungus",
+  "Fungus",
+  "FungusManager"
+ ],
+ "1652": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "UniTaskAsyncEnumerable"
+ ],
+ "1653": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.im.listener",
+  "UnityIMUserStatusListener"
+ ],
+ "1654": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "Constants"
+ ],
+ "1655": [
+  "Assembly-CSharp",
+  "com.m3839.sdk.im.bean",
+  "HykbIMFriendApplication"
+ ],
+ "1656": [
+  "Unity.Burst",
+  "Unity.Burst.CompilerServices",
+  "IgnoreWarningAttribute"
+ ],
+ "1657": [
+  "Unity.Collections",
+  "Unity.Collections",
+  "RewindableAllocator"
+ ],
+ "1658": [
+  "Fungus",
+  "Fungus",
+  "SetAnimFloat"
+ ],
+ "1659": [
+  "Unity.Collections",
+  "Unity.Collections",
+  "FixedList"
+ ],
+ "1660": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "noise"
+ ],
+ "1661": [
+  "Fungus",
+  "Fungus",
+  "GetMousePosition"
+ ],
+ "1662": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "ElementAt"
+ ],
+ "1663": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "SteamInventoryUpdateHandle_t"
+ ],
+ "1664": [
+  "Fungus",
+  "Fungus",
+  "SetMouseCursor"
+ ],
+ "1665": [
+  "Fungus",
+  "Fungus",
+  "SetVariable"
+ ],
+ "1666": [
+  "Unity.Burst",
+  "Unity.Burst.Intrinsics",
+  "X86"
+ ],
+ "1667": [
+  "Fungus",
+  "Fungus",
+  "PortraitOptions"
+ ],
+ "1668": [
+  "Unity.2D.Common.Runtime",
+  "UnityEngine.U2D.Common.UTess",
+  "Tessellator"
+ ],
+ "1669": [
+  "Fungus",
+  "MoonSharp.Interpreter",
+  "DynValue"
+ ],
+ "1670": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "SteamApps"
+ ],
+ "1671": [
+  "TapSDK.Login.Runtime",
+  "TapSDK.Login",
+  "TapTapAccount"
+ ],
+ "1672": [
+  "TapSDK.Core.Standalone.Runtime",
+  "TapSDK.Core.Standalone.Internal",
+  "TapUnderLineText"
+ ],
+ "1673": [
+  "UnityEngine.UI",
+  "UnityEngine.UI",
+  "ReflectionMethodsCache"
+ ],
+ "1674": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "HServerListRequest"
+ ],
+ "1675": [
+  "Fungus",
+  "Fungus",
+  "IWriterListener"
+ ],
+ "1676": [
+  "Unity.2D.IK.Runtime",
+  "UnityEngine.U2D.IK",
+  "Solver2D"
+ ],
+ "1677": [
+  "Fungus",
+  "Fungus",
+  "FungusPrioritySignals"
+ ],
+ "1678": [
+  "UniTask.Linq",
+  "Cysharp.Threading.Tasks.Linq",
+  "UniTaskAsyncEnumerable"
+ ],
+ "1679": [
+  "TapSDK.Login.Runtime",
+  "TapSDK.Login.Internal",
+  "TapTapLoginManager"
+ ],
+ "1680": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "PublishedFileId_t"
+ ],
+ "1681": [
+  "Unity.Collections",
+  "Unity.Collections",
+  "DataStreamReader"
+ ],
+ "1682": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "SteamNetworkingErrMsg"
+ ],
+ "1683": [
+  "Fungus",
+  "Fungus",
+  "SaveHistory"
+ ],
+ "1684": [
+  "Assembly-CSharp",
+  "CustomCommand",
+  "EnableRadioMusic"
+ ],
+ "1685": [
+  "Unity.Timeline",
+  "UnityEngine.Timeline",
+  "ActivationPlayableAsset"
+ ],
+ "1686": [
+  "Fungus",
+  "Fungus",
+  "NarrativeLogEntryUI"
+ ],
+ "1687": [
+  "Unity.Timeline",
+  "UnityEngine.Timeline",
+  "BasicPlayableBehaviour"
+ ],
+ "1688": [
+  "Fungus",
+  "Fungus",
+  "AudioSourceVariable"
+ ],
+ "1689": [
+  "Fungus",
+  "Fungus",
+  "CollectionBaseVarCommand"
+ ],
+ "1690": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "SteamGameServerNetworkingUtils"
+ ],
+ "1691": [
+  "Fungus",
+  "MoonSharp.Interpreter.Loaders",
+  "EmbeddedResourcesScriptLoader"
+ ],
+ "1692": [
+  "UnityEngine.UI",
+  "UnityEngine.UI",
+  "Image"
+ ],
+ "1693": [
+  "Unity.TextMeshPro",
+  "TMPro",
+  "ShaderUtilities"
+ ],
+ "1694": [
+  "Fungus",
+  "Fungus",
+  "IWriterTextDestination"
+ ],
+ "1695": [
+  "Fungus",
+  "Fungus",
+  "Neg"
+ ],
+ "1696": [
+  "Unity.Collections",
+  "Unity.Collections",
+  "FixedStringMethods"
+ ],
+ "1697": [
+  "Fungus",
+  "MoonSharp.Interpreter.Execution.VM",
+  "Processor"
+ ],
+ "1698": [
+  "Unity.Mathematics",
+  "Unity.Mathematics",
+  "float2"
+ ],
+ "1699": [
+  "com.rlabrecque.steamworks.net",
+  "Steamworks",
+  "SteamFriends"
+ ],
+ "1700": [
+  "DOTween.dll",
+  "DG.Tweening.Core",
+  "DOTweenSettings"
+ ]
+}

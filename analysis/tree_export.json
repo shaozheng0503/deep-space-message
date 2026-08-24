@@ -1,0 +1,664 @@
+{
+ "roots": [
+  {
+   "id": "block_4993",
+   "name": "NEXT",
+   "type": "block",
+   "depth": 0,
+   "children": [
+    {
+     "id": "cmd_6871",
+     "type": "set_var",
+     "cls": "SetVariable",
+     "order": 0,
+     "label": ""
+    },
+    {
+     "id": "cmd_3255",
+     "type": "user_choice",
+     "cls": "PlayerChoice",
+     "order": 1,
+     "label": "【她的故事还没有结束】"
+    },
+    {
+     "id": "cmd_3346",
+     "type": "user_choice",
+     "cls": "PlayerChoice",
+     "order": 2,
+     "label": "【重新开始日常】"
+    },
+    {
+     "id": "cmd_4925",
+     "type": "user_choice",
+     "cls": "PlayerChoice",
+     "order": 3,
+     "label": "【重新开始这一段】"
+    }
+   ],
+   "next": [
+    {
+     "to": "block_4993",
+     "kind": "choice",
+     "label": "【她的故事还没有结束】"
+    },
+    {
+     "to": "block_6363",
+     "kind": "choice",
+     "label": "【重新开始日常】"
+    },
+    {
+     "to": "block_9204",
+     "kind": "choice",
+     "label": "【重新开始这一段】"
+    }
+   ]
+  },
+  {
+   "id": "block_9601",
+   "name": "1-1-2",
+   "type": "block",
+   "depth": 0,
+   "children": [
+    {
+     "id": "cmd_3017",
+     "type": "user_choice",
+     "cls": "PlayerChoice",
+     "order": 0,
+     "label": "别急着走，先把曲率引擎修好了，也不知道会不会影响降落"
+    },
+    {
+     "id": "cmd_7124",
+     "type": "user_choice",
+     "cls": "PlayerChoice",
+     "order": 1,
+     "label": "说不定是曲率引擎的权限问题，你先去看看曲率引擎"
+    }
+   ],
+   "next": [
+    {
+     "to": "block_5381",
+     "kind": "choice",
+     "label": "别急着走，先把曲率引擎修好了，也不知道会不会影响降落"
+    },
+    {
+     "to": "block_5381",
+     "kind": "choice",
+     "label": "说不定是曲率引擎的权限问题，你先去看看曲率引擎"
+    }
+   ]
+  },
+  {
+   "id": "block_8453",
+   "name": "Daily_2-1.1",
+   "type": "block",
+   "depth": 0,
+   "children": [
+    {
+     "id": "cmd_2817",
+     "type": "other",
+     "cls": "WaitPreciseTime",
+     "order": 0,
+     "label": ""
+    },
+    {
+     "id": "cmd_4127",
+     "type": "set_var",
+     "cls": "SetVariable",
+     "order": 1,
+     "label": ""
+    },
+    {
+     "id": "cmd_3473",
+     "type": "set_var",
+     "cls": "SetVariable",
+     "order": 2,
+     "label": ""
+    },
+    {
+     "id": "cmd_7331",
+     "type": "set_var",
+     "cls": "SetVariable",
+     "order": 3,
+     "label": ""
+    },
+    {
+     "id": "cmd_10394",
+     "type": "set_var",
+     "cls": "SetVariable",
+     "order": 4,
+     "label": ""
+    },
+    {
+     "id": "cmd_4530",
+     "type": "set_var",
+     "cls": "SetVariable",
+     "order": 5,
+     "label": ""
+    },
+    {
+     "id": "cmd_5719",
+     "type": "set_var",
+     "cls": "SetVariable",
+     "order": 6,
+     "label": ""
+    },
+    {
+     "id": "cmd_3258",
+     "type": "set_var",
+     "cls": "SetVariable",
+     "order": 7,
+     "label": ""
+    },
+    {
+     "id": "cmd_3729",
+     "type": "set_var",
+     "cls": "SetVariable",
+     "order": 8,
+     "label": ""
+    },
+    {
+     "id": "cmd_5446",
+     "type": "other",
+     "cls": "ChangeBGMusic",
+     "order": 9,
+     "label": "休憩"
+    },
+    {
+     "id": "cmd_9445",
+     "type": "game_mech",
+     "cls": "SetHeartRate",
+     "order": 10,
+     "label": ""
+    },
+    {
+     "id": "cmd_6702",
+     "type": "other",
+     "cls": "ClampO2Res",
+     "order": 11,
+     "label": ""
+    },
+    {
+     "id": "cmd_5234",
+     "type": "other",
+     "cls": "SetO2ConsumeFactor",
+     "order": 12,
+     "label": ""
+    },
+    {
+     "id": "cmd_8283",
+     "type": "other",
+     "cls": "ClampWaterRes",
+     "order": 13,
+     "label": ""
+    },
+    {
+     "id": "cmd_9996",
+     "type": "other",
+     "cls": "BanEOGControl",
+     "order": 14,
+     "label": ""
+    },
+    {
+     "id": "cmd_4090",
+     "type": "other",
+     "cls": "BanEHControl",
+     "order": 15,
+     "label": ""
+    },
+    {
+     "id": "cmd_4702",
+     "type": "condition",
+     "cls": "If",
+     "order": 16,
+     "label": ""
+    },
+    {
+     "id": "cmd_8425",
+     "type": "jump",
+     "cls": "CallBlock",
+     "order": 17,
+     "label": ""
+    },
+    {
+     "id": "cmd_10210",
+     "type": "endif",
+     "cls": "EndIf",
+     "order": 18,
+     "label": ""
+    },
+    {
+     "id": "cmd_6120",
+     "type": "jump",
+     "cls": "CallBlock",
+     "order": 19,
+     "label": ""
+    }
+   ],
+   "next": [
+    {
+     "to": "block_8218",
+     "kind": "call",
+     "label": "[调用]"
+    },
+    {
+     "to": "block_6906",
+     "kind": "call",
+     "label": "[调用]"
+    }
+   ]
+  },
+  {
+   "id": "block_261",
+   "name": "1-9",
+   "type": "block",
+   "depth": 0,
+   "children": [
+    {
+     "id": "cmd_186",
+     "type": "other",
+     "cls": "ActivateRadio",
+     "order": 0,
+     "label": ""
+    },
+    {
+     "id": "cmd_193",
+     "type": "wait",
+     "cls": "WaitTime",
+     "order": 1,
+     "label": ""
+    },
+    {
+     "id": "cmd_235",
+     "type": "other",
+     "cls": "EnableRadioMusic",
+     "order": 2,
+     "label": ""
+    },
+    {
+     "id": "cmd_216",
+     "type": "wait",
+     "cls": "WaitTime",
+     "order": 3,
+     "label": ""
+    },
+    {
+     "id": "cmd_201",
+     "type": "condition",
+     "cls": "If",
+     "order": 4,
+     "label": ""
+    },
+    {
+     "id": "cmd_248",
+     "type": "user_choice",
+     "cls": "PlayerChoice",
+     "order": 5,
+     "label": "Aliya，你有没有听到什么？"
+    },
+    {
+     "id": "cmd_260",
+     "type": "default_choice",
+     "cls": "DefaultChoice",
+     "order": 6,
+     "label": ""
+    },
+    {
+     "id": "cmd_281",
+     "type": "else",
+     "cls": "Else",
+     "order": 7,
+     "label": ""
+    },
+    {
+     "id": "cmd_263",
+     "type": "hidden_choice",
+     "cls": "InvisibleChoice",
+     "order": 8,
+     "label": ""
+    },
+    {
+     "id": "cmd_212",
+     "type": "default_choice",
+     "cls": "DefaultChoice",
+     "order": 9,
+     "label": ""
+    },
+    {
+     "id": "cmd_264",
+     "type": "endif",
+     "cls": "EndIf",
+     "order": 10,
+     "label": ""
+    }
+   ],
+   "next": [
+    {
+     "to": "block_198",
+     "kind": "choice",
+     "label": "Aliya，你有没有听到什么？"
+    },
+    {
+     "to": "block_252",
+     "kind": "invisible",
+     "label": "[隐形规则3]"
+    }
+   ]
+  },
+  {
+   "id": "block_3724",
+   "name": "Daily_2-2.2",
+   "type": "block",
+   "depth": 0,
+   "children": [
+    {
+     "id": "cmd_3544",
+     "type": "wait",
+     "cls": "WaitTime",
+     "order": 0,
+     "label": ""
+    },
+    {
+     "id": "cmd_10264",
+     "type": "other",
+     "cls": "ChangeBGMusic",
+     "order": 1,
+     "label": "休憩"
+    },
+    {
+     "id": "cmd_5615",
+     "type": "other",
+     "cls": "SetO2ConsumeFactor",
+     "order": 2,
+     "label": ""
+    },
+    {
+     "id": "cmd_8378",
+     "type": "other",
+     "cls": "ActivateEOG",
+     "order": 3,
+     "label": ""
+    },
+    {
+     "id": "cmd_9275",
+     "type": "system_msg",
+     "cls": "AliyaMessage",
+     "order": 4,
+     "label": "\u0000"
+    },
+    {
+     "id": "cmd_9644",
+     "type": "user_choice",
+     "cls": "PlayerChoice",
+     "order": 5,
+     "label": "好了，我们出发吧"
+    },
+    {
+     "id": "cmd_8549",
+     "type": "default_choice",
+     "cls": "DefaultChoice",
+     "order": 6,
+     "label": ""
+    }
+   ],
+   "next": [
+    {
+     "to": "block_8978",
+     "kind": "choice",
+     "label": "好了，我们出发吧"
+    }
+   ]
+  },
+  {
+   "id": "block_2575",
+   "name": "NEXT",
+   "type": "block",
+   "depth": 0,
+   "children": [
+    {
+     "id": "cmd_9930",
+     "type": "system_msg",
+     "cls": "AliyaMessage",
+     "order": 0,
+     "label": "\u0000"
+    },
+    {
+     "id": "cmd_5326",
+     "type": "jump",
+     "cls": "CallBlock",
+     "order": 1,
+     "label": ""
+    }
+   ],
+   "next": [
+    {
+     "to": "block_10104",
+     "kind": "call",
+     "label": "[调用]"
+    }
+   ]
+  },
+  {
+   "id": "block_7057",
+   "name": "NEXT",
+   "type": "block",
+   "depth": 0,
+   "children": [
+    {
+     "id": "cmd_10343",
+     "type": "jump_fc",
+     "cls": "CallFlowchart",
+     "order": 0,
+     "label": "Daily_1-4"
+    }
+   ],
+   "next": []
+  },
+  {
+   "id": "block_3862",
+   "name": "NEXT",
+   "type": "block",
+   "depth": 0,
+   "children": [
+    {
+     "id": "cmd_3792",
+     "type": "jump_fc",
+     "cls": "CallFlowchart",
+     "order": 0,
+     "label": "Daily_1-7.2"
+    }
+   ],
+   "next": []
+  },
+  {
+   "id": "block_9368",
+   "name": "NEXT",
+   "type": "block",
+   "depth": 0,
+   "children": [
+    {
+     "id": "cmd_5630",
+     "type": "jump_fc",
+     "cls": "CallFlowchart",
+     "order": 0,
+     "label": "Daily_2-1.1"
+    }
+   ],
+   "next": []
+  },
+  {
+   "id": "block_6297",
+   "name": "Daily_1-1",
+   "type": "block",
+   "depth": 0,
+   "children": [
+    {
+     "id": "cmd_9900",
+     "type": "other",
+     "cls": "WaitPreciseTime",
+     "order": 0,
+     "label": ""
+    },
+    {
+     "id": "cmd_7464",
+     "type": "other",
+     "cls": "ActivateRadio",
+     "order": 1,
+     "label": ""
+    },
+    {
+     "id": "cmd_5688",
+     "type": "other",
+     "cls": "ChangeBGMusic",
+     "order": 2,
+     "label": "沙滩"
+    },
+    {
+     "id": "cmd_4142",
+     "type": "special_end",
+     "cls": "ConfigSpecialEnd",
+     "order": 3,
+     "label": ""
+    },
+    {
+     "id": "cmd_5404",
+     "type": "game_mech",
+     "cls": "SetHeartRate",
+     "order": 4,
+     "label": ""
+    },
+    {
+     "id": "cmd_3271",
+     "type": "system_msg",
+     "cls": "AliyaMessage",
+     "order": 5,
+     "label": "\u0000"
+    },
+    {
+     "id": "cmd_4104",
+     "type": "user_choice",
+     "cls": "PlayerChoice",
+     "order": 6,
+     "label": "什么消息？"
+    },
+    {
+     "id": "cmd_9938",
+     "type": "user_choice",
+     "cls": "PlayerChoice",
+     "order": 7,
+     "label": "忽略消息"
+    },
+    {
+     "id": "cmd_4848",
+     "type": "user_choice",
+     "cls": "PlayerChoice",
+     "order": 8,
+     "label": "你小孩子吗？"
+    }
+   ],
+   "next": [
+    {
+     "to": "block_10125",
+     "kind": "choice",
+     "label": "什么消息？"
+    },
+    {
+     "to": "block_9308",
+     "kind": "choice",
+     "label": "你小孩子吗？"
+    },
+    {
+     "to": "block_10441",
+     "kind": "choice",
+     "label": "忽略消息"
+    }
+   ]
+  },
+  {
+   "id": "block_6426",
+   "name": "NEXT",
+   "type": "block",
+   "depth": 0,
+   "children": [
+    {
+     "id": "cmd_6140",
+     "type": "jump_fc",
+     "cls": "CallFlowchart",
+     "order": 0,
+     "label": "Daily_2-3.1"
+    }
+   ],
+   "next": []
+  },
+  {
+   "id": "block_6298",
+   "name": "1-11",
+   "type": "block",
+   "depth": 0,
+   "children": [
+    {
+     "id": "cmd_3391",
+     "type": "user_choice",
+     "cls": "PlayerChoice",
+     "order": 0,
+     "label": "小心点啊"
+    },
+    {
+     "id": "cmd_2935",
+     "type": "user_choice",
+     "cls": "PlayerChoice",
+     "order": 1,
+     "label": "等你好消息"
+    },
+    {
+     "id": "cmd_8752",
+     "type": "user_choice",
+     "cls": "PlayerChoice",
+     "order": 2,
+     "label": "要是不小心掉到太空里了我可没办法帮到你"
+    },
+    {
+     "id": "cmd_7710",
+     "type": "default_choice",
+     "cls": "DefaultChoice",
+     "order": 3,
+     "label": ""
+    }
+   ],
+   "next": [
+    {
+     "to": "block_8233",
+     "kind": "choice",
+     "label": "等你好消息"
+    },
+    {
+     "to": "block_8233",
+     "kind": "choice",
+     "label": "小心点啊"
+    },
+    {
+     "to": "block_8233",
+     "kind": "choice",
+     "label": "要是不小心掉到太空里了我可没办法帮到你"
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "blocks": 1677,
+  "commands": 6163,
+  "edges": 2450,
+  "edge_kinds": {
+   "choice": 1574,
+   "call": 857,
+   "invisible": 19
+  },
+  "entries": 68,
+  "reachable": 1448,
+  "unreachable": 229,
+  "dead_ends": 63,
+  "end_nodes": 1,
+  "cycles": 10,
+  "max_depth": 35,
+  "orphans": 556
+ }
+}

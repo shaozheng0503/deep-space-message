@@ -1,0 +1,20 @@
+# WorkBuddy internal
+.workbuddy/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Temp/debug files
+*.log
+*.tmp
+dbg_*.txt
+dbg_*.py
+err.log
+compare_out.txt
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
